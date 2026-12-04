@@ -1,6 +1,6 @@
 ﻿namespace Cinema_Hub
 {
-    partial class Form1
+    partial class SignUpForm
     {
         /// <summary>
         /// Required designer variable.
@@ -28,10 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.SuspendLayout();
+            // 
+            // SignUpForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(16F, 31F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            this.Name = "SignUpForm";
+            this.Text = "SignUp - CinemaHub";
+            this.ResumeLayout(false);
+
         }
 
         #endregion
