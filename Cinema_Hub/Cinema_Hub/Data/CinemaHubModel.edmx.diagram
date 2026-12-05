@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="0316ee1c31f649fca0a7c151198db08f" Name="Diagram1" ZoomLevel="43">
+        <EntityTypeShape EntityType="CinemaHubModel.Media" Width="1.5" PointX="0.5" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="CinemaHubModel.Rating" Width="1.5" PointX="5.25" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="CinemaHubModel.RecommendationList" Width="1.5" PointX="5.25" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="CinemaHubModel.Recommendation" Width="1.5" PointX="7.5" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="CinemaHubModel.Review" Width="1.5" PointX="5.25" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="CinemaHubModel.User" Width="1.5" PointX="3" PointY="10" IsExpanded="true" />
+        <AssociationConnector Association="CinemaHubModel.FK__Ratings__MediaId__6C190EBB" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.FK__Reviews__MediaId__72C60C4A" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.FK__Ratings__UserId__6B24EA82" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.FK__Recommend__ListI__02084FDA" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.FK__Recommend__UserI__7A672E12" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.FK__Recommend__Recei__02FC7413" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.FK__Reviews__UserId__71D1E811" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.Favorites" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.Friends" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.RecommendationListItems" ManuallyRouted="false" />
+        <AssociationConnector Association="CinemaHubModel.Watchlist" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

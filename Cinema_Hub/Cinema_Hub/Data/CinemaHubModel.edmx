@@ -1,0 +1,708 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="CinemaHubModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Favorites">
+          <Key>
+            <PropertyRef Name="UserId" />
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="UserId" Type="int" Nullable="false" />
+          <Property Name="MediaId" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Friends">
+          <Key>
+            <PropertyRef Name="UserId" />
+            <PropertyRef Name="FriendId" />
+          </Key>
+          <Property Name="UserId" Type="int" Nullable="false" />
+          <Property Name="FriendId" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Media">
+          <Key>
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="MediaId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+          <Property Name="Genre" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="ReleaseYear" Type="int" Nullable="false" />
+          <Property Name="Synopsis" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="PosterPath" Type="nvarchar" MaxLength="500" />
+          <Property Name="MediaType" Type="nvarchar" MaxLength="20" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Ratings">
+          <Key>
+            <PropertyRef Name="UserId" />
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="UserId" Type="int" Nullable="false" />
+          <Property Name="MediaId" Type="int" Nullable="false" />
+          <Property Name="Rating" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="RecommendationListItems">
+          <Key>
+            <PropertyRef Name="ListId" />
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="ListId" Type="int" Nullable="false" />
+          <Property Name="MediaId" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="RecommendationLists">
+          <Key>
+            <PropertyRef Name="ListId" />
+          </Key>
+          <Property Name="ListId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="UserId" Type="int" Nullable="false" />
+          <Property Name="ListName" Type="nvarchar" MaxLength="100" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Recommendations">
+          <Key>
+            <PropertyRef Name="RecommendationId" />
+          </Key>
+          <Property Name="RecommendationId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ListId" Type="int" Nullable="false" />
+          <Property Name="ReceiverId" Type="int" Nullable="false" />
+          <Property Name="SentDate" Type="datetime2" Precision="7" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Reviews">
+          <Key>
+            <PropertyRef Name="ReviewId" />
+          </Key>
+          <Property Name="ReviewId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="UserId" Type="int" Nullable="false" />
+          <Property Name="MediaId" Type="int" Nullable="false" />
+          <Property Name="ReviewText" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="ReviewDate" Type="datetime2" Precision="7" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Users">
+          <Key>
+            <PropertyRef Name="UserId" />
+          </Key>
+          <Property Name="UserId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Username" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Email" Type="nvarchar" MaxLength="255" Nullable="false" />
+          <Property Name="PasswordHash" Type="nvarchar" MaxLength="255" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Watchlist">
+          <Key>
+            <PropertyRef Name="UserId" />
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="UserId" Type="int" Nullable="false" />
+          <Property Name="MediaId" Type="int" Nullable="false" />
+        </EntityType>
+        <Association Name="FK__Favorites__Media__6477ECF3">
+          <End Role="Media" Type="Self.Media" Multiplicity="1" />
+          <End Role="Favorites" Type="Self.Favorites" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="Favorites">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Favorites__UserI__6383C8BA">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Favorites" Type="Self.Favorites" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Favorites">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Friends__FriendI__76969D2E">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Friends" Type="Self.Friends" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Friends">
+              <PropertyRef Name="FriendId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Friends__UserId__75A278F5">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Friends" Type="Self.Friends" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Friends">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Ratings__MediaId__6C190EBB">
+          <End Role="Media" Type="Self.Media" Multiplicity="1" />
+          <End Role="Ratings" Type="Self.Ratings" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="Ratings">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Ratings__UserId__6B24EA82">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Ratings" Type="Self.Ratings" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Ratings">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__ListI__02084FDA">
+          <End Role="RecommendationLists" Type="Self.RecommendationLists" Multiplicity="1" />
+          <End Role="Recommendations" Type="Self.Recommendations" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="RecommendationLists">
+              <PropertyRef Name="ListId" />
+            </Principal>
+            <Dependent Role="Recommendations">
+              <PropertyRef Name="ListId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__ListI__7D439ABD">
+          <End Role="RecommendationLists" Type="Self.RecommendationLists" Multiplicity="1" />
+          <End Role="RecommendationListItems" Type="Self.RecommendationListItems" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="RecommendationLists">
+              <PropertyRef Name="ListId" />
+            </Principal>
+            <Dependent Role="RecommendationListItems">
+              <PropertyRef Name="ListId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__Media__7E37BEF6">
+          <End Role="Media" Type="Self.Media" Multiplicity="1" />
+          <End Role="RecommendationListItems" Type="Self.RecommendationListItems" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="RecommendationListItems">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__Recei__02FC7413">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Recommendations" Type="Self.Recommendations" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Recommendations">
+              <PropertyRef Name="ReceiverId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__UserI__7A672E12">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="RecommendationLists" Type="Self.RecommendationLists" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="RecommendationLists">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reviews__MediaId__72C60C4A">
+          <End Role="Media" Type="Self.Media" Multiplicity="1" />
+          <End Role="Reviews" Type="Self.Reviews" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="Reviews">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reviews__UserId__71D1E811">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Reviews" Type="Self.Reviews" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Reviews">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Watchlist__Media__68487DD7">
+          <End Role="Media" Type="Self.Media" Multiplicity="1" />
+          <End Role="Watchlist" Type="Self.Watchlist" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="Watchlist">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Watchlist__UserI__6754599E">
+          <End Role="Users" Type="Self.Users" Multiplicity="1" />
+          <End Role="Watchlist" Type="Self.Watchlist" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Watchlist">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="CinemaHubModelStoreContainer">
+          <EntitySet Name="Favorites" EntityType="Self.Favorites" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Friends" EntityType="Self.Friends" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Media" EntityType="Self.Media" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Ratings" EntityType="Self.Ratings" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="RecommendationListItems" EntityType="Self.RecommendationListItems" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="RecommendationLists" EntityType="Self.RecommendationLists" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Recommendations" EntityType="Self.Recommendations" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Reviews" EntityType="Self.Reviews" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Watchlist" EntityType="Self.Watchlist" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__Favorites__Media__6477ECF3" Association="Self.FK__Favorites__Media__6477ECF3">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Favorites" EntitySet="Favorites" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Favorites__UserI__6383C8BA" Association="Self.FK__Favorites__UserI__6383C8BA">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Favorites" EntitySet="Favorites" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Friends__FriendI__76969D2E" Association="Self.FK__Friends__FriendI__76969D2E">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Friends" EntitySet="Friends" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Friends__UserId__75A278F5" Association="Self.FK__Friends__UserId__75A278F5">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Friends" EntitySet="Friends" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Ratings__MediaId__6C190EBB" Association="Self.FK__Ratings__MediaId__6C190EBB">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Ratings" EntitySet="Ratings" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Ratings__UserId__6B24EA82" Association="Self.FK__Ratings__UserId__6B24EA82">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Ratings" EntitySet="Ratings" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__ListI__02084FDA" Association="Self.FK__Recommend__ListI__02084FDA">
+            <End Role="RecommendationLists" EntitySet="RecommendationLists" />
+            <End Role="Recommendations" EntitySet="Recommendations" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__ListI__7D439ABD" Association="Self.FK__Recommend__ListI__7D439ABD">
+            <End Role="RecommendationLists" EntitySet="RecommendationLists" />
+            <End Role="RecommendationListItems" EntitySet="RecommendationListItems" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__Media__7E37BEF6" Association="Self.FK__Recommend__Media__7E37BEF6">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="RecommendationListItems" EntitySet="RecommendationListItems" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__Recei__02FC7413" Association="Self.FK__Recommend__Recei__02FC7413">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Recommendations" EntitySet="Recommendations" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__UserI__7A672E12" Association="Self.FK__Recommend__UserI__7A672E12">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="RecommendationLists" EntitySet="RecommendationLists" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reviews__MediaId__72C60C4A" Association="Self.FK__Reviews__MediaId__72C60C4A">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Reviews" EntitySet="Reviews" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reviews__UserId__71D1E811" Association="Self.FK__Reviews__UserId__71D1E811">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Reviews" EntitySet="Reviews" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Watchlist__Media__68487DD7" Association="Self.FK__Watchlist__Media__68487DD7">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Watchlist" EntitySet="Watchlist" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Watchlist__UserI__6754599E" Association="Self.FK__Watchlist__UserI__6754599E">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Watchlist" EntitySet="Watchlist" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="CinemaHubModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Media">
+          <Key>
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="MediaId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Title" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Genre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ReleaseYear" Type="Int32" Nullable="false" />
+          <Property Name="Synopsis" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="PosterPath" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="MediaType" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Ratings" Relationship="Self.FK__Ratings__MediaId__6C190EBB" FromRole="Media" ToRole="Ratings" />
+          <NavigationProperty Name="Reviews" Relationship="Self.FK__Reviews__MediaId__72C60C4A" FromRole="Media" ToRole="Reviews" />
+          <NavigationProperty Name="FavoritedByUsers" Relationship="Self.Favorites" FromRole="Media" ToRole="Users" />
+          <NavigationProperty Name="RecommendationLists" Relationship="Self.RecommendationListItems" FromRole="Media" ToRole="RecommendationLists" />
+          <NavigationProperty Name="WatchlistedByUsers" Relationship="Self.Watchlist" FromRole="Media" ToRole="Users" />
+        </EntityType>
+        <EntityType Name="Rating">
+          <Key>
+            <PropertyRef Name="UserId" />
+            <PropertyRef Name="MediaId" />
+          </Key>
+          <Property Name="UserId" Type="Int32" Nullable="false" />
+          <Property Name="MediaId" Type="Int32" Nullable="false" />
+          <Property Name="Score" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Media" Relationship="Self.FK__Ratings__MediaId__6C190EBB" FromRole="Ratings" ToRole="Media" />
+          <NavigationProperty Name="User" Relationship="Self.FK__Ratings__UserId__6B24EA82" FromRole="Ratings" ToRole="Users" />
+        </EntityType>
+        <EntityType Name="RecommendationList">
+          <Key>
+            <PropertyRef Name="ListId" />
+          </Key>
+          <Property Name="ListId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="UserId" Type="Int32" Nullable="false" />
+          <Property Name="ListName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Recommendations" Relationship="Self.FK__Recommend__ListI__02084FDA" FromRole="RecommendationLists" ToRole="Recommendations" />
+          <NavigationProperty Name="User" Relationship="Self.FK__Recommend__UserI__7A672E12" FromRole="RecommendationLists" ToRole="Users" />
+          <NavigationProperty Name="MediaItems" Relationship="Self.RecommendationListItems" FromRole="RecommendationLists" ToRole="Media" />
+        </EntityType>
+        <EntityType Name="Recommendation">
+          <Key>
+            <PropertyRef Name="RecommendationId" />
+          </Key>
+          <Property Name="RecommendationId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ListId" Type="Int32" Nullable="false" />
+          <Property Name="ReceiverId" Type="Int32" Nullable="false" />
+          <Property Name="SentDate" Type="DateTime" Nullable="false" Precision="7" />
+          <NavigationProperty Name="RecommendationList" Relationship="Self.FK__Recommend__ListI__02084FDA" FromRole="Recommendations" ToRole="RecommendationLists" />
+          <NavigationProperty Name="User" Relationship="Self.FK__Recommend__Recei__02FC7413" FromRole="Recommendations" ToRole="Users" />
+        </EntityType>
+        <EntityType Name="Review">
+          <Key>
+            <PropertyRef Name="ReviewId" />
+          </Key>
+          <Property Name="ReviewId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="UserId" Type="Int32" Nullable="false" />
+          <Property Name="MediaId" Type="Int32" Nullable="false" />
+          <Property Name="ReviewText" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ReviewDate" Type="DateTime" Nullable="false" Precision="7" />
+          <NavigationProperty Name="Media" Relationship="Self.FK__Reviews__MediaId__72C60C4A" FromRole="Reviews" ToRole="Media" />
+          <NavigationProperty Name="User" Relationship="Self.FK__Reviews__UserId__71D1E811" FromRole="Reviews" ToRole="Users" />
+        </EntityType>
+        <EntityType Name="User">
+          <Key>
+            <PropertyRef Name="UserId" />
+          </Key>
+          <Property Name="UserId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Username" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Email" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="PasswordHash" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Ratings" Relationship="Self.FK__Ratings__UserId__6B24EA82" FromRole="Users" ToRole="Ratings" />
+          <NavigationProperty Name="RecommendationLists" Relationship="Self.FK__Recommend__UserI__7A672E12" FromRole="Users" ToRole="RecommendationLists" />
+          <NavigationProperty Name="Recommendations" Relationship="Self.FK__Recommend__Recei__02FC7413" FromRole="Users" ToRole="Recommendations" />
+          <NavigationProperty Name="Reviews" Relationship="Self.FK__Reviews__UserId__71D1E811" FromRole="Users" ToRole="Reviews" />
+          <NavigationProperty Name="Favorites" Relationship="Self.Favorites" FromRole="Users" ToRole="Media" />
+          <NavigationProperty Name="FriendsWithLowerId" Relationship="Self.Friends" FromRole="Users" ToRole="Users1" />
+          <NavigationProperty Name="FriendsWithHigherId" Relationship="Self.Friends" FromRole="Users1" ToRole="Users" />
+          <NavigationProperty Name="Watchlist" Relationship="Self.Watchlist" FromRole="Users" ToRole="Media" />
+        </EntityType>
+        <Association Name="FK__Ratings__MediaId__6C190EBB">
+          <End Role="Media" Type="CinemaHubModel.Media" Multiplicity="1" />
+          <End Role="Ratings" Type="Self.Rating" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="Ratings">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reviews__MediaId__72C60C4A">
+          <End Role="Media" Type="CinemaHubModel.Media" Multiplicity="1" />
+          <End Role="Reviews" Type="Self.Review" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Media">
+              <PropertyRef Name="MediaId" />
+            </Principal>
+            <Dependent Role="Reviews">
+              <PropertyRef Name="MediaId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Ratings__UserId__6B24EA82">
+          <End Role="Users" Type="Self.User" Multiplicity="1" />
+          <End Role="Ratings" Type="Self.Rating" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Ratings">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__ListI__02084FDA">
+          <End Role="RecommendationLists" Type="Self.RecommendationList" Multiplicity="1" />
+          <End Role="Recommendations" Type="Self.Recommendation" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="RecommendationLists">
+              <PropertyRef Name="ListId" />
+            </Principal>
+            <Dependent Role="Recommendations">
+              <PropertyRef Name="ListId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__UserI__7A672E12">
+          <End Role="Users" Type="Self.User" Multiplicity="1" />
+          <End Role="RecommendationLists" Type="Self.RecommendationList" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="RecommendationLists">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Recommend__Recei__02FC7413">
+          <End Role="Users" Type="Self.User" Multiplicity="1" />
+          <End Role="Recommendations" Type="Self.Recommendation" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Recommendations">
+              <PropertyRef Name="ReceiverId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reviews__UserId__71D1E811">
+          <End Role="Users" Type="Self.User" Multiplicity="1" />
+          <End Role="Reviews" Type="Self.Review" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Users">
+              <PropertyRef Name="UserId" />
+            </Principal>
+            <Dependent Role="Reviews">
+              <PropertyRef Name="UserId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="Favorites">
+          <End Role="Media" Type="CinemaHubModel.Media" Multiplicity="*" />
+          <End Role="Users" Type="Self.User" Multiplicity="*" />
+        </Association>
+        <Association Name="Friends">
+          <End Role="Users" Type="Self.User" Multiplicity="*" />
+          <End Role="Users1" Type="Self.User" Multiplicity="*" />
+        </Association>
+        <Association Name="RecommendationListItems">
+          <End Role="RecommendationLists" Type="Self.RecommendationList" Multiplicity="*" />
+          <End Role="Media" Type="CinemaHubModel.Media" Multiplicity="*" />
+        </Association>
+        <Association Name="Watchlist">
+          <End Role="Media" Type="CinemaHubModel.Media" Multiplicity="*" />
+          <End Role="Users" Type="Self.User" Multiplicity="*" />
+        </Association>
+        <EntityContainer Name="CinemaHubEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Media" EntityType="CinemaHubModel.Media" />
+          <EntitySet Name="Ratings" EntityType="Self.Rating" />
+          <EntitySet Name="RecommendationLists" EntityType="Self.RecommendationList" />
+          <EntitySet Name="Recommendations" EntityType="Self.Recommendation" />
+          <EntitySet Name="Reviews" EntityType="Self.Review" />
+          <EntitySet Name="Users" EntityType="Self.User" />
+          <AssociationSet Name="FK__Ratings__MediaId__6C190EBB" Association="Self.FK__Ratings__MediaId__6C190EBB">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Ratings" EntitySet="Ratings" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reviews__MediaId__72C60C4A" Association="Self.FK__Reviews__MediaId__72C60C4A">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Reviews" EntitySet="Reviews" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Ratings__UserId__6B24EA82" Association="Self.FK__Ratings__UserId__6B24EA82">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Ratings" EntitySet="Ratings" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__ListI__02084FDA" Association="Self.FK__Recommend__ListI__02084FDA">
+            <End Role="RecommendationLists" EntitySet="RecommendationLists" />
+            <End Role="Recommendations" EntitySet="Recommendations" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__UserI__7A672E12" Association="Self.FK__Recommend__UserI__7A672E12">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="RecommendationLists" EntitySet="RecommendationLists" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Recommend__Recei__02FC7413" Association="Self.FK__Recommend__Recei__02FC7413">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Recommendations" EntitySet="Recommendations" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reviews__UserId__71D1E811" Association="Self.FK__Reviews__UserId__71D1E811">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Reviews" EntitySet="Reviews" />
+          </AssociationSet>
+          <AssociationSet Name="Favorites" Association="Self.Favorites">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Users" EntitySet="Users" />
+          </AssociationSet>
+          <AssociationSet Name="Friends" Association="Self.Friends">
+            <End Role="Users" EntitySet="Users" />
+            <End Role="Users1" EntitySet="Users" />
+          </AssociationSet>
+          <AssociationSet Name="RecommendationListItems" Association="Self.RecommendationListItems">
+            <End Role="RecommendationLists" EntitySet="RecommendationLists" />
+            <End Role="Media" EntitySet="Media" />
+          </AssociationSet>
+          <AssociationSet Name="Watchlist" Association="Self.Watchlist">
+            <End Role="Media" EntitySet="Media" />
+            <End Role="Users" EntitySet="Users" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="CinemaHubModelStoreContainer" CdmEntityContainer="CinemaHubEntities">
+          <EntitySetMapping Name="Media">
+            <EntityTypeMapping TypeName="CinemaHubModel.Media">
+              <MappingFragment StoreEntitySet="Media">
+                <ScalarProperty Name="MediaId" ColumnName="MediaId" />
+                <ScalarProperty Name="Title" ColumnName="Title" />
+                <ScalarProperty Name="Genre" ColumnName="Genre" />
+                <ScalarProperty Name="ReleaseYear" ColumnName="ReleaseYear" />
+                <ScalarProperty Name="Synopsis" ColumnName="Synopsis" />
+                <ScalarProperty Name="PosterPath" ColumnName="PosterPath" />
+                <ScalarProperty Name="MediaType" ColumnName="MediaType" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Ratings">
+            <EntityTypeMapping TypeName="CinemaHubModel.Rating">
+              <MappingFragment StoreEntitySet="Ratings">
+                <ScalarProperty Name="UserId" ColumnName="UserId" />
+                <ScalarProperty Name="MediaId" ColumnName="MediaId" />
+                <ScalarProperty Name="Score" ColumnName="Rating" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="RecommendationLists">
+            <EntityTypeMapping TypeName="CinemaHubModel.RecommendationList">
+              <MappingFragment StoreEntitySet="RecommendationLists">
+                <ScalarProperty Name="ListId" ColumnName="ListId" />
+                <ScalarProperty Name="UserId" ColumnName="UserId" />
+                <ScalarProperty Name="ListName" ColumnName="ListName" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Recommendations">
+            <EntityTypeMapping TypeName="CinemaHubModel.Recommendation">
+              <MappingFragment StoreEntitySet="Recommendations">
+                <ScalarProperty Name="RecommendationId" ColumnName="RecommendationId" />
+                <ScalarProperty Name="ListId" ColumnName="ListId" />
+                <ScalarProperty Name="ReceiverId" ColumnName="ReceiverId" />
+                <ScalarProperty Name="SentDate" ColumnName="SentDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Reviews">
+            <EntityTypeMapping TypeName="CinemaHubModel.Review">
+              <MappingFragment StoreEntitySet="Reviews">
+                <ScalarProperty Name="ReviewId" ColumnName="ReviewId" />
+                <ScalarProperty Name="UserId" ColumnName="UserId" />
+                <ScalarProperty Name="MediaId" ColumnName="MediaId" />
+                <ScalarProperty Name="ReviewText" ColumnName="ReviewText" />
+                <ScalarProperty Name="ReviewDate" ColumnName="ReviewDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Users">
+            <EntityTypeMapping TypeName="CinemaHubModel.User">
+              <MappingFragment StoreEntitySet="Users">
+                <ScalarProperty Name="UserId" ColumnName="UserId" />
+                <ScalarProperty Name="Username" ColumnName="Username" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="PasswordHash" ColumnName="PasswordHash" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <AssociationSetMapping Name="Favorites" TypeName="CinemaHubModel.Favorites" StoreEntitySet="Favorites">
+            <EndProperty Name="Media">
+              <ScalarProperty Name="MediaId" ColumnName="MediaId" />
+            </EndProperty>
+            <EndProperty Name="Users">
+              <ScalarProperty Name="UserId" ColumnName="UserId" />
+            </EndProperty>
+          </AssociationSetMapping>
+          <AssociationSetMapping Name="Friends" TypeName="CinemaHubModel.Friends" StoreEntitySet="Friends">
+            <EndProperty Name="Users">
+              <ScalarProperty Name="UserId" ColumnName="FriendId" />
+            </EndProperty>
+            <EndProperty Name="Users1">
+              <ScalarProperty Name="UserId" ColumnName="UserId" />
+            </EndProperty>
+          </AssociationSetMapping>
+          <AssociationSetMapping Name="RecommendationListItems" TypeName="CinemaHubModel.RecommendationListItems" StoreEntitySet="RecommendationListItems">
+            <EndProperty Name="RecommendationLists">
+              <ScalarProperty Name="ListId" ColumnName="ListId" />
+            </EndProperty>
+            <EndProperty Name="Media">
+              <ScalarProperty Name="MediaId" ColumnName="MediaId" />
+            </EndProperty>
+          </AssociationSetMapping>
+          <AssociationSetMapping Name="Watchlist" TypeName="CinemaHubModel.Watchlist" StoreEntitySet="Watchlist">
+            <EndProperty Name="Media">
+              <ScalarProperty Name="MediaId" ColumnName="MediaId" />
+            </EndProperty>
+            <EndProperty Name="Users">
+              <ScalarProperty Name="UserId" ColumnName="UserId" />
+            </EndProperty>
+          </AssociationSetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>
