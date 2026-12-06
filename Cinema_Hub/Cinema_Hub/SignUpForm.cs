@@ -34,7 +34,7 @@ namespace Cinema_Hub
             else if(checkUsername(username) == true && checkValidPassword(password) == true && checkValidEmail(email) == true && checkValidConfirmPassword(password, confirmPassword) == true)
             {
                var db = new CinemaHubEntities();
-                User newUser = new User
+                var newUser = new Cinema_Hub.Data.User
                 {
                     Username = username,
                     Email = email,
@@ -57,7 +57,7 @@ namespace Cinema_Hub
         private bool checkExistence(String usernameToCheck, String emailToCheck)
         {
             var db = new CinemaHubEntities();
-            User[] users = db.Users.ToArray();
+            var users = db.Users.ToArray();
             if (users.Any(u => u.Username == usernameToCheck || u.Email == emailToCheck))
             {
                 return true;

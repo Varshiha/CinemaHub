@@ -21,6 +21,7 @@ namespace Cinema_Hub
             InitializeComponent();
             LoadMediaDisplays();
             LoadGenres();
+           
         }
 
         private void LoadMediaDisplays()
@@ -40,6 +41,7 @@ namespace Cinema_Hub
                     if (mathSearchText && matchGenre && matchesType)
                     {
                         MediaDisplay card = new MediaDisplay(media);
+                        card.Margin = new Padding(15, 10, 15, 10);
                         mediaFlowLayoutPanel.Controls.Add(card);
                     }
                 }
@@ -101,8 +103,8 @@ namespace Cinema_Hub
 
             using (var db = new CinemaHubEntities())
             {
-                User user = db.Users.Find(userId);
-                if(user == null)
+                var user = db.Users.Find(userId);
+                if (user == null)
                 {
                     MessageBox.Show("User not found.");
                     return;
@@ -155,6 +157,60 @@ namespace Cinema_Hub
         private void watchlistToolStripMenuItem_Click(object sender, EventArgs e)
         {
             LoadLibrary("Watchlist");
+        }
+
+        private void libraryListView_DoubleClick(object sender, EventArgs e)
+        {
+            if(libraryListView.SelectedItems.Count == 0)
+            {
+                return;
+            }
+            int mediaId = (int)libraryListView.SelectedItems[0].Tag;
+            using(var db = new CinemaHubEntities()) 
+            {
+                Media media = db.Media.Find(mediaId);
+                if(media != null)
+                {
+                    using(MediaDetailsForm detailsForm = new MediaDetailsForm(media))
+                    {
+                        detailsForm.ShowDialog();
+                    }
+                }
+            }
+            LoadLibrary(selectedLibraryType);
+        }
+
+        private void libraryListView_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void LoadTop10()
+        {
+            libraryListView.Visible = false;
+            mediaFlowLayoutPanel.Visible = true;
+            mediaFlowLayoutPanel.BringToFront();
+            mediaFlowLayoutPanel.Controls.Clear();
+
+            using(var db = new CinemaHubEntities())
+            {
+                var top10Media = db.Media
+                    .Where(m => m.Ratings.Any())
+                    .OrderByDescending(m => m.Ratings.Average(r => r.Score))
+                    .Take(10)
+                    .ToList();
+                foreach (var media in top10Media)
+                {
+                    MediaDisplay card = new MediaDisplay(media);
+                    card.Margin = new Padding(15, 10, 15, 10);
+                    mediaFlowLayoutPanel.Controls.Add(card);
+                }
+            }
+        }
+
+        private void top10ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            LoadTop10();
         }
     }
 }

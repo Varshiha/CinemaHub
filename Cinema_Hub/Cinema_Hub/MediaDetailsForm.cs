@@ -31,6 +31,9 @@ namespace Cinema_Hub
             LoadAverageRating();
             LoadFavoriteStatus();
             LoadWatchlistStatus();
+            LoadUserRating();
+            LoadReviews();
+            LoadUserReview();
         }
         private void LoadPoster()
         {
@@ -75,7 +78,7 @@ namespace Cinema_Hub
         {
             using(var db = new CinemaHubEntities())
             {
-                User user = db.Users.Find(userId);
+                var user = db.Users.Find(userId);
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if(user == null || selectedMedia == null)
                 {
@@ -100,7 +103,7 @@ namespace Cinema_Hub
         {
             using (var db = new CinemaHubEntities())
             {
-                User user = db.Users.Find(userId);
+                var user = db.Users.Find(userId);
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if (user == null || selectedMedia == null)
                 {
@@ -124,7 +127,7 @@ namespace Cinema_Hub
         {
             using (var db = new CinemaHubEntities())
             {
-                User user = db.Users.Find(userId);
+                var user = db.Users.Find(userId);
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if (user == null || selectedMedia == null)
                 {
@@ -145,7 +148,7 @@ namespace Cinema_Hub
         {
             using (var db = new CinemaHubEntities())
             {
-                User user = db.Users.Find(userId);
+                var user = db.Users.Find(userId);
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if (user == null || selectedMedia == null)
                 {
@@ -161,6 +164,152 @@ namespace Cinema_Hub
                     favoriteButton.Text = "♡ Add to Favorites";
                 }
             }   
+        }
+
+        private void saveRatingButton_Click(object sender, EventArgs e)
+        {
+            using(var db = new CinemaHubEntities())
+            {
+                int score = (int)ratingNumericUpDown.Value;
+                Rating rating = db.Ratings.Find(userId, media.MediaId);
+                if(rating == null)
+                {
+                    Rating newRating = new Rating
+                    {
+                        UserId = userId,
+                        MediaId = media.MediaId,
+                        Score = score
+                    };
+                    db.Ratings.Add(newRating);
+                }
+                else
+                {
+                    rating.Score = score;
+                }
+                db.SaveChanges();
+                LoadAverageRating();
+                MessageBox.Show("Rating saved successfully.");
+            }
+        }
+
+        private void LoadUserRating()
+        {
+            using (var db = new CinemaHubEntities())
+            {
+                Rating rating = db.Ratings.Find(userId, media.MediaId);
+                if (rating != null)
+                {
+                    ratingNumericUpDown.Value = rating.Score;
+                }
+                else
+                {
+                    ratingNumericUpDown.Value = 1;
+                }
+            }   
+        }
+
+        private void saveReviewButton_Click(object sender, EventArgs e)
+        {
+            string reviewText = reviewTextBox.Text.Trim();
+            if(string.IsNullOrWhiteSpace(reviewText))
+            {
+                MessageBox.Show("Review cannot be empty.");
+                return;
+            } 
+            
+            using (var db = new CinemaHubEntities())
+            {
+                Review review = db.Reviews.FirstOrDefault(r => r.UserId == userId && r.MediaId == media.MediaId);
+                if (review == null)
+                {
+                    Review newReview = new Review
+                    {
+                        UserId = userId,
+                        MediaId = media.MediaId,
+                        ReviewText = reviewText,
+                        ReviewDate = DateTime.Now
+                    };
+                    db.Reviews.Add(newReview);
+                }
+                else
+                {
+                    review.ReviewText = reviewText;
+                    review.ReviewDate = DateTime.Now;
+                }
+                db.SaveChanges();
+            }
+            MessageBox.Show("Review saved successfully.");
+            LoadReviews();
+            LoadUserReview();
+        }
+
+        private void LoadReviews()
+        {
+            reviewsFlowLayoutPanel.Controls.Clear();
+            using (var db = new CinemaHubEntities())
+            {
+                var reviews = db.Reviews.Where(r => r.MediaId == media.MediaId).OrderByDescending(r => r.ReviewDate).ToList();
+                foreach (var review in reviews)
+                {
+                    var user = db.Users.Find(review.UserId);
+                    ReviewDisplay cardComment = new ReviewDisplay(review, user.Username);
+                    reviewsFlowLayoutPanel.Controls.Add(cardComment);
+                }
+            }
+        }
+
+        private void LoadUserReview()
+        {
+            using (var db = new CinemaHubEntities())
+            {
+                Review review = db.Reviews.FirstOrDefault(
+                    r => r.UserId == userId && r.MediaId == media.MediaId);
+
+                if (review != null)
+                {
+                    reviewTextBox.Text = review.ReviewText;
+                }
+                else
+                {
+                    reviewTextBox.Clear();
+                }
+            }
+        }
+
+        private void deleteReviewButton_Click(object sender, EventArgs e)
+        {
+            using (var db = new CinemaHubEntities())
+            {
+                Review review = db.Reviews.FirstOrDefault(
+                    r => r.UserId == userId && r.MediaId == media.MediaId);
+
+                if (review == null)
+                {
+                    MessageBox.Show("You have no review to delete.");
+                    return;
+                }
+
+                DialogResult result = MessageBox.Show(
+                    "Are you sure you want to delete your review?",
+                    "Delete Review",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question);
+
+                if (result == DialogResult.Yes)
+                {
+                    db.Reviews.Remove(review);
+                    db.SaveChanges();
+                }
+                else
+                {
+                    return;
+                }
+            }
+
+            LoadReviews();
+            LoadUserReview();
+
+            MessageBox.Show("Review deleted successfully.");
         }
     }
 }

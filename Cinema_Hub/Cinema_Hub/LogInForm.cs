@@ -39,14 +39,19 @@ namespace Cinema_Hub
             else
             {
                 invalidMessageLabel.Visible = false;
-                // Proceed with successful login logic here
+                this.Hide();
+                using(MainBrowseForm mainBrowseForm = new MainBrowseForm())
+                {
+                    mainBrowseForm.ShowDialog();
+                }
+                this.Show();
             }
         }
 
         public bool checkExistence(String usernameToCheck, String passwordToCheck)
         {
            var db = new CinemaHubEntities();
-            User[] users = db.Users.ToArray();
+            var users = db.Users.ToArray();
             if(users.Any(u => u.Username == usernameToCheck && u.PasswordHash == passwordToCheck))
             {
                 return true;

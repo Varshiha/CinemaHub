@@ -36,25 +36,28 @@
             this.languageComboBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.languageComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.languageComboBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.1F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.languageComboBox.Font = new System.Drawing.Font("Britannic Bold", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.languageComboBox.FormattingEnabled = true;
             this.languageComboBox.Items.AddRange(new object[] {
             "English",
             "Français",
             "Español"});
-            this.languageComboBox.Location = new System.Drawing.Point(3, 0);
+            this.languageComboBox.Location = new System.Drawing.Point(5, 0);
+            this.languageComboBox.Margin = new System.Windows.Forms.Padding(5, 7, 5, 7);
             this.languageComboBox.Name = "languageComboBox";
-            this.languageComboBox.Size = new System.Drawing.Size(300, 62);
+            this.languageComboBox.Size = new System.Drawing.Size(296, 45);
             this.languageComboBox.TabIndex = 0;
             this.languageComboBox.SelectionChangeCommitted += new System.EventHandler(this.languageComboBox_SelectionChangeCommitted);
             // 
             // LanguageSelector
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(16F, 31F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(25F, 68F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.languageComboBox);
+            this.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold);
+            this.Margin = new System.Windows.Forms.Padding(5, 7, 5, 7);
             this.Name = "LanguageSelector";
-            this.Size = new System.Drawing.Size(300, 45);
+            this.Size = new System.Drawing.Size(299, 58);
             this.ResumeLayout(false);
 
         }

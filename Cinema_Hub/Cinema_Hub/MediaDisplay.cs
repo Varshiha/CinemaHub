@@ -52,17 +52,22 @@ namespace Cinema_Hub
             }
         }
 
-        public void LoadAverageRating()
+        private void LoadAverageRating()
         {
-            if (media.Ratings.Any())
+            using (var db = new CinemaHubEntities())
             {
-                double average = media.Ratings.Average(r => r.Score);
-                averageRatingLabel.Text = $"★{average:F1}/10";
-            }
-            else
-            {
-                averageRatingLabel.Text = "Not rated yet";
+                Media selectedMedia = db.Media.Find(media.MediaId);
 
+                if (selectedMedia != null && selectedMedia.Ratings.Any())
+                {
+                    double average = selectedMedia.Ratings.Average(r => r.Score);
+
+                    averageRatingLabel.Text = $"★ {average:F1}/10";
+                }
+                else
+                {
+                    averageRatingLabel.Text = "Not rated yet";
+                }
             }
         }
 
@@ -72,6 +77,16 @@ namespace Cinema_Hub
             {
                 detailsForm.ShowDialog();
             }
+            LoadAverageRating();
         }
+
+        private void MediaDisplay_Load(object sender, EventArgs e)
+        {
+
+        }
+
+
+
+       
     }
 }
