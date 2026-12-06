@@ -122,6 +122,24 @@
     <Compile Include="Localization\LanguageSelector.Designer.cs">
       <DependentUpon>LanguageSelector.cs</DependentUpon>
     </Compile>
+    <Compile Include="MainBrowseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainBrowseForm.Designer.cs">
+      <DependentUpon>MainBrowseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MediaDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MediaDetailsForm.Designer.cs">
+      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MediaDisplay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MediaDisplay.Designer.cs">
+      <DependentUpon>MediaDisplay.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">
@@ -129,6 +147,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Localization\LanguageSelector.resx">
       <DependentUpon>LanguageSelector.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainBrowseForm.resx">
+      <DependentUpon>MainBrowseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MediaDetailsForm.resx">
+      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MediaDisplay.resx">
+      <DependentUpon>MediaDisplay.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

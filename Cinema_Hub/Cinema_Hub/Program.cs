@@ -25,6 +25,7 @@ namespace Cinema_Hub
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new SignUpForm());
+
         }
     }
 }
