@@ -13,12 +13,13 @@ namespace Cinema_Hub
 {
     public partial class MainBrowseForm : Form
     {
-        private int userId = 1;
+        private int userId = UserSession.UserId;
         private string selectedLibraryType;
         private string selectedMediaType = "All";
         public MainBrowseForm()
         {
             InitializeComponent();
+            MessageBox.Show($"User ID: {UserSession.UserId}\nUsername: {UserSession.Username}");
             LoadMediaDisplays();
             LoadGenres();
            
@@ -211,6 +212,13 @@ namespace Cinema_Hub
         private void top10ToolStripMenuItem_Click(object sender, EventArgs e)
         {
             LoadTop10();
+        }
+
+        private void logoutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            UserSession.Logout();
+            this.DialogResult = DialogResult.OK;
+            this.Close();
         }
     }
 }

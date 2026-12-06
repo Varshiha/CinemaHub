@@ -15,7 +15,7 @@ namespace Cinema_Hub
     public partial class MediaDetailsForm : Form
     {
         private Media media;
-        private int userId = 1; //temp
+        private int userId = UserSession.UserId;
         public MediaDetailsForm()
         {
             InitializeComponent();

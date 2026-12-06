@@ -21,9 +21,14 @@ namespace Cinema_Hub
 
         private void createAccountButton_Click(object sender, EventArgs e)
         {
-            SignUpForm signUpForm = new SignUpForm();
-            signUpForm.Show();
+           // SignUpForm signUpForm = new SignUpForm();
+            //signUpForm.Show();
             this.Hide();
+            using(SignUpForm signUpForm = new SignUpForm())
+            {
+                signUpForm.ShowDialog();
+            }
+            this.Show();
         }
 
         private void signInButton_Click(object sender, EventArgs e)
@@ -39,12 +44,33 @@ namespace Cinema_Hub
             else
             {
                 invalidMessageLabel.Visible = false;
+                using (var db = new CinemaHubEntities())
+                {
+                    var user = db.Users.FirstOrDefault(u => u.Username == username);
+                    if (user == null)
+                    {
+                        return;
+                    }
+                    UserSession.Login(user.UserId, user.Username);
+                }
                 this.Hide();
                 using(MainBrowseForm mainBrowseForm = new MainBrowseForm())
                 {
-                    mainBrowseForm.ShowDialog();
+                   DialogResult result = mainBrowseForm.ShowDialog();
+                    UserSession.Logout();
+
+                    if (result == DialogResult.OK)
+                    {
+                        usernameTextBox.Clear();
+                        passwordTextBox.Clear();
+                        this.Show();
+                    }
+                    else
+                    {
+                        this.Close();
+                    }
                 }
-                this.Show();
+                
             }
         }
 

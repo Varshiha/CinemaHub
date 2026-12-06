@@ -23,8 +23,6 @@ namespace Cinema_Hub
             usernameLabel.Text = username;
             reviewDateLabel.Text = review.ReviewDate.ToString("MMMM dd, yyyy");
             reviewCommentLabel.Text = review.ReviewText;
-            MessageBox.Show(review.ReviewText);
-
             reviewCommentLabel.Visible = true;
             reviewCommentLabel.ForeColor = Color.White;
             reviewCommentLabel.AutoSize = false;

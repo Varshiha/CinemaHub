@@ -49,9 +49,10 @@ namespace Cinema_Hub
 
         private void logInButton_Click(object sender, EventArgs e)
         {
-            LogInForm logIn = new LogInForm();
-            logIn.Show();
-            this.Hide();
+            //LogInForm logIn = new LogInForm();
+            //logIn.Show();
+            //this.Hide();
+            this.Close();
         }
 
         private bool checkExistence(String usernameToCheck, String emailToCheck)

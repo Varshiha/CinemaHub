@@ -46,7 +46,6 @@
             this.logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.searchTextBox = new System.Windows.Forms.TextBox();
             this.headerPanel = new System.Windows.Forms.Panel();
-            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.genreComboBox = new System.Windows.Forms.ComboBox();
             this.mediaFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
             this.libraryListView = new System.Windows.Forms.ListView();
@@ -55,6 +54,7 @@
             this.yearColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.typeColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.ratingColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.mainMenuStrip.SuspendLayout();
             this.headerPanel.SuspendLayout();
             this.SuspendLayout();
@@ -205,7 +205,7 @@
             this.myProfileToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.myProfileToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.myProfileToolStripMenuItem.Name = "myProfileToolStripMenuItem";
-            this.myProfileToolStripMenuItem.Size = new System.Drawing.Size(405, 76);
+            this.myProfileToolStripMenuItem.Size = new System.Drawing.Size(448, 76);
             this.myProfileToolStripMenuItem.Text = "My Profile";
             // 
             // logoutToolStripMenuItem
@@ -213,8 +213,9 @@
             this.logoutToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.logoutToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
-            this.logoutToolStripMenuItem.Size = new System.Drawing.Size(405, 76);
+            this.logoutToolStripMenuItem.Size = new System.Drawing.Size(448, 76);
             this.logoutToolStripMenuItem.Text = "Logout";
+            this.logoutToolStripMenuItem.Click += new System.EventHandler(this.logoutToolStripMenuItem_Click);
             // 
             // searchTextBox
             // 
@@ -240,16 +241,6 @@
             this.headerPanel.Padding = new System.Windows.Forms.Padding(20, 15, 20, 15);
             this.headerPanel.Size = new System.Drawing.Size(1568, 94);
             this.headerPanel.TabIndex = 4;
-            // 
-            // languageSelector
-            // 
-            this.languageSelector.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.languageSelector.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold);
-            this.languageSelector.Location = new System.Drawing.Point(1316, 22);
-            this.languageSelector.Margin = new System.Windows.Forms.Padding(5, 7, 5, 7);
-            this.languageSelector.Name = "languageSelector";
-            this.languageSelector.Size = new System.Drawing.Size(227, 58);
-            this.languageSelector.TabIndex = 3;
             // 
             // genreComboBox
             // 
@@ -325,6 +316,16 @@
             // 
             this.ratingColumn.Text = "Average Rating";
             this.ratingColumn.Width = 180;
+            // 
+            // languageSelector
+            // 
+            this.languageSelector.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.languageSelector.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold);
+            this.languageSelector.Location = new System.Drawing.Point(1316, 22);
+            this.languageSelector.Margin = new System.Windows.Forms.Padding(5, 7, 5, 7);
+            this.languageSelector.Name = "languageSelector";
+            this.languageSelector.Size = new System.Drawing.Size(227, 58);
+            this.languageSelector.TabIndex = 3;
             // 
             // MainBrowseForm
             // 
