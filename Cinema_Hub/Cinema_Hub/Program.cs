@@ -24,7 +24,7 @@ namespace Cinema_Hub
             Thread.CurrentThread.CurrentUICulture = new CultureInfo(language);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new SignUpForm());
+            Application.Run(new LogInForm());
         }
     }
 }
