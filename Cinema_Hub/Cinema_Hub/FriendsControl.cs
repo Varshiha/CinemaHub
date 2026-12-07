@@ -26,58 +26,8 @@ namespace Cinema_Hub
             }
 
             currentUser = UserSession.getCurrentUser();
-            //loadUsers();
+            
         }
-
-       /* private void searchUsersTextBox_TextChanged(object sender, EventArgs e)
-        {
-            String usernameToSearch = usernameTextBox.Text;
-            if (usernameToSearch == "")
-            {
-                MessageBox.Show("Please enter a username to search.");
-            }
-            using (var db = new CinemaHubEntities())
-            {
-                List<User> usersList = db.Users.Where(u => u.Username.Contains(usernameToSearch)).ToList();
-                if (usersList.Count == 0)
-                {
-                    MessageBox.Show("No users found with the given username.");
-                    return;
-                }
-                else
-                {
-                    usersListView.Items.Clear();
-                    foreach (User user in usersList)
-                    {
-                        String status = user.FriendsWithHigherId.Contains(currentUser) || user.FriendsWithLowerId.Contains(currentUser) ? "Added" : "Add";
-                        ListViewItem item = new ListViewItem(user.Username);
-                        item.SubItems.Add(user.UserId.ToString());
-                        item.SubItems.Add(status);
-                        usersListView.Items.Add(item);
-                    }
-                }
-            }
-        }*/
-
-       /* private void loadUsers()
-        {
-            using (var db = new CinemaHubEntities())
-            {
-                List<User> usersList = db.Users.ToList();
-                usersListView.Items.Clear();
-                foreach (User user in usersList)
-                {
-                    if (user != currentUser)
-                    {
-                        String status = user.FriendsWithHigherId.Contains(currentUser) || user.FriendsWithLowerId.Contains(currentUser) ? "Added" : "Add";
-                        ListViewItem item = new ListViewItem(user.Username);
-                        item.SubItems.Add(user.UserId.ToString());
-                        item.SubItems.Add(status);
-                        usersListView.Items.Add(item);
-                    }
-                }
-            }
-        }*/
 
         private void searchButton_Click(object sender, EventArgs e)
         {

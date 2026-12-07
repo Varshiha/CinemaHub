@@ -148,6 +148,12 @@
       <DependentUpon>ProfileControl.cs</DependentUpon>
     </Compile>
     <Compile Include="RecommendationsRepository.cs" />
+    <Compile Include="ReceivedRecommendationsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ReceivedRecommendationsControl.Designer.cs">
+      <DependentUpon>ReceivedRecommendationsControl.cs</DependentUpon>
+    </Compile>
     <Compile Include="ReviewDisplay.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -203,6 +209,9 @@
     <EmbeddedResource Include="Localization\Messages.resx" />
     <EmbeddedResource Include="LogInForm.resx">
       <DependentUpon>LogInForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReceivedRecommendationsControl.resx">
+      <DependentUpon>ReceivedRecommendationsControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ReviewDisplay.resx">
       <DependentUpon>ReviewDisplay.cs</DependentUpon>
