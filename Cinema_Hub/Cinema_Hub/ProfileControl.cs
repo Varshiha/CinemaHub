@@ -14,6 +14,7 @@ namespace Cinema_Hub
     public partial class ProfileControl : UserControl
     {
         User currentUser;
+        private FriendsRepository repository = new FriendsRepository();
 
         public ProfileControl()
         {
@@ -29,106 +30,14 @@ namespace Cinema_Hub
             {
                 welcomeLabel.Text = $"Welcome, {currentUser.Username}!";
                 showListCount();
+                usernameTextBox.Text = currentUser.Username;
+                emailTextBox.Text = currentUser.Email;
             }
         }
 
-        private void updateButton_Click(object sender, EventArgs e)
-        {
-            String newUsername = usernameTextBox.Text;
-            String newPassword = passwordTextBox.Text;
-            String newEmail = emailTextBox.Text;
-            String confirmPassword = confirmPasswordTextBox.Text;
 
-            if(newUsername == "" && newPassword == "" && newEmail == "" && confirmPassword == "")
-            {
-                MessageBox.Show("Please fill in all fields.");
-                return;
 
-            }
-
-            if(newUsername != "")
-            {
-                if(Credentials.checkExistence(newUsername, null))
-                {
-                    MessageBox.Show("Username already exists.");
-                    return;
-                }
-                if(!Credentials.checkUsername(newUsername))
-                {
-                    return;
-                }
-                else
-                {
-                    currentUser.Username = newUsername;
-                    MessageBox.Show("Username updated successfully. \nNew username: " + newUsername);
-
-                }
-            }
-
-            if(newEmail != "")
-            {
-                if (Credentials.checkExistence(null, newEmail))
-                {
-                    MessageBox.Show("Email already exists.");
-                    return;
-                }
-                if (!Credentials.checkValidEmail(newEmail))
-                {
-                    return;
-                }
-                else
-                {
-                    currentUser.Email = newEmail;
-                    MessageBox.Show("Email updated successfully. \nNew email: " + newEmail);
-
-                }
-            }
-
-            if(newPassword != "")
-            {
-                if (!Credentials.checkValidPassword(newPassword))
-                {
-                    return;
-                }
-                if (!Credentials.checkValidConfirmPassword(newPassword, confirmPassword))
-                {
-                    return;
-                }
-                else if(newPassword == currentUser.PasswordHash)
-                {
-                    MessageBox.Show("New password cannot be the same as the old password.");
-                    return;
-                }
-                else if(newPassword != confirmPassword)
-                {
-                    MessageBox.Show("Passwords do not match.");
-                    return;
-                }
-                else
-                {
-                    currentUser.PasswordHash = newPassword;
-                    MessageBox.Show("Password updated successfully.");
-                }
-            }
-
-        }
-
-       /* public void showFriends()
-        {
-            using (var db = new CinemaHubEntities())
-            {
-                var friends = db.Users.FriendsWithHigherId.Where(f => f.UserId == currentUser.UserId).ToList();
-                friendsListBox.Items.Clear();
-                foreach (var friend in friends)
-                {
-                    var friendUser = db.Users.FirstOrDefault(u => u.UserId == friend.FriendId);
-                    if (friendUser != null)
-                    {
-                        friendsListBox.Items.Add(friendUser.Username);
-                    }
-                }
-            }
-        }*/
+        public void LoadProfileFriends() { profileFriendsListBox.Items.Clear(); var friends = repository.GetFriends(UserSession.UserId); foreach (var friend in friends) { profileFriendsListBox.Items.Add(friend.Username); } }
 
         public void showListCount()
         {
