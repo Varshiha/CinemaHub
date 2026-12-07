@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainBrowseForm));
             this.mainMenuStrip = new System.Windows.Forms.MenuStrip();
             this.browseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.allMediaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -46,6 +47,7 @@
             this.logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.searchTextBox = new System.Windows.Forms.TextBox();
             this.headerPanel = new System.Windows.Forms.Panel();
+            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.genreComboBox = new System.Windows.Forms.ComboBox();
             this.mediaFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
             this.libraryListView = new System.Windows.Forms.ListView();
@@ -54,16 +56,14 @@
             this.yearColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.typeColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.ratingColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.mainMenuStrip.SuspendLayout();
             this.headerPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // mainMenuStrip
             // 
-            this.mainMenuStrip.AutoSize = false;
+            resources.ApplyResources(this.mainMenuStrip, "mainMenuStrip");
             this.mainMenuStrip.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
-            this.mainMenuStrip.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.mainMenuStrip.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.mainMenuStrip.ImageScalingSize = new System.Drawing.Size(40, 40);
             this.mainMenuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -72,11 +72,7 @@
             this.socialToolStripMenuItem,
             this.top10ToolStripMenuItem,
             this.accountToolStripMenuItem});
-            this.mainMenuStrip.Location = new System.Drawing.Point(0, 0);
             this.mainMenuStrip.Name = "mainMenuStrip";
-            this.mainMenuStrip.Size = new System.Drawing.Size(1568, 99);
-            this.mainMenuStrip.TabIndex = 0;
-            this.mainMenuStrip.Text = "maniMenuStrip";
             // 
             // browseToolStripMenuItem
             // 
@@ -87,8 +83,7 @@
             this.tVShowsToolStripMenuItem});
             this.browseToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.browseToolStripMenuItem.Name = "browseToolStripMenuItem";
-            this.browseToolStripMenuItem.Size = new System.Drawing.Size(195, 95);
-            this.browseToolStripMenuItem.Text = "Browse";
+            resources.ApplyResources(this.browseToolStripMenuItem, "browseToolStripMenuItem");
             // 
             // allMediaToolStripMenuItem
             // 
@@ -97,8 +92,7 @@
             this.allMediaToolStripMenuItem.CheckState = System.Windows.Forms.CheckState.Checked;
             this.allMediaToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.allMediaToolStripMenuItem.Name = "allMediaToolStripMenuItem";
-            this.allMediaToolStripMenuItem.Size = new System.Drawing.Size(397, 76);
-            this.allMediaToolStripMenuItem.Text = "All Media";
+            resources.ApplyResources(this.allMediaToolStripMenuItem, "allMediaToolStripMenuItem");
             this.allMediaToolStripMenuItem.Click += new System.EventHandler(this.allMediaToolStripMenuItem_Click);
             // 
             // moviesToolStripMenuItem
@@ -106,8 +100,7 @@
             this.moviesToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.moviesToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.moviesToolStripMenuItem.Name = "moviesToolStripMenuItem";
-            this.moviesToolStripMenuItem.Size = new System.Drawing.Size(397, 76);
-            this.moviesToolStripMenuItem.Text = "Movies";
+            resources.ApplyResources(this.moviesToolStripMenuItem, "moviesToolStripMenuItem");
             this.moviesToolStripMenuItem.Click += new System.EventHandler(this.moviesToolStripMenuItem_Click);
             // 
             // tVShowsToolStripMenuItem
@@ -115,8 +108,7 @@
             this.tVShowsToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.tVShowsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.tVShowsToolStripMenuItem.Name = "tVShowsToolStripMenuItem";
-            this.tVShowsToolStripMenuItem.Size = new System.Drawing.Size(397, 76);
-            this.tVShowsToolStripMenuItem.Text = "TV Shows";
+            resources.ApplyResources(this.tVShowsToolStripMenuItem, "tVShowsToolStripMenuItem");
             this.tVShowsToolStripMenuItem.Click += new System.EventHandler(this.tVShowsToolStripMenuItem_Click);
             // 
             // myLibraryToolStripMenuItem
@@ -126,16 +118,14 @@
             this.watchlistToolStripMenuItem});
             this.myLibraryToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.myLibraryToolStripMenuItem.Name = "myLibraryToolStripMenuItem";
-            this.myLibraryToolStripMenuItem.Size = new System.Drawing.Size(267, 95);
-            this.myLibraryToolStripMenuItem.Text = "My Library";
+            resources.ApplyResources(this.myLibraryToolStripMenuItem, "myLibraryToolStripMenuItem");
             // 
             // favoritesToolStripMenuItem
             // 
             this.favoritesToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.favoritesToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.favoritesToolStripMenuItem.Name = "favoritesToolStripMenuItem";
-            this.favoritesToolStripMenuItem.Size = new System.Drawing.Size(386, 76);
-            this.favoritesToolStripMenuItem.Text = "Favorites";
+            resources.ApplyResources(this.favoritesToolStripMenuItem, "favoritesToolStripMenuItem");
             this.favoritesToolStripMenuItem.Click += new System.EventHandler(this.favoritesToolStripMenuItem_Click);
             // 
             // watchlistToolStripMenuItem
@@ -143,8 +133,7 @@
             this.watchlistToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.watchlistToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.watchlistToolStripMenuItem.Name = "watchlistToolStripMenuItem";
-            this.watchlistToolStripMenuItem.Size = new System.Drawing.Size(386, 76);
-            this.watchlistToolStripMenuItem.Text = "Watchlist";
+            resources.ApplyResources(this.watchlistToolStripMenuItem, "watchlistToolStripMenuItem");
             this.watchlistToolStripMenuItem.Click += new System.EventHandler(this.watchlistToolStripMenuItem_Click);
             // 
             // socialToolStripMenuItem
@@ -155,39 +144,34 @@
             this.receivedRecommendationsToolStripMenuItem});
             this.socialToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.socialToolStripMenuItem.Name = "socialToolStripMenuItem";
-            this.socialToolStripMenuItem.Size = new System.Drawing.Size(167, 95);
-            this.socialToolStripMenuItem.Text = "Social";
+            resources.ApplyResources(this.socialToolStripMenuItem, "socialToolStripMenuItem");
             // 
             // friendsToolStripMenuItem
             // 
             this.friendsToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.friendsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.friendsToolStripMenuItem.Name = "friendsToolStripMenuItem";
-            this.friendsToolStripMenuItem.Size = new System.Drawing.Size(742, 76);
-            this.friendsToolStripMenuItem.Text = "Friends";
+            resources.ApplyResources(this.friendsToolStripMenuItem, "friendsToolStripMenuItem");
             // 
             // recommendationListsToolStripMenuItem
             // 
             this.recommendationListsToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.recommendationListsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.recommendationListsToolStripMenuItem.Name = "recommendationListsToolStripMenuItem";
-            this.recommendationListsToolStripMenuItem.Size = new System.Drawing.Size(742, 76);
-            this.recommendationListsToolStripMenuItem.Text = "Recommendation Lists";
+            resources.ApplyResources(this.recommendationListsToolStripMenuItem, "recommendationListsToolStripMenuItem");
             // 
             // receivedRecommendationsToolStripMenuItem
             // 
             this.receivedRecommendationsToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.receivedRecommendationsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.receivedRecommendationsToolStripMenuItem.Name = "receivedRecommendationsToolStripMenuItem";
-            this.receivedRecommendationsToolStripMenuItem.Size = new System.Drawing.Size(742, 76);
-            this.receivedRecommendationsToolStripMenuItem.Text = "Received Recommendations";
+            resources.ApplyResources(this.receivedRecommendationsToolStripMenuItem, "receivedRecommendationsToolStripMenuItem");
             // 
             // top10ToolStripMenuItem
             // 
             this.top10ToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.top10ToolStripMenuItem.Name = "top10ToolStripMenuItem";
-            this.top10ToolStripMenuItem.Size = new System.Drawing.Size(177, 95);
-            this.top10ToolStripMenuItem.Text = "Top 10";
+            resources.ApplyResources(this.top10ToolStripMenuItem, "top10ToolStripMenuItem");
             this.top10ToolStripMenuItem.Click += new System.EventHandler(this.top10ToolStripMenuItem_Click);
             // 
             // accountToolStripMenuItem
@@ -197,37 +181,29 @@
             this.logoutToolStripMenuItem});
             this.accountToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.accountToolStripMenuItem.Name = "accountToolStripMenuItem";
-            this.accountToolStripMenuItem.Size = new System.Drawing.Size(207, 95);
-            this.accountToolStripMenuItem.Text = "Account";
+            resources.ApplyResources(this.accountToolStripMenuItem, "accountToolStripMenuItem");
             // 
             // myProfileToolStripMenuItem
             // 
             this.myProfileToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.myProfileToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.myProfileToolStripMenuItem.Name = "myProfileToolStripMenuItem";
-            this.myProfileToolStripMenuItem.Size = new System.Drawing.Size(448, 76);
-            this.myProfileToolStripMenuItem.Text = "My Profile";
+            resources.ApplyResources(this.myProfileToolStripMenuItem, "myProfileToolStripMenuItem");
             // 
             // logoutToolStripMenuItem
             // 
             this.logoutToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.logoutToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
-            this.logoutToolStripMenuItem.Size = new System.Drawing.Size(448, 76);
-            this.logoutToolStripMenuItem.Text = "Logout";
+            resources.ApplyResources(this.logoutToolStripMenuItem, "logoutToolStripMenuItem");
             this.logoutToolStripMenuItem.Click += new System.EventHandler(this.logoutToolStripMenuItem_Click);
             // 
             // searchTextBox
             // 
-            this.searchTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
+            resources.ApplyResources(this.searchTextBox, "searchTextBox");
             this.searchTextBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.searchTextBox.Font = new System.Drawing.Font("Britannic Bold", 9.900001F);
             this.searchTextBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(39)))), ((int)(((byte)(32)))));
-            this.searchTextBox.Location = new System.Drawing.Point(23, 23);
             this.searchTextBox.Name = "searchTextBox";
-            this.searchTextBox.Size = new System.Drawing.Size(963, 44);
-            this.searchTextBox.TabIndex = 1;
             this.searchTextBox.TextChanged += new System.EventHandler(this.searchTextBox_TextChanged);
             // 
             // headerPanel
@@ -235,37 +211,29 @@
             this.headerPanel.Controls.Add(this.languageSelector);
             this.headerPanel.Controls.Add(this.genreComboBox);
             this.headerPanel.Controls.Add(this.searchTextBox);
-            this.headerPanel.Dock = System.Windows.Forms.DockStyle.Top;
-            this.headerPanel.Location = new System.Drawing.Point(0, 99);
+            resources.ApplyResources(this.headerPanel, "headerPanel");
             this.headerPanel.Name = "headerPanel";
-            this.headerPanel.Padding = new System.Windows.Forms.Padding(20, 15, 20, 15);
-            this.headerPanel.Size = new System.Drawing.Size(1568, 94);
-            this.headerPanel.TabIndex = 4;
+            // 
+            // languageSelector
+            // 
+            resources.ApplyResources(this.languageSelector, "languageSelector");
+            this.languageSelector.Name = "languageSelector";
             // 
             // genreComboBox
             // 
-            this.genreComboBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            resources.ApplyResources(this.genreComboBox, "genreComboBox");
             this.genreComboBox.BackColor = System.Drawing.SystemColors.Window;
             this.genreComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.genreComboBox.Font = new System.Drawing.Font("Britannic Bold", 9.900001F);
             this.genreComboBox.FormattingEnabled = true;
             this.genreComboBox.Items.AddRange(new object[] {
-            ""});
-            this.genreComboBox.Location = new System.Drawing.Point(1003, 22);
+            resources.GetString("genreComboBox.Items")});
             this.genreComboBox.Name = "genreComboBox";
-            this.genreComboBox.Size = new System.Drawing.Size(294, 45);
-            this.genreComboBox.TabIndex = 2;
             this.genreComboBox.SelectedIndexChanged += new System.EventHandler(this.genreComboBox_SelectedIndexChanged);
             // 
             // mediaFlowLayoutPanel
             // 
-            this.mediaFlowLayoutPanel.AutoScroll = true;
-            this.mediaFlowLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.mediaFlowLayoutPanel.Location = new System.Drawing.Point(0, 193);
+            resources.ApplyResources(this.mediaFlowLayoutPanel, "mediaFlowLayoutPanel");
             this.mediaFlowLayoutPanel.Name = "mediaFlowLayoutPanel";
-            this.mediaFlowLayoutPanel.Padding = new System.Windows.Forms.Padding(10);
-            this.mediaFlowLayoutPanel.Size = new System.Drawing.Size(1568, 719);
-            this.mediaFlowLayoutPanel.TabIndex = 5;
             // 
             // libraryListView
             // 
@@ -276,73 +244,48 @@
             this.yearColumn,
             this.typeColumn,
             this.ratingColumn});
-            this.libraryListView.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.libraryListView.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            resources.ApplyResources(this.libraryListView, "libraryListView");
             this.libraryListView.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.libraryListView.FullRowSelect = true;
             this.libraryListView.HideSelection = false;
-            this.libraryListView.Location = new System.Drawing.Point(0, 193);
             this.libraryListView.MultiSelect = false;
             this.libraryListView.Name = "libraryListView";
-            this.libraryListView.Size = new System.Drawing.Size(1568, 719);
-            this.libraryListView.TabIndex = 0;
             this.libraryListView.UseCompatibleStateImageBehavior = false;
             this.libraryListView.View = System.Windows.Forms.View.Details;
-            this.libraryListView.Visible = false;
-            this.libraryListView.SelectedIndexChanged += new System.EventHandler(this.libraryListView_SelectedIndexChanged);
             this.libraryListView.DoubleClick += new System.EventHandler(this.libraryListView_DoubleClick);
             // 
             // titleColumn
             // 
-            this.titleColumn.Text = "Title";
-            this.titleColumn.Width = 350;
+            resources.ApplyResources(this.titleColumn, "titleColumn");
             // 
             // genreColumn
             // 
-            this.genreColumn.Text = "Genre";
-            this.genreColumn.Width = 180;
+            resources.ApplyResources(this.genreColumn, "genreColumn");
             // 
             // yearColumn
             // 
-            this.yearColumn.Text = "Year";
-            this.yearColumn.Width = 100;
+            resources.ApplyResources(this.yearColumn, "yearColumn");
             // 
             // typeColumn
             // 
-            this.typeColumn.Text = "Type";
-            this.typeColumn.Width = 150;
+            resources.ApplyResources(this.typeColumn, "typeColumn");
             // 
             // ratingColumn
             // 
-            this.ratingColumn.Text = "Average Rating";
-            this.ratingColumn.Width = 180;
-            // 
-            // languageSelector
-            // 
-            this.languageSelector.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.languageSelector.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold);
-            this.languageSelector.Location = new System.Drawing.Point(1316, 22);
-            this.languageSelector.Margin = new System.Windows.Forms.Padding(5, 7, 5, 7);
-            this.languageSelector.Name = "languageSelector";
-            this.languageSelector.Size = new System.Drawing.Size(227, 58);
-            this.languageSelector.TabIndex = 3;
+            resources.ApplyResources(this.ratingColumn, "ratingColumn");
             // 
             // MainBrowseForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(16F, 31F);
+            resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
-            this.ClientSize = new System.Drawing.Size(1568, 912);
             this.Controls.Add(this.libraryListView);
             this.Controls.Add(this.mediaFlowLayoutPanel);
             this.Controls.Add(this.headerPanel);
             this.Controls.Add(this.mainMenuStrip);
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.MainMenuStrip = this.mainMenuStrip;
-            this.MinimumSize = new System.Drawing.Size(1600, 1000);
             this.Name = "MainBrowseForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "CinemaHub";
             this.mainMenuStrip.ResumeLayout(false);
             this.mainMenuStrip.PerformLayout();
             this.headerPanel.ResumeLayout(false);

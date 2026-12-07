@@ -117,4 +117,172 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="posterPictureBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 9</value>
+  </data>
+  <data name="posterPictureBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>468, 644</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="posterPictureBox.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="posterPictureBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.Name" xml:space="preserve">
+    <value>posterPictureBox</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="titleLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Banner, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="titleLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>27, 656</value>
+  </data>
+  <data name="titleLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>458, 87</value>
+  </data>
+  <data name="titleLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="titleLabel.Text" xml:space="preserve">
+    <value>Movie Title</value>
+  </data>
+  <data name="titleLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.Name" xml:space="preserve">
+    <value>titleLabel</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="genreYearLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Banner, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="genreYearLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>24, 721</value>
+  </data>
+  <data name="genreYearLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>461, 63</value>
+  </data>
+  <data name="genreYearLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="genreYearLabel.Text" xml:space="preserve">
+    <value>Comedy | 2004</value>
+  </data>
+  <data name="genreYearLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;genreYearLabel.Name" xml:space="preserve">
+    <value>genreYearLabel</value>
+  </data>
+  <data name="&gt;&gt;genreYearLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;genreYearLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;genreYearLabel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="averageRatingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Banner, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="averageRatingLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 774</value>
+  </data>
+  <data name="averageRatingLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>467, 68</value>
+  </data>
+  <data name="averageRatingLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="averageRatingLabel.Text" xml:space="preserve">
+    <value>★ Not rated yet</value>
+  </data>
+  <data name="averageRatingLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.Name" xml:space="preserve">
+    <value>averageRatingLabel</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="viewDetailsButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="viewDetailsButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.1pt, style=Bold</value>
+  </data>
+  <data name="viewDetailsButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 855</value>
+  </data>
+  <data name="viewDetailsButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>468, 77</value>
+  </data>
+  <data name="viewDetailsButton.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="viewDetailsButton.Text" xml:space="preserve">
+    <value>View Details</value>
+  </data>
+  <data name="&gt;&gt;viewDetailsButton.Name" xml:space="preserve">
+    <value>viewDetailsButton</value>
+  </data>
+  <data name="&gt;&gt;viewDetailsButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;viewDetailsButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;viewDetailsButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>16, 31</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>18, 18, 18, 18</value>
+  </data>
+  <data name="$this.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 20, 20, 20</value>
+  </data>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>508, 946</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>MediaDisplay</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>

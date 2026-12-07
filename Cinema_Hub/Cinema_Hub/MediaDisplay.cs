@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Cinema_Hub.Data;
 using System.IO;
+using Cinema_Hub.Localization;
 
 namespace Cinema_Hub
 {
@@ -25,7 +26,7 @@ namespace Cinema_Hub
         {
             this.media = media;
             titleLabel.Text = media.Title;
-            genreYearLabel.Text = $"{media.Genre} • {media.ReleaseYear}";
+            genreYearLabel.Text = $"{MediaTranslation.TranslateGenre(media.Genre)} • {media.ReleaseYear}";
             LoadPoster();
             LoadAverageRating();
 
@@ -66,7 +67,7 @@ namespace Cinema_Hub
                 }
                 else
                 {
-                    averageRatingLabel.Text = "Not rated yet";
+                    averageRatingLabel.Text = Messages.NotRatedYet;
                 }
             }
         }
@@ -79,14 +80,5 @@ namespace Cinema_Hub
             }
             LoadAverageRating();
         }
-
-        private void MediaDisplay_Load(object sender, EventArgs e)
-        {
-
-        }
-
-
-
-       
     }
 }

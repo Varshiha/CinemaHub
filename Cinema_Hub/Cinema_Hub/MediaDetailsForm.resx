@@ -117,4 +117,505 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1168, 1470</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="favoriteButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="mediaInfoLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;yourReviewLabel.Name" xml:space="preserve">
+    <value>yourReviewLabel</value>
+  </data>
+  <data name="favoriteButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.Name" xml:space="preserve">
+    <value>posterPictureBox</value>
+  </data>
+  <data name="averageRatingLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;communityReviewsLabel.Name" xml:space="preserve">
+    <value>communityReviewsLabel</value>
+  </data>
+  <data name="&gt;&gt;favoriteButton.Name" xml:space="preserve">
+    <value>favoriteButton</value>
+  </data>
+  <data name="synopsisTextLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>723, 151</value>
+  </data>
+  <data name="deleteReviewButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="saveRatingButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="posterPictureBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="watchlistButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>402, 423</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;reviewTextBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="watchlistButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>748, 60</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="saveRatingButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 8.1pt, style=Bold</value>
+  </data>
+  <data name="mediaInfoLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>399, 107</value>
+  </data>
+  <data name="&gt;&gt;synopsisTextLabel.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="separatorLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="titleLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 18pt, style=Bold</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="saveRatingButton.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;reviewsFlowLayoutPanel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="yourReviewLabel.Text" xml:space="preserve">
+    <value>Your Review</value>
+  </data>
+  <data name="&gt;&gt;ratingNumericUpDown.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="reviewTextBox.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;communityReviewsLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="titleLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;mediaInfoLabel.Name" xml:space="preserve">
+    <value>mediaInfoLabel</value>
+  </data>
+  <data name="&gt;&gt;mediaInfoLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="ratingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.1pt</value>
+  </data>
+  <data name="&gt;&gt;ratingNumericUpDown.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="posterPictureBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>330, 540</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>MediaDetailsForm</value>
+  </data>
+  <data name="&gt;&gt;yourReviewLabel.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;ratingLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="favoriteButton.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="separatorLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>748, 3</value>
+  </data>
+  <data name="synopsisTextLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.1pt</value>
+  </data>
+  <data name="&gt;&gt;ratingLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1101, 533</value>
+  </data>
+  <data name="favoriteButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>748, 60</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;favoriteButton.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterParent</value>
+  </data>
+  <data name="favoriteButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>402, 357</value>
+  </data>
+  <data name="&gt;&gt;reviewTextBox.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;separatorLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.Name" xml:space="preserve">
+    <value>averageRatingLabel</value>
+  </data>
+  <data name="&gt;&gt;separatorLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="communityReviewsLabel.Text" xml:space="preserve">
+    <value>Community Reviews</value>
+  </data>
+  <data name="&gt;&gt;watchlistButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="&gt;&gt;communityReviewsLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 901</value>
+  </data>
+  <data name="yourReviewLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 583</value>
+  </data>
+  <data name="averageRatingLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>874, 103</value>
+  </data>
+  <data name="yourReviewLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="posterPictureBox.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="reviewTextBox.ScrollBars" type="System.Windows.Forms.ScrollBars, System.Windows.Forms">
+    <value>Vertical</value>
+  </data>
+  <data name="&gt;&gt;synopsisTextLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="titleLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>760, 77</value>
+  </data>
+  <data name="reviewTextBox.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Media Details</value>
+  </data>
+  <data name="watchlistButton.Text" xml:space="preserve">
+    <value>+ Add to watchlist</value>
+  </data>
+  <data name="saveRatingButton.Text" xml:space="preserve">
+    <value>Save Rating</value>
+  </data>
+  <data name="&gt;&gt;deleteReviewButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;saveRatingButton.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="averageRatingLabel.Text" xml:space="preserve">
+    <value>★ Not rated yet</value>
+  </data>
+  <data name="favoriteButton.Text" xml:space="preserve">
+    <value>♡ Add to Favorites</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="mediaInfoLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>418, 56</value>
+  </data>
+  <data name="saveReviewButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>577, 792</value>
+  </data>
+  <data name="averageRatingLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>282, 60</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>16, 31</value>
+  </data>
+  <data name="&gt;&gt;ratingLabel.Name" xml:space="preserve">
+    <value>ratingLabel</value>
+  </data>
+  <data name="ratingNumericUpDown.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 38</value>
+  </data>
+  <data name="saveReviewButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>262, 60</value>
+  </data>
+  <data name="&gt;&gt;reviewsFlowLayoutPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;reviewTextBox.Name" xml:space="preserve">
+    <value>reviewTextBox</value>
+  </data>
+  <data name="yourReviewLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="synopsisTextLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="watchlistButton.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;reviewsFlowLayoutPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="separatorLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>393, 183</value>
+  </data>
+  <data name="ratingNumericUpDown.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="titleLabel.Text" xml:space="preserve">
+    <value>Movie Title</value>
+  </data>
+  <data name="averageRatingLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="communityReviewsLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;deleteReviewButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="watchlistButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;synopsisTextLabel.Name" xml:space="preserve">
+    <value>synopsisTextLabel</value>
+  </data>
+  <data name="&gt;&gt;synopsisTextLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;yourReviewLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="ratingLabel.Text" xml:space="preserve">
+    <value>Your rating: </value>
+  </data>
+  <data name="ratingLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>523, 535</value>
+  </data>
+  <data name="averageRatingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="deleteReviewButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>277, 60</value>
+  </data>
+  <data name="&gt;&gt;averageRatingLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="communityReviewsLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>378, 66</value>
+  </data>
+  <data name="&gt;&gt;separatorLabel.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;deleteReviewButton.Name" xml:space="preserve">
+    <value>deleteReviewButton</value>
+  </data>
+  <data name="&gt;&gt;favoriteButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;yourReviewLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="saveReviewButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="saveReviewButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="deleteReviewButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>864, 792</value>
+  </data>
+  <data name="synopsisTextLabel.Text" xml:space="preserve">
+    <value>Synopsis</value>
+  </data>
+  <data name="deleteReviewButton.Text" xml:space="preserve">
+    <value>Delete Review</value>
+  </data>
+  <data name="ratingLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 38</value>
+  </data>
+  <data name="&gt;&gt;ratingNumericUpDown.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="yourReviewLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 66</value>
+  </data>
+  <data name="saveReviewButton.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;saveRatingButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ratingLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="saveRatingButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>309, 45</value>
+  </data>
+  <data name="&gt;&gt;separatorLabel.Name" xml:space="preserve">
+    <value>separatorLabel</value>
+  </data>
+  <data name="&gt;&gt;saveReviewButton.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;saveReviewButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="mediaInfoLabel.Text" xml:space="preserve">
+    <value>Genre | Year | Type</value>
+  </data>
+  <data name="deleteReviewButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="deleteReviewButton.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="ratingNumericUpDown.Location" type="System.Drawing.Point, System.Drawing">
+    <value>723, 532</value>
+  </data>
+  <data name="communityReviewsLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;saveReviewButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;mediaInfoLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;reviewsFlowLayoutPanel.Name" xml:space="preserve">
+    <value>reviewsFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;saveRatingButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="saveReviewButton.Text" xml:space="preserve">
+    <value>Save Review</value>
+  </data>
+  <data name="&gt;&gt;watchlistButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;mediaInfoLabel.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="watchlistButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;titleLabel.Name" xml:space="preserve">
+    <value>titleLabel</value>
+  </data>
+  <data name="reviewTextBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 652</value>
+  </data>
+  <data name="&gt;&gt;communityReviewsLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="posterPictureBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>30, 30</value>
+  </data>
+  <data name="titleLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;saveRatingButton.Name" xml:space="preserve">
+    <value>saveRatingButton</value>
+  </data>
+  <data name="&gt;&gt;ratingNumericUpDown.Name" xml:space="preserve">
+    <value>ratingNumericUpDown</value>
+  </data>
+  <data name="mediaInfoLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;watchlistButton.Name" xml:space="preserve">
+    <value>watchlistButton</value>
+  </data>
+  <data name="mediaInfoLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="yourReviewLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="titleLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>390, 30</value>
+  </data>
+  <data name="&gt;&gt;saveReviewButton.Name" xml:space="preserve">
+    <value>saveReviewButton</value>
+  </data>
+  <data name="&gt;&gt;ratingLabel.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="communityReviewsLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 823</value>
+  </data>
+  <data name="&gt;&gt;watchlistButton.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;favoriteButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="synopsisTextLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>400, 203</value>
+  </data>
+  <data name="saveRatingButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>832, 526</value>
+  </data>
+  <data name="&gt;&gt;reviewTextBox.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;deleteReviewButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;posterPictureBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="reviewTextBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1101, 117</value>
+  </data>
+  <data name="communityReviewsLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
 </root>

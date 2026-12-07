@@ -117,4 +117,129 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="separatorPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 75</value>
+  </data>
+  <data name="separatorPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>889, 3</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="separatorPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;separatorPanel.Name" xml:space="preserve">
+    <value>separatorPanel</value>
+  </data>
+  <data name="&gt;&gt;separatorPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;separatorPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;separatorPanel.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="usernameLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Banner, 9.900001pt, style=Bold</value>
+  </data>
+  <data name="usernameLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 12</value>
+  </data>
+  <data name="usernameLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>600, 60</value>
+  </data>
+  <data name="usernameLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="usernameLabel.Text" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="usernameLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;usernameLabel.Name" xml:space="preserve">
+    <value>usernameLabel</value>
+  </data>
+  <data name="&gt;&gt;usernameLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;usernameLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;usernameLabel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="reviewDateLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Banner, 8.099999pt, style=Bold</value>
+  </data>
+  <data name="reviewDateLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>660, 13</value>
+  </data>
+  <data name="reviewDateLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>271, 62</value>
+  </data>
+  <data name="reviewDateLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="reviewDateLabel.Text" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="reviewDateLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;reviewDateLabel.Name" xml:space="preserve">
+    <value>reviewDateLabel</value>
+  </data>
+  <data name="&gt;&gt;reviewDateLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;reviewDateLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;reviewDateLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="reviewCommentLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Times New Roman, 8.1pt</value>
+  </data>
+  <data name="reviewCommentLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 90</value>
+  </data>
+  <data name="reviewCommentLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>889, 90</value>
+  </data>
+  <data name="reviewCommentLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="reviewCommentLabel.Text" xml:space="preserve">
+    <value>Sample review</value>
+  </data>
+  <data name="&gt;&gt;reviewCommentLabel.Name" xml:space="preserve">
+    <value>reviewCommentLabel</value>
+  </data>
+  <data name="&gt;&gt;reviewCommentLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;reviewCommentLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;reviewCommentLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>16, 31</value>
+  </data>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>950, 222</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ReviewDisplay</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>

@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Cinema_Hub.Data;
 using System.IO;
+using Cinema_Hub.Localization;
 
 namespace Cinema_Hub
 {
@@ -25,8 +26,7 @@ namespace Cinema_Hub
         {
             this.media = media;
             titleLabel.Text = media.Title;
-            mediaInfoLabel.Text = $"{media.Genre} • {media.ReleaseYear} • {media.MediaType}";
-            synopsisTextLabel.Text = $"Synopsis: {media.Synopsis}";
+            mediaInfoLabel.Text = $"{MediaTranslation.TranslateGenre(media.Genre)} • {media.ReleaseYear} • {MediaTranslation.TranslateMediaType(media.MediaType)}"; synopsisTextLabel.Text = $"{Messages.Synopsis}: {media.Synopsis}";
             LoadPoster();
             LoadAverageRating();
             LoadFavoriteStatus();
@@ -69,7 +69,7 @@ namespace Cinema_Hub
                 }
                 else
                 {
-                    averageRatingLabel.Text = "Not rated yet";
+                    averageRatingLabel.Text = Messages.NotRatedYet;
                 }
             }
         }
@@ -82,18 +82,18 @@ namespace Cinema_Hub
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if(user == null || selectedMedia == null)
                 {
-                    MessageBox.Show("User or media not found.");
+                    MessageBox.Show(Messages.UserOrMediaNotFound);
                     return;
                 }
                 if (user.Favorites.Contains(selectedMedia))
                 {
                     user.Favorites.Remove(selectedMedia);
-                    favoriteButton.Text = "♡ Add to Favorites";
+                    favoriteButton.Text = Messages.AddToFavorites;
                 }
                 else
                 {
                     user.Favorites.Add(selectedMedia);
-                    favoriteButton.Text = " ♥ Remove from Favorites";
+                    favoriteButton.Text = Messages.RemoveFromFavorites;
                 }
                 db.SaveChanges();
             }
@@ -107,18 +107,18 @@ namespace Cinema_Hub
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if (user == null || selectedMedia == null)
                 {
-                    MessageBox.Show("User or media not found.");
+                    MessageBox.Show(Messages.UserOrMediaNotFound);
                     return;
                 }
                 if (user.Watchlist.Contains(selectedMedia))
                 {
                     user.Watchlist.Remove(selectedMedia);
-                    watchlistButton.Text = "+ Add to Watchlist";
+                    watchlistButton.Text = Messages.AddToWatchlist;
                 }
                 else
                 {
                     user.Watchlist.Add(selectedMedia);
-                    watchlistButton.Text = " - Remove from Watchlist";
+                    watchlistButton.Text = Messages.RemoveFromWatchlist;
                 }
                 db.SaveChanges();
             }
@@ -131,16 +131,16 @@ namespace Cinema_Hub
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if (user == null || selectedMedia == null)
                 {
-                    MessageBox.Show("User or media not found.");
+                    MessageBox.Show(Messages.UserOrMediaNotFound);
                     return;
                 }
                 if (user.Watchlist.Contains(selectedMedia))
                 {
-                    watchlistButton.Text = " - Remove from Watchlist";
+                    watchlistButton.Text = Messages.RemoveFromWatchlist;
                 }
                 else
                 {
-                    watchlistButton.Text = "+ Add to Watchlist";
+                    watchlistButton.Text = Messages.AddToWatchlist;
                 }
             }
         }
@@ -152,16 +152,16 @@ namespace Cinema_Hub
                 Media selectedMedia = db.Media.Find(media.MediaId);
                 if (user == null || selectedMedia == null)
                 {
-                    MessageBox.Show("User or media not found.");
+                    MessageBox.Show(Messages.UserOrMediaNotFound);
                     return;
                 }
                 if (user.Favorites.Contains(selectedMedia))
                 {
-                    favoriteButton.Text = " ♥ Remove from Favorites";
+                    favoriteButton.Text = Messages.RemoveFromFavorites;
                 }
                 else
                 {
-                    favoriteButton.Text = "♡ Add to Favorites";
+                    favoriteButton.Text = Messages.AddToFavorites;
                 }
             }   
         }
@@ -188,7 +188,7 @@ namespace Cinema_Hub
                 }
                 db.SaveChanges();
                 LoadAverageRating();
-                MessageBox.Show("Rating saved successfully.");
+                MessageBox.Show(Messages.RatingSaved);
             }
         }
 
@@ -213,7 +213,7 @@ namespace Cinema_Hub
             string reviewText = reviewTextBox.Text.Trim();
             if(string.IsNullOrWhiteSpace(reviewText))
             {
-                MessageBox.Show("Review cannot be empty.");
+                MessageBox.Show(Messages.ReviewEmpty);
                 return;
             } 
             
@@ -238,7 +238,6 @@ namespace Cinema_Hub
                 }
                 db.SaveChanges();
             }
-            MessageBox.Show("Review saved successfully.");
             LoadReviews();
             LoadUserReview();
         }
@@ -285,16 +284,11 @@ namespace Cinema_Hub
 
                 if (review == null)
                 {
-                    MessageBox.Show("You have no review to delete.");
+                    MessageBox.Show(Messages.NoReviewToDelete);
                     return;
                 }
 
-                DialogResult result = MessageBox.Show(
-                    "Are you sure you want to delete your review?",
-                    "Delete Review",
-                    MessageBoxButtons.YesNo,
-                    MessageBoxIcon.Question);
-
+                DialogResult result = MessageBox.Show( Messages.ConfirmDeleteReview,Messages.DeleteReview,MessageBoxButtons.YesNo,MessageBoxIcon.Question);
                 if (result == DialogResult.Yes)
                 {
                     db.Reviews.Remove(review);
@@ -309,7 +303,7 @@ namespace Cinema_Hub
             LoadReviews();
             LoadUserReview();
 
-            MessageBox.Show("Review deleted successfully.");
+            MessageBox.Show(Messages.ReviewDeleted);
         }
     }
 }

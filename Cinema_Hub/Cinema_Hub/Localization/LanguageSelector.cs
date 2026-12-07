@@ -41,19 +41,20 @@ namespace Cinema_Hub.Localization
 
         private void languageComboBox_SelectionChangeCommitted(object sender, EventArgs e)
         {
+            string language = "en-CA";
             switch (languageComboBox.SelectedIndex)
             {
                 case 0:
-                    ChangeLanguage.UpdateConfig("language", "en-CA");
+                    language = "en-CA";
                     break;
                 case 1:
-                    ChangeLanguage.UpdateConfig("language", "fr-CA");
+                    language = "fr-CA";
                     break;
                 case 2:
-                    ChangeLanguage.UpdateConfig("language", "es-ES");
+                    language = "es-ES";
                     break;
             }
-
+            ChangeLanguage.UpdateConfig("language", language);
             Application.Restart();
         }
     }

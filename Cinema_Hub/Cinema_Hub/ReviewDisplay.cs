@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Globalization;
 
 namespace Cinema_Hub
 {
@@ -21,7 +22,7 @@ namespace Cinema_Hub
         public ReviewDisplay(Review review, string username) : this()
         {
             usernameLabel.Text = username;
-            reviewDateLabel.Text = review.ReviewDate.ToString("MMMM dd, yyyy");
+            reviewDateLabel.Text = review.ReviewDate.ToString("D", CultureInfo.CurrentCulture);
             reviewCommentLabel.Text = review.ReviewText;
             reviewCommentLabel.Visible = true;
             reviewCommentLabel.ForeColor = Color.White;

@@ -1,4 +1,5 @@
 ﻿using Cinema_Hub.Data;
+using Cinema_Hub.Localization;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -19,10 +20,8 @@ namespace Cinema_Hub
         public MainBrowseForm()
         {
             InitializeComponent();
-            MessageBox.Show($"User ID: {UserSession.UserId}\nUsername: {UserSession.Username}");
             LoadMediaDisplays();
             LoadGenres();
-           
         }
 
         private void LoadMediaDisplays()
@@ -37,7 +36,7 @@ namespace Cinema_Hub
                 foreach (var media in mediaList)
                 {
                     bool mathSearchText = media.Title.ToLower().Contains(searchTextBox.Text.ToLower());
-                    bool matchGenre = genreComboBox.SelectedIndex <=0 || media.Genre == genreComboBox.Text;
+                    bool matchGenre = genreComboBox.SelectedIndex <= 0 || MediaTranslation.TranslateGenre(media.Genre) == genreComboBox.Text; 
                     bool matchesType = selectedMediaType == "All" || media.MediaType == selectedMediaType;
                     if (mathSearchText && matchGenre && matchesType)
                     {
@@ -62,9 +61,10 @@ namespace Cinema_Hub
             {
                 foreach(Media media in db.Media)
                 {
-                    if(!genreComboBox.Items.Contains(media.Genre))
+                    string genre = MediaTranslation.TranslateGenre(media.Genre);
+                    if (!genreComboBox.Items.Contains(genre))
                     {
-                        genreComboBox.Items.Add(media.Genre);
+                        genreComboBox.Items.Add(genre);
                     }
                 }
             }
@@ -105,13 +105,16 @@ namespace Cinema_Hub
             using (var db = new CinemaHubEntities())
             {
                 var user = db.Users.Find(userId);
+
                 if (user == null)
                 {
-                    MessageBox.Show("User not found.");
+                    MessageBox.Show(Messages.UserNotFound);
                     return;
                 }
+
                 List<Media> mediaList;
-                if(libraryType == "Favorites")
+
+                if (libraryType == "Favorites")
                 {
                     mediaList = user.Favorites.ToList();
                 }
@@ -121,16 +124,16 @@ namespace Cinema_Hub
                 }
                 else
                 {
-                    MessageBox.Show("Invalid library type.");
+                    MessageBox.Show(Messages.InvalidLibraryType);
                     return;
                 }
 
-                foreach(Media media in mediaList)
+                foreach (Media media in mediaList)
                 {
                     ListViewItem item = new ListViewItem(media.Title);
-                    item.SubItems.Add(media.Genre);
+                    item.SubItems.Add(MediaTranslation.TranslateGenre(media.Genre));
                     item.SubItems.Add(media.ReleaseYear.ToString());
-                    item.SubItems.Add(media.MediaType);
+                    item.SubItems.Add(MediaTranslation.TranslateMediaType(media.MediaType));
 
                     if (media.Ratings.Any())
                     {
@@ -139,14 +142,12 @@ namespace Cinema_Hub
                     }
                     else
                     {
-                        item.SubItems.Add("Not rated yet");
+                        item.SubItems.Add(Messages.NotRatedYet);
                     }
 
                     item.Tag = media.MediaId;
                     libraryListView.Items.Add(item);
-
                 }
-
             }
         }
 
@@ -179,11 +180,6 @@ namespace Cinema_Hub
                 }
             }
             LoadLibrary(selectedLibraryType);
-        }
-
-        private void libraryListView_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
         }
 
         private void LoadTop10()
