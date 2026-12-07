@@ -79,9 +79,9 @@
             this.confirmPasswordTextBox.Location = new System.Drawing.Point(786, 592);
             this.confirmPasswordTextBox.Multiline = true;
             this.confirmPasswordTextBox.Name = "confirmPasswordTextBox";
+            this.confirmPasswordTextBox.PasswordChar = '*';
             this.confirmPasswordTextBox.Size = new System.Drawing.Size(363, 62);
             this.confirmPasswordTextBox.TabIndex = 12;
-            this.confirmPasswordTextBox.UseSystemPasswordChar = true;
             // 
             // welcomeLabel
             // 
@@ -115,9 +115,9 @@
             this.passwordTextBox.Location = new System.Drawing.Point(786, 447);
             this.passwordTextBox.Multiline = true;
             this.passwordTextBox.Name = "passwordTextBox";
+            this.passwordTextBox.PasswordChar = '*';
             this.passwordTextBox.Size = new System.Drawing.Size(363, 62);
             this.passwordTextBox.TabIndex = 12;
-            this.passwordTextBox.UseSystemPasswordChar = true;
             // 
             // passwordLabel
             // 
@@ -160,8 +160,9 @@
             // 
             // languageSelector1
             // 
+            this.languageSelector1.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold);
             this.languageSelector1.Location = new System.Drawing.Point(1281, 27);
-            this.languageSelector1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.languageSelector1.Margin = new System.Windows.Forms.Padding(2);
             this.languageSelector1.Name = "languageSelector1";
             this.languageSelector1.Size = new System.Drawing.Size(297, 58);
             this.languageSelector1.TabIndex = 23;

@@ -13,6 +13,7 @@ namespace Cinema_Hub
 {
     public partial class SignUpForm : Form
     {
+        //Update with credentials class asap
         public SignUpForm()
         {
             InitializeComponent();
@@ -55,7 +56,7 @@ namespace Cinema_Hub
             this.Close();
         }
 
-        private bool checkExistence(String usernameToCheck, String emailToCheck)
+        public bool checkExistence(String usernameToCheck, String emailToCheck)
         {
             var db = new CinemaHubEntities();
             var users = db.Users.ToArray();
@@ -69,7 +70,7 @@ namespace Cinema_Hub
             }
         }
 
-        private bool checkUsername(String username)
+        public bool checkUsername(String username)
         {
             if (string.IsNullOrWhiteSpace(username))
             {
@@ -98,7 +99,7 @@ namespace Cinema_Hub
             return true;
         }
 
-        private bool checkValidPassword(String password)
+        public bool checkValidPassword(String password)
         {
             if (string.IsNullOrEmpty(password) || password.Length < 8)
             {
@@ -144,7 +145,7 @@ namespace Cinema_Hub
             return true;
         }
 
-        private bool checkValidEmail(String email)
+        public bool checkValidEmail(String email)
         {
             if (email.Contains("@") && email.Contains("."))
             {
@@ -159,7 +160,7 @@ namespace Cinema_Hub
             }
         }
 
-        private bool checkValidConfirmPassword(String password, String confirmPassword)
+        public bool checkValidConfirmPassword(String password, String confirmPassword)
         {
             if (password == confirmPassword)
             {

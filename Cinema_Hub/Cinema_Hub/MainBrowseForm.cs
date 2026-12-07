@@ -220,5 +220,12 @@ namespace Cinema_Hub
             this.DialogResult = DialogResult.OK;
             this.Close();
         }
+
+        private void myProfileToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ProfileControl profileControl = new ProfileControl();
+            profileControl.Dock = DockStyle.Fill;
+            
+        }
     }
 }
