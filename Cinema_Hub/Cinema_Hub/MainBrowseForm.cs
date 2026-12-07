@@ -17,12 +17,19 @@ namespace Cinema_Hub
         private int userId = UserSession.UserId;
         private string selectedLibraryType;
         private string selectedMediaType = "All";
+        private ListControl listControl;
 
         public MainBrowseForm()
         {
             InitializeComponent();
             LoadMediaDisplays();
             LoadGenres();
+            listControl = new ListControl();
+
+            listControl.Dock = DockStyle.Fill;
+            listControl.Visible = false;
+
+            Controls.Add(listControl);
         }
 
         private void LoadMediaDisplays()
@@ -229,6 +236,18 @@ namespace Cinema_Hub
             mediaFlowLayoutPanel.Controls.Add(profileControl);
            
 
+        }
+
+        private void recommendationListsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            headerPanel.Hide();
+            mediaFlowLayoutPanel.Hide();
+            libraryListView.Hide();
+            profileControl1.Hide();
+
+            listControl.LoadLists();
+            listControl.Show();
+            listControl.BringToFront();
         }
     }
 }

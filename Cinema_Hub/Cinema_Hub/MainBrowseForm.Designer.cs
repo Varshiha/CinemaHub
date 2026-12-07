@@ -59,7 +59,6 @@
             this.profileControl1 = new Cinema_Hub.ProfileControl();
             this.mainMenuStrip.SuspendLayout();
             this.headerPanel.SuspendLayout();
-            this.mediaFlowLayoutPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // mainMenuStrip
@@ -161,6 +160,7 @@
             this.recommendationListsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.recommendationListsToolStripMenuItem.Name = "recommendationListsToolStripMenuItem";
             resources.ApplyResources(this.recommendationListsToolStripMenuItem, "recommendationListsToolStripMenuItem");
+            this.recommendationListsToolStripMenuItem.Click += new System.EventHandler(this.recommendationListsToolStripMenuItem_Click);
             // 
             // receivedRecommendationsToolStripMenuItem
             // 
@@ -280,10 +280,8 @@
             // 
             this.profileControl1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.profileControl1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
-            this.profileControl1.Location = new System.Drawing.Point(11, 11);
+            resources.ApplyResources(this.profileControl1, "profileControl1");
             this.profileControl1.Name = "profileControl1";
-            this.profileControl1.Size = new System.Drawing.Size(1183, 718);
-            this.profileControl1.TabIndex = 0;
             // 
             // MainBrowseForm
             // 
@@ -301,7 +299,6 @@
             this.mainMenuStrip.PerformLayout();
             this.headerPanel.ResumeLayout(false);
             this.headerPanel.PerformLayout();
-            this.mediaFlowLayoutPanel.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
