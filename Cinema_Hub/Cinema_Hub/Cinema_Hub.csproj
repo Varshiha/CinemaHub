@@ -76,6 +76,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CinemaHubDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CinemaHubDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Credentials.cs" />
     <Compile Include="Data\CinemaHubModel.Context.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -109,6 +115,13 @@
     <Compile Include="Data\User.cs">
       <DependentUpon>CinemaHubModel.tt</DependentUpon>
     </Compile>
+    <Compile Include="FriendsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FriendsControl.Designer.cs">
+      <DependentUpon>FriendsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FriendsRepository.cs" />
     <Compile Include="Localization\MediaTranslation.cs" />
     <Compile Include="Localization\Messages.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -120,6 +133,12 @@
     </Compile>
     <Compile Include="LogInForm.Designer.cs">
       <DependentUpon>LogInForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ProfileControl.Designer.cs">
+      <DependentUpon>ProfileControl.cs</DependentUpon>
     </Compile>
     <Compile Include="ReviewDisplay.cs">
       <SubType>UserControl</SubType>
@@ -162,32 +181,8 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="UserRepository.cs" />
     <Compile Include="UserSession.cs" />
-    <EmbeddedResource Include="Localization\Messages.es-ES.resx" />
-    <EmbeddedResource Include="Localization\Messages.fr-CA.resx" />
-    <EmbeddedResource Include="Localization\Messages.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Messages.Designer.cs</LastGenOutput>
-    </EmbeddedResource>
     <EmbeddedResource Include="LogInForm.resx">
       <DependentUpon>LogInForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MainBrowseForm.es-ES.resx">
-      <DependentUpon>MainBrowseForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MainBrowseForm.fr-CA.resx">
-      <DependentUpon>MainBrowseForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MediaDetailsForm.es-ES.resx">
-      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MediaDetailsForm.fr-CA.resx">
-      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MediaDisplay.es-ES.resx">
-      <DependentUpon>MediaDisplay.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MediaDisplay.fr-CA.resx">
-      <DependentUpon>MediaDisplay.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ReviewDisplay.resx">
       <DependentUpon>ReviewDisplay.cs</DependentUpon>
@@ -220,6 +215,17 @@
       <Generator>EntityModelCodeGenerator</Generator>
       <LastGenOutput>CinemaHubModel.Designer.cs</LastGenOutput>
     </EntityDeploy>
+    <None Include="CinemaHubDataSet.xsc">
+      <DependentUpon>CinemaHubDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="CinemaHubDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CinemaHubDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CinemaHubDataSet.xss">
+      <DependentUpon>CinemaHubDataSet.xsd</DependentUpon>
+    </None>
     <None Include="Data\CinemaHubModel.edmx.diagram">
       <DependentUpon>CinemaHubModel.edmx</DependentUpon>
     </None>

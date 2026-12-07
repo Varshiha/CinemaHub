@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
+using Cinema_Hub.Data;
 namespace Cinema_Hub
 {
     internal class UserSession
@@ -21,6 +21,14 @@ namespace Cinema_Hub
         {
             UserId = 0;
             Username = null;
+        }
+
+        public static User getCurrentUser()
+        {
+            using (var db = new CinemaHubEntities())
+            {
+                return db.Users.FirstOrDefault(u => u.UserId == UserId);
+            }
         }
     }
 }

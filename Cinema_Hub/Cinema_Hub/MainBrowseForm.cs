@@ -17,6 +17,7 @@ namespace Cinema_Hub
         private int userId = UserSession.UserId;
         private string selectedLibraryType;
         private string selectedMediaType = "All";
+
         public MainBrowseForm()
         {
             InitializeComponent();
@@ -215,6 +216,19 @@ namespace Cinema_Hub
             UserSession.Logout();
             this.DialogResult = DialogResult.OK;
             this.Close();
+        }
+
+        private void myProfileToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ProfileControl profileControl = new ProfileControl();
+            profileControl.Location = new Point((mediaFlowLayoutPanel.Width - profileControl.Width) / 2, (mediaFlowLayoutPanel.Height - profileControl.Height) / 2);
+            profileControl.Size = new Size(1183, 718);
+            //profileControl.Dock = DockStyle.Fill;
+           // profileControl.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right | AnchorStyles.Bottom;
+            mediaFlowLayoutPanel.Controls.Clear();
+            mediaFlowLayoutPanel.Controls.Add(profileControl);
+           
+
         }
     }
 }

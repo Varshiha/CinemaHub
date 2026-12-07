@@ -56,8 +56,10 @@
             this.yearColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.typeColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.ratingColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.profileControl1 = new Cinema_Hub.ProfileControl();
             this.mainMenuStrip.SuspendLayout();
             this.headerPanel.SuspendLayout();
+            this.mediaFlowLayoutPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // mainMenuStrip
@@ -274,6 +276,15 @@
             // 
             resources.ApplyResources(this.ratingColumn, "ratingColumn");
             // 
+            // profileControl1
+            // 
+            this.profileControl1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.profileControl1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
+            this.profileControl1.Location = new System.Drawing.Point(11, 11);
+            this.profileControl1.Name = "profileControl1";
+            this.profileControl1.Size = new System.Drawing.Size(1183, 718);
+            this.profileControl1.TabIndex = 0;
+            // 
             // MainBrowseForm
             // 
             resources.ApplyResources(this, "$this");
@@ -290,6 +301,7 @@
             this.mainMenuStrip.PerformLayout();
             this.headerPanel.ResumeLayout(false);
             this.headerPanel.PerformLayout();
+            this.mediaFlowLayoutPanel.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -324,5 +336,6 @@
         private System.Windows.Forms.ColumnHeader typeColumn;
         private System.Windows.Forms.ColumnHeader ratingColumn;
         private Localization.LanguageSelector languageSelector;
+        private ProfileControl profileControl1;
     }
 }
