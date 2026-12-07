@@ -34,21 +34,21 @@
             this.passwordTextBox = new System.Windows.Forms.TextBox();
             this.confirmPasswordTextBox = new System.Windows.Forms.TextBox();
             this.sideInfoPanel = new System.Windows.Forms.Panel();
+            this.groupBox3 = new System.Windows.Forms.GroupBox();
+            this.favoritesCountTextBox = new System.Windows.Forms.TextBox();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.watchListCountTextBox = new System.Windows.Forms.TextBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.friendsListBox = new System.Windows.Forms.ListBox();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.usernameLabel = new System.Windows.Forms.Label();
             this.emailLabel = new System.Windows.Forms.Label();
             this.passwordLabel = new System.Windows.Forms.Label();
             this.confirmPasswordLabel = new System.Windows.Forms.Label();
             this.updateButton = new System.Windows.Forms.Button();
-            this.watchListCountTextBox = new System.Windows.Forms.TextBox();
-            this.favoritesCountTextBox = new System.Windows.Forms.TextBox();
             this.sideInfoPanel.SuspendLayout();
-            this.groupBox1.SuspendLayout();
-            this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
+            this.groupBox2.SuspendLayout();
+            this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
             // welcomeLabel
@@ -85,6 +85,7 @@
             this.passwordTextBox.Location = new System.Drawing.Point(102, 442);
             this.passwordTextBox.Multiline = true;
             this.passwordTextBox.Name = "passwordTextBox";
+            this.passwordTextBox.PasswordChar = '*';
             this.passwordTextBox.Size = new System.Drawing.Size(316, 56);
             this.passwordTextBox.TabIndex = 3;
             // 
@@ -94,6 +95,7 @@
             this.confirmPasswordTextBox.Location = new System.Drawing.Point(513, 442);
             this.confirmPasswordTextBox.Multiline = true;
             this.confirmPasswordTextBox.Name = "confirmPasswordTextBox";
+            this.confirmPasswordTextBox.PasswordChar = '*';
             this.confirmPasswordTextBox.Size = new System.Drawing.Size(316, 56);
             this.confirmPasswordTextBox.TabIndex = 4;
             // 
@@ -107,6 +109,46 @@
             this.sideInfoPanel.Name = "sideInfoPanel";
             this.sideInfoPanel.Size = new System.Drawing.Size(315, 639);
             this.sideInfoPanel.TabIndex = 5;
+            // 
+            // groupBox3
+            // 
+            this.groupBox3.Controls.Add(this.favoritesCountTextBox);
+            this.groupBox3.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
+            this.groupBox3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
+            this.groupBox3.Location = new System.Drawing.Point(3, 156);
+            this.groupBox3.Name = "groupBox3";
+            this.groupBox3.Size = new System.Drawing.Size(312, 98);
+            this.groupBox3.TabIndex = 2;
+            this.groupBox3.TabStop = false;
+            this.groupBox3.Text = "Favorites List";
+            // 
+            // favoritesCountTextBox
+            // 
+            this.favoritesCountTextBox.Location = new System.Drawing.Point(6, 42);
+            this.favoritesCountTextBox.Name = "favoritesCountTextBox";
+            this.favoritesCountTextBox.ReadOnly = true;
+            this.favoritesCountTextBox.Size = new System.Drawing.Size(299, 43);
+            this.favoritesCountTextBox.TabIndex = 1;
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.watchListCountTextBox);
+            this.groupBox2.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
+            this.groupBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
+            this.groupBox2.Location = new System.Drawing.Point(3, 3);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(312, 101);
+            this.groupBox2.TabIndex = 1;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Watch List";
+            // 
+            // watchListCountTextBox
+            // 
+            this.watchListCountTextBox.Location = new System.Drawing.Point(7, 43);
+            this.watchListCountTextBox.Name = "watchListCountTextBox";
+            this.watchListCountTextBox.ReadOnly = true;
+            this.watchListCountTextBox.Size = new System.Drawing.Size(299, 43);
+            this.watchListCountTextBox.TabIndex = 0;
             // 
             // groupBox1
             // 
@@ -130,30 +172,6 @@
             this.friendsListBox.Name = "friendsListBox";
             this.friendsListBox.Size = new System.Drawing.Size(299, 292);
             this.friendsListBox.TabIndex = 0;
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.watchListCountTextBox);
-            this.groupBox2.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
-            this.groupBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
-            this.groupBox2.Location = new System.Drawing.Point(3, 3);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(312, 101);
-            this.groupBox2.TabIndex = 1;
-            this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Watch List";
-            // 
-            // groupBox3
-            // 
-            this.groupBox3.Controls.Add(this.favoritesCountTextBox);
-            this.groupBox3.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
-            this.groupBox3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
-            this.groupBox3.Location = new System.Drawing.Point(3, 156);
-            this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(312, 98);
-            this.groupBox3.TabIndex = 2;
-            this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Favorites List";
             // 
             // usernameLabel
             // 
@@ -208,22 +226,6 @@
             this.updateButton.UseVisualStyleBackColor = false;
             this.updateButton.Click += new System.EventHandler(this.updateButton_Click);
             // 
-            // watchListCountTextBox
-            // 
-            this.watchListCountTextBox.Location = new System.Drawing.Point(7, 43);
-            this.watchListCountTextBox.Name = "watchListCountTextBox";
-            this.watchListCountTextBox.ReadOnly = true;
-            this.watchListCountTextBox.Size = new System.Drawing.Size(299, 43);
-            this.watchListCountTextBox.TabIndex = 0;
-            // 
-            // favoritesCountTextBox
-            // 
-            this.favoritesCountTextBox.Location = new System.Drawing.Point(6, 42);
-            this.favoritesCountTextBox.Name = "favoritesCountTextBox";
-            this.favoritesCountTextBox.ReadOnly = true;
-            this.favoritesCountTextBox.Size = new System.Drawing.Size(299, 43);
-            this.favoritesCountTextBox.TabIndex = 1;
-            // 
             // ProfileControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
@@ -244,11 +246,11 @@
             this.Name = "ProfileControl";
             this.Size = new System.Drawing.Size(1238, 678);
             this.sideInfoPanel.ResumeLayout(false);
-            this.groupBox1.ResumeLayout(false);
-            this.groupBox2.ResumeLayout(false);
-            this.groupBox2.PerformLayout();
             this.groupBox3.ResumeLayout(false);
             this.groupBox3.PerformLayout();
+            this.groupBox2.ResumeLayout(false);
+            this.groupBox2.PerformLayout();
+            this.groupBox1.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 

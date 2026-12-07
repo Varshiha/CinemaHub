@@ -60,6 +60,8 @@ namespace Cinema_Hub
                 else
                 {
                     currentUser.Username = newUsername;
+                    MessageBox.Show("Username updated successfully. \nNew username: " + newUsername);
+
                 }
             }
 
@@ -77,6 +79,8 @@ namespace Cinema_Hub
                 else
                 {
                     currentUser.Email = newEmail;
+                    MessageBox.Show("Email updated successfully. \nNew email: " + newEmail);
+
                 }
             }
 
@@ -103,12 +107,13 @@ namespace Cinema_Hub
                 else
                 {
                     currentUser.PasswordHash = newPassword;
+                    MessageBox.Show("Password updated successfully.");
                 }
             }
 
         }
 
-        public void showFriends()
+       /* public void showFriends()
         {
             using (var db = new CinemaHubEntities())
             {
@@ -123,7 +128,7 @@ namespace Cinema_Hub
                     }
                 }
             }
-        }
+        }*/
 
         public void showListCount()
         {
