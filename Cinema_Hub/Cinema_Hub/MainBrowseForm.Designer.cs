@@ -47,7 +47,6 @@
             this.logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.searchTextBox = new System.Windows.Forms.TextBox();
             this.headerPanel = new System.Windows.Forms.Panel();
-            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.genreComboBox = new System.Windows.Forms.ComboBox();
             this.mediaFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
             this.libraryListView = new System.Windows.Forms.ListView();
@@ -56,6 +55,8 @@
             this.yearColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.typeColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.ratingColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.friendsControl1 = new Cinema_Hub.FriendsControl();
+            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.profileControl1 = new Cinema_Hub.ProfileControl();
             this.mainMenuStrip.SuspendLayout();
             this.headerPanel.SuspendLayout();
@@ -216,11 +217,6 @@
             resources.ApplyResources(this.headerPanel, "headerPanel");
             this.headerPanel.Name = "headerPanel";
             // 
-            // languageSelector
-            // 
-            resources.ApplyResources(this.languageSelector, "languageSelector");
-            this.languageSelector.Name = "languageSelector";
-            // 
             // genreComboBox
             // 
             resources.ApplyResources(this.genreComboBox, "genreComboBox");
@@ -276,6 +272,18 @@
             // 
             resources.ApplyResources(this.ratingColumn, "ratingColumn");
             // 
+            // friendsControl1
+            // 
+            this.friendsControl1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.friendsControl1.ForeColor = System.Drawing.Color.DeepPink;
+            resources.ApplyResources(this.friendsControl1, "friendsControl1");
+            this.friendsControl1.Name = "friendsControl1";
+            // 
+            // languageSelector
+            // 
+            resources.ApplyResources(this.languageSelector, "languageSelector");
+            this.languageSelector.Name = "languageSelector";
+            // 
             // profileControl1
             // 
             this.profileControl1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
@@ -288,6 +296,7 @@
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.Controls.Add(this.friendsControl1);
             this.Controls.Add(this.libraryListView);
             this.Controls.Add(this.mediaFlowLayoutPanel);
             this.Controls.Add(this.headerPanel);
@@ -334,5 +343,6 @@
         private System.Windows.Forms.ColumnHeader ratingColumn;
         private Localization.LanguageSelector languageSelector;
         private ProfileControl profileControl1;
+        private FriendsControl friendsControl1;
     }
 }

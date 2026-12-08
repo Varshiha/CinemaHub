@@ -153,13 +153,13 @@
     <value>Browse</value>
   </data>
   <data name="favoritesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 76</value>
+    <value>386, 76</value>
   </data>
   <data name="favoritesToolStripMenuItem.Text" xml:space="preserve">
     <value>Favorites</value>
   </data>
   <data name="watchlistToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 76</value>
+    <value>386, 76</value>
   </data>
   <data name="watchlistToolStripMenuItem.Text" xml:space="preserve">
     <value>Watchlist</value>
@@ -240,7 +240,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;mainMenuStrip.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="searchTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
@@ -355,7 +355,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;headerPanel.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="mediaFlowLayoutPanel.AutoScroll" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -385,7 +385,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;mediaFlowLayoutPanel.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>2</value>
   </data>
   <data name="titleColumn.Text" xml:space="preserve">
     <value>Title</value>
@@ -445,6 +445,30 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;libraryListView.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="friendsControl1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="friendsControl1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="friendsControl1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1651, 841</value>
+  </data>
+  <data name="friendsControl1.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;friendsControl1.Name" xml:space="preserve">
+    <value>friendsControl1</value>
+  </data>
+  <data name="&gt;&gt;friendsControl1.Type" xml:space="preserve">
+    <value>Cinema_Hub.FriendsControl, Cinema_Hub, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;friendsControl1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;friendsControl1.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="profileControl1.Location" type="System.Drawing.Point, System.Drawing">
