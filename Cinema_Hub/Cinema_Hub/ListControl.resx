@@ -117,4 +117,430 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;myListsLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;listMediaListView.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="shareListButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 0, 0</value>
+  </data>
+  <data name="&gt;&gt;addMediaButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="listNameTextBox.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="createListButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="myListsLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 22pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;yearColumnHeader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;createListButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="listMediaListView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>451, 315</value>
+  </data>
+  <data name="listsHeadingLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>154, 50</value>
+  </data>
+  <data name="&gt;&gt;deleteListButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="mediaButtonsPanel.ColumnCount" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;mediaHeadingLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="listsHeadingLabel.Text" xml:space="preserve">
+    <value>My Lists</value>
+  </data>
+  <data name="&gt;&gt;titleColumnHeader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="createListButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>277, 56</value>
+  </data>
+  <data name="myListsLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;personalListsListBox.Name" xml:space="preserve">
+    <value>personalListsListBox</value>
+  </data>
+  <data name="mediaButtonsPanel.RowCount" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="myListsLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 20</value>
+  </data>
+  <data name="&gt;&gt;myListsLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="listMediaListView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>776, 495</value>
+  </data>
+  <data name="&gt;&gt;listsHeadingLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;listMediaListView.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="listsHeadingLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="addMediaButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="createListButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="&gt;&gt;removeMediaButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="personalListsListBox.ItemHeight" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="&gt;&gt;listsHeadingLabel.Name" xml:space="preserve">
+    <value>listsHeadingLabel</value>
+  </data>
+  <data name="addMediaButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>253, 74</value>
+  </data>
+  <data name="removeMediaButton.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;personalListsListBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="personalListsListBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>348, 504</value>
+  </data>
+  <data name="mediaHeadingLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="addMediaButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="mediaButtonsPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>451, 830</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="shareListButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="mediaHeadingLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>380, 50</value>
+  </data>
+  <data name="deleteListButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>61, 830</value>
+  </data>
+  <data name="&gt;&gt;listMediaListView.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="shareListButton.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="myListsLabel.Text" xml:space="preserve">
+    <value>My Personalized Lists</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="personalListsListBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>61, 315</value>
+  </data>
+  <data name="&gt;&gt;shareListButton.Name" xml:space="preserve">
+    <value>shareListButton</value>
+  </data>
+  <data name="shareListButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="myListsLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>785, 99</value>
+  </data>
+  <data name="&gt;&gt;mediaHeadingLabel.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="listsHeadingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11.1pt</value>
+  </data>
+  <data name="personalListsListBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="deleteListButton.Text" xml:space="preserve">
+    <value>Delete List</value>
+  </data>
+  <data name="&gt;&gt;addMediaButton.Name" xml:space="preserve">
+    <value>addMediaButton</value>
+  </data>
+  <data name="mediaButtonsPanel.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="shareListButton" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;Control Name="removeMediaButton" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="addMediaButton" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,33.33,Percent,33.33,Percent,33.34" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="&gt;&gt;listNameTextBox.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;myListsLabel.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;listsHeadingLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;mediaHeadingLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="myListsLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="listMediaListView.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="mediaHeadingLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>442, 243</value>
+  </data>
+  <data name="&gt;&gt;removeMediaButton.Parent" xml:space="preserve">
+    <value>mediaButtonsPanel</value>
+  </data>
+  <data name="mediaHeadingLabel.Text" xml:space="preserve">
+    <value>Movies and TV Shows</value>
+  </data>
+  <data name="&gt;&gt;removeMediaButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;myListsLabel.Name" xml:space="preserve">
+    <value>myListsLabel</value>
+  </data>
+  <data name="&gt;&gt;addMediaButton.Parent" xml:space="preserve">
+    <value>mediaButtonsPanel</value>
+  </data>
+  <data name="personalListsListBox.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;shareListButton.Parent" xml:space="preserve">
+    <value>mediaButtonsPanel</value>
+  </data>
+  <data name="mediaHeadingLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="yearColumnHeader.Text" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="&gt;&gt;personalListsListBox.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="removeMediaButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
+  </data>
+  <data name="&gt;&gt;listMediaListView.Name" xml:space="preserve">
+    <value>listMediaListView</value>
+  </data>
+  <data name="addMediaButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="createListButton.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="&gt;&gt;deleteListButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;yearColumnHeader.Name" xml:space="preserve">
+    <value>yearColumnHeader</value>
+  </data>
+  <data name="genreColumnHeader.Text" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="&gt;&gt;personalListsListBox.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;mediaButtonsPanel.Name" xml:space="preserve">
+    <value>mediaButtonsPanel</value>
+  </data>
+  <data name="shareListButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>255, 74</value>
+  </data>
+  <data name="&gt;&gt;shareListButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="removeMediaButton.Text" xml:space="preserve">
+    <value>Remove Media</value>
+  </data>
+  <data name="genreColumnHeader.Width" type="System.Int32, mscorlib">
+    <value>200</value>
+  </data>
+  <data name="&gt;&gt;mediaButtonsPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;shareListButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;listsHeadingLabel.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="listsHeadingLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="removeMediaButton.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="mediaButtonsPanel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="mediaHeadingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="listsHeadingLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 243</value>
+  </data>
+  <data name="&gt;&gt;mediaHeadingLabel.Name" xml:space="preserve">
+    <value>mediaHeadingLabel</value>
+  </data>
+  <data name="createListButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>916, 140</value>
+  </data>
+  <data name="&gt;&gt;createListButton.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="removeMediaButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>263, 0</value>
+  </data>
+  <data name="listMediaListView.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="shareListButton.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="&gt;&gt;createListButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;listNameTextBox.Name" xml:space="preserve">
+    <value>listNameTextBox</value>
+  </data>
+  <data name="deleteListButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;listNameTextBox.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ListControl</value>
+  </data>
+  <data name="&gt;&gt;deleteListButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="addMediaButton.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="shareListButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>521, 0</value>
+  </data>
+  <data name="listNameTextBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 140</value>
+  </data>
+  <data name="listNameTextBox.MaxLength" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="&gt;&gt;genreColumnHeader.Name" xml:space="preserve">
+    <value>genreColumnHeader</value>
+  </data>
+  <data name="&gt;&gt;addMediaButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;titleColumnHeader.Name" xml:space="preserve">
+    <value>titleColumnHeader</value>
+  </data>
+  <data name="removeMediaButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 74</value>
+  </data>
+  <data name="deleteListButton.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="mediaButtonsPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>776, 74</value>
+  </data>
+  <data name="shareListButton.Text" xml:space="preserve">
+    <value>Share List</value>
+  </data>
+  <data name="removeMediaButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="&gt;&gt;genreColumnHeader.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="addMediaButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 5, 0</value>
+  </data>
+  <data name="titleColumnHeader.Text" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="addMediaButton.Text" xml:space="preserve">
+    <value>Add Media</value>
+  </data>
+  <data name="createListButton.Text" xml:space="preserve">
+    <value>Create List</value>
+  </data>
+  <data name="&gt;&gt;listNameTextBox.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="titleColumnHeader.Width" type="System.Int32, mscorlib">
+    <value>300</value>
+  </data>
+  <data name="yearColumnHeader.Width" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="removeMediaButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;createListButton.Name" xml:space="preserve">
+    <value>createListButton</value>
+  </data>
+  <data name="mediaButtonsPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>20, 50</value>
+  </data>
+  <data name="&gt;&gt;mediaButtonsPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;deleteListButton.Name" xml:space="preserve">
+    <value>deleteListButton</value>
+  </data>
+  <data name="listNameTextBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>770, 56</value>
+  </data>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1250, 968</value>
+  </data>
+  <data name="&gt;&gt;removeMediaButton.Name" xml:space="preserve">
+    <value>removeMediaButton</value>
+  </data>
+  <data name="deleteListButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>270, 74</value>
+  </data>
+  <data name="&gt;&gt;mediaButtonsPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="addMediaButton.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.Language" type="System.Globalization.CultureInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>es-ES</value>
+  </metadata>
 </root>

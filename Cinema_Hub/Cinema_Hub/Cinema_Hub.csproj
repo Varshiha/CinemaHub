@@ -76,6 +76,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AddMediaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddMediaForm.Designer.cs">
+      <DependentUpon>AddMediaForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="CinemaHubDataSet.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -130,7 +136,12 @@
     </Compile>
     <Compile Include="ListRepository.cs" />
     <Compile Include="Localization\MediaTranslation.cs" />
-    <Compile Include="Localization\Messages.Designer.cs">
+    <None Include="Localization\Messages.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Messages.resx</DependentUpon>
+    </None>
+    <Compile Include="Localization\Messages1.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>Messages.resx</DependentUpon>
@@ -201,20 +212,59 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="UserRepository.cs" />
     <Compile Include="UserSession.cs" />
+    <EmbeddedResource Include="AddMediaForm.es-ES.resx">
+      <DependentUpon>AddMediaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddMediaForm.fr-CA.resx">
+      <DependentUpon>AddMediaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddMediaForm.resx">
+      <DependentUpon>AddMediaForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListControl.es-ES.resx">
+      <DependentUpon>ListControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListControl.fr-CA.resx">
+      <DependentUpon>ListControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ListControl.resx">
       <DependentUpon>ListControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Localization\Messages.es-ES.resx" />
     <EmbeddedResource Include="Localization\Messages.fr-CA.resx" />
-    <EmbeddedResource Include="Localization\Messages.resx" />
+    <EmbeddedResource Include="Localization\Messages.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Messages1.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
     <EmbeddedResource Include="LogInForm.resx">
       <DependentUpon>LogInForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainBrowseForm.es-ES.resx">
+      <DependentUpon>MainBrowseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainBrowseForm.fr-CA.resx">
+      <DependentUpon>MainBrowseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MediaDisplay.es-ES.resx">
+      <DependentUpon>MediaDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MediaDisplay.fr-CA.resx">
+      <DependentUpon>MediaDisplay.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ReceivedRecommendationsControl.resx">
       <DependentUpon>ReceivedRecommendationsControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ReviewDisplay.resx">
       <DependentUpon>ReviewDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShareListForm.es-ES.resx">
+      <DependentUpon>ShareListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShareListForm.fr-CA.resx">
+      <DependentUpon>ShareListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShareListForm.resx">
+      <DependentUpon>ShareListForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SignUpForm.resx">
       <DependentUpon>SignUpForm.cs</DependentUpon>

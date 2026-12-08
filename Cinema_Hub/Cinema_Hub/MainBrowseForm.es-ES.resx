@@ -143,22 +143,22 @@
     <value>Cuenta</value>
   </data>
   <data name="allMediaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>534, 76</value>
+    <value>576, 76</value>
   </data>
   <data name="allMediaToolStripMenuItem.Text" xml:space="preserve">
-    <value>Todos los medios</value>
+    <value>Todo el contenido</value>
   </data>
   <data name="moviesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>534, 76</value>
+    <value>576, 76</value>
   </data>
   <data name="moviesToolStripMenuItem.Text" xml:space="preserve">
     <value>Películas</value>
   </data>
   <data name="tVShowsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>534, 76</value>
+    <value>576, 76</value>
   </data>
   <data name="tVShowsToolStripMenuItem.Text" xml:space="preserve">
-    <value>Series</value>
+    <value>Series de televisión</value>
   </data>
   <data name="favoritesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>469, 76</value>
@@ -201,20 +201,5 @@
   </data>
   <data name="logoutToolStripMenuItem.Text" xml:space="preserve">
     <value>Cerrar sesión</value>
-  </data>
-  <data name="titleColumn.Text" xml:space="preserve">
-    <value>Título</value>
-  </data>
-  <data name="genreColumn.Text" xml:space="preserve">
-    <value>Género</value>
-  </data>
-  <data name="yearColumn.Text" xml:space="preserve">
-    <value>Año</value>
-  </data>
-  <data name="typeColumn.Text" xml:space="preserve">
-    <value>Tipo</value>
-  </data>
-  <data name="ratingColumn.Text" xml:space="preserve">
-    <value>Nota media</value>
   </data>
 </root>

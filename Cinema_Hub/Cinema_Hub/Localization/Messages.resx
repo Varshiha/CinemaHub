@@ -129,20 +129,68 @@
   <data name="AllGenres" xml:space="preserve">
     <value>All Genres</value>
   </data>
+  <data name="CannotDeleteSharedList" xml:space="preserve">
+    <value>This list cannot be deleted because it has been shared with friends.</value>
+  </data>
   <data name="Comedy" xml:space="preserve">
     <value>Comedy</value>
+  </data>
+  <data name="ConfirmDeleteList" xml:space="preserve">
+    <value>Are you sure you want to delete this list?</value>
   </data>
   <data name="ConfirmDeleteReview" xml:space="preserve">
     <value>Are you sure you want to delete your review?</value>
   </data>
+  <data name="ConfirmRemoveMedia" xml:space="preserve">
+    <value>Are you sure you want to remove this media?</value>
+  </data>
   <data name="Crime" xml:space="preserve">
     <value>Crime</value>
+  </data>
+  <data name="DeleteList" xml:space="preserve">
+    <value>Delete List</value>
   </data>
   <data name="DeleteReview" xml:space="preserve">
     <value>Delete Review</value>
   </data>
+  <data name="EmptyList" xml:space="preserve">
+    <value>You cannot share an empty list.</value>
+  </data>
   <data name="InvalidLibraryType" xml:space="preserve">
     <value>Invalid library type.</value>
+  </data>
+  <data name="ListCreated" xml:space="preserve">
+    <value>List created successfully!</value>
+  </data>
+  <data name="ListDeleted" xml:space="preserve">
+    <value>List deleted successfully!</value>
+  </data>
+  <data name="ListNameRequired" xml:space="preserve">
+    <value>Please enter a list name.</value>
+  </data>
+  <data name="ListNameTooLong" xml:space="preserve">
+    <value>List name cannot exceed 100 characters.</value>
+  </data>
+  <data name="ListNotFound" xml:space="preserve">
+    <value>List not found.</value>
+  </data>
+  <data name="ListNotFound1" xml:space="preserve">
+    <value>List not found.</value>
+  </data>
+  <data name="ListOrMediaNotFound" xml:space="preserve">
+    <value>List or media not found.</value>
+  </data>
+  <data name="MediaAdded" xml:space="preserve">
+    <value>Media added successfully!</value>
+  </data>
+  <data name="MediaAlreadyInList" xml:space="preserve">
+    <value>This media is already in your list.</value>
+  </data>
+  <data name="MediaNotFoundInList" xml:space="preserve">
+    <value>Media not found in this list.</value>
+  </data>
+  <data name="MediaRemoved" xml:space="preserve">
+    <value>Media removed successfully!</value>
   </data>
   <data name="Movie" xml:space="preserve">
     <value>Movie</value>
@@ -156,11 +204,20 @@
   <data name="RatingSaved" xml:space="preserve">
     <value>Rating saved successfully.</value>
   </data>
+  <data name="RecommendationAlreadySent" xml:space="preserve">
+    <value>You already shared this list with this friend.</value>
+  </data>
+  <data name="RecommendationSent" xml:space="preserve">
+    <value>Recommendation sent successfully!</value>
+  </data>
   <data name="RemoveFromFavorites" xml:space="preserve">
     <value>♥ Remove from Favorites</value>
   </data>
   <data name="RemoveFromWatchlist" xml:space="preserve">
     <value>- Remove from Watchlist</value>
+  </data>
+  <data name="RemoveMedia" xml:space="preserve">
+    <value>Remove Media</value>
   </data>
   <data name="ReviewDeleted" xml:space="preserve">
     <value>Review deleted successfully.</value>
@@ -174,8 +231,29 @@
   <data name="ScienceFiction" xml:space="preserve">
     <value>Science-Fiction</value>
   </data>
+  <data name="SelectedList" xml:space="preserve">
+    <value>Selected list:</value>
+  </data>
+  <data name="SelectFriend" xml:space="preserve">
+    <value>Please select a friend.</value>
+  </data>
+  <data name="SelectListFirst" xml:space="preserve">
+    <value>Please select a list first.</value>
+  </data>
+  <data name="SelectListToDelete" xml:space="preserve">
+    <value>Please select a list to delete.</value>
+  </data>
+  <data name="SelectMedia" xml:space="preserve">
+    <value>Please select a movie or series.</value>
+  </data>
+  <data name="SelectMediaToRemove" xml:space="preserve">
+    <value>Please select media to remove.</value>
+  </data>
   <data name="Series" xml:space="preserve">
     <value>Series</value>
+  </data>
+  <data name="ShareFriendsOnly" xml:space="preserve">
+    <value>You can only share lists with friends.</value>
   </data>
   <data name="Synopsis" xml:space="preserve">
     <value>Synopsis</value>

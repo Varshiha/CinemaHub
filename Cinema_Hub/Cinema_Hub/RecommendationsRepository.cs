@@ -1,4 +1,5 @@
 ﻿using Cinema_Hub.Data;
+using Cinema_Hub.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -43,12 +44,12 @@ namespace Cinema_Hub
 
                 if (user == null || receiver == null)
                 {
-                    throw new Exception("User not found.");
+                    throw new Exception(Messages.UserNotFound);
                 }
 
                 if (list == null)
                 {
-                    throw new Exception("List not found.");
+                    throw new Exception(Messages.ListNotFound);
                 }
 
                 bool isFriend =
@@ -60,14 +61,12 @@ namespace Cinema_Hub
 
                 if (!isFriend)
                 {
-                    throw new Exception(
-                        "You can only share lists with friends.");
+                    throw new Exception(Messages.ShareFriendsOnly);
                 }
 
                 if (!list.MediaItems.Any())
                 {
-                    throw new Exception(
-                        "You cannot share an empty list.");
+                    throw new Exception(Messages.EmptyList);
                 }
 
                 bool alreadySent = db.Recommendations.Any(
@@ -77,7 +76,7 @@ namespace Cinema_Hub
                 if (alreadySent)
                 {
                     throw new Exception(
-                        "You already shared this list with this friend.");
+                        Messages.RecommendationAlreadySent);
                 }
 
                 Recommendation recommendation =
@@ -161,7 +160,6 @@ namespace Cinema_Hub
         }
     }
 
-    // MODEL USED TO DISPLAY RECEIVED RECOMMENDATIONS
     internal class ReceivedRecommendation
     {
         public int RecommendationId { get; set; }

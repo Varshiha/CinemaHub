@@ -448,16 +448,19 @@
     <value>1</value>
   </data>
   <data name="friendsControl1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
+    <value>-9, 71</value>
   </data>
   <data name="friendsControl1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
   <data name="friendsControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1651, 841</value>
+    <value>1577, 841</value>
   </data>
   <data name="friendsControl1.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
+  </data>
+  <data name="friendsControl1.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
   </data>
   <data name="&gt;&gt;friendsControl1.Name" xml:space="preserve">
     <value>friendsControl1</value>

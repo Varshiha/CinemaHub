@@ -129,20 +129,68 @@
   <data name="AllGenres" xml:space="preserve">
     <value>Tous les genres</value>
   </data>
+  <data name="CannotDeleteSharedList" xml:space="preserve">
+    <value>Cette liste ne peut pas être supprimée, car elle a été partagée avec des amis.</value>
+  </data>
   <data name="Comedy" xml:space="preserve">
     <value>Comédie</value>
+  </data>
+  <data name="ConfirmDeleteList" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer cette liste?</value>
   </data>
   <data name="ConfirmDeleteReview" xml:space="preserve">
     <value>Voulez-vous vraiment supprimer votre critique?</value>
   </data>
+  <data name="ConfirmRemoveMedia" xml:space="preserve">
+    <value>Voulez-vous vraiment retirer ce média?</value>
+  </data>
   <data name="Crime" xml:space="preserve">
     <value>Policier</value>
+  </data>
+  <data name="DeleteList" xml:space="preserve">
+    <value>Supprimer la liste</value>
   </data>
   <data name="DeleteReview" xml:space="preserve">
     <value>Supprimer la critique</value>
   </data>
+  <data name="EmptyList" xml:space="preserve">
+    <value>Vous ne pouvez pas partager une liste vide.</value>
+  </data>
   <data name="InvalidLibraryType" xml:space="preserve">
     <value>Type de bibliothèque invalide.</value>
+  </data>
+  <data name="ListCreated" xml:space="preserve">
+    <value>Liste créée avec succès!</value>
+  </data>
+  <data name="ListDeleted" xml:space="preserve">
+    <value>Liste supprimée avec succès!</value>
+  </data>
+  <data name="ListNameRequired" xml:space="preserve">
+    <value>Veuillez saisir un nom de liste.</value>
+  </data>
+  <data name="ListNameTooLong" xml:space="preserve">
+    <value>Le nom de la liste ne peut pas dépasser 100 caractères.</value>
+  </data>
+  <data name="ListNotFound" xml:space="preserve">
+    <value>Liste introuvable.</value>
+  </data>
+  <data name="ListNotFound1" xml:space="preserve">
+    <value>Liste introuvable.</value>
+  </data>
+  <data name="ListOrMediaNotFound" xml:space="preserve">
+    <value>Liste ou média introuvable.</value>
+  </data>
+  <data name="MediaAdded" xml:space="preserve">
+    <value>Média ajouté avec succès!</value>
+  </data>
+  <data name="MediaAlreadyInList" xml:space="preserve">
+    <value>Ce média figure déjà dans votre liste.</value>
+  </data>
+  <data name="MediaNotFoundInList" xml:space="preserve">
+    <value>Média introuvable dans cette liste.</value>
+  </data>
+  <data name="MediaRemoved" xml:space="preserve">
+    <value>Média retiré avec succès!</value>
   </data>
   <data name="Movie" xml:space="preserve">
     <value>Film</value>
@@ -156,11 +204,20 @@
   <data name="RatingSaved" xml:space="preserve">
     <value>Note enregistrée avec succès.</value>
   </data>
+  <data name="RecommendationAlreadySent" xml:space="preserve">
+    <value>Vous avez déjà partagé cette liste avec cet ami.</value>
+  </data>
+  <data name="RecommendationSent" xml:space="preserve">
+    <value>Recommandation envoyée avec succès!</value>
+  </data>
   <data name="RemoveFromFavorites" xml:space="preserve">
     <value>♥ Retirer des favoris</value>
   </data>
   <data name="RemoveFromWatchlist" xml:space="preserve">
     <value>- Retirer de la liste</value>
+  </data>
+  <data name="RemoveMedia" xml:space="preserve">
+    <value>Retirer un média</value>
   </data>
   <data name="ReviewDeleted" xml:space="preserve">
     <value>Critique supprimée avec succès.</value>
@@ -174,8 +231,29 @@
   <data name="ScienceFiction" xml:space="preserve">
     <value>Science-fiction</value>
   </data>
+  <data name="SelectedList" xml:space="preserve">
+    <value>Liste sélectionnée :</value>
+  </data>
+  <data name="SelectFriend" xml:space="preserve">
+    <value>Veuillez sélectionner un ami.</value>
+  </data>
+  <data name="SelectListFirst" xml:space="preserve">
+    <value>Veuillez d'abord sélectionner une liste.</value>
+  </data>
+  <data name="SelectListToDelete" xml:space="preserve">
+    <value>Veuillez sélectionner une liste à supprimer.</value>
+  </data>
+  <data name="SelectMedia" xml:space="preserve">
+    <value>Veuillez sélectionner un film ou une série.</value>
+  </data>
+  <data name="SelectMediaToRemove" xml:space="preserve">
+    <value>Veuillez sélectionner un média à retirer.</value>
+  </data>
   <data name="Series" xml:space="preserve">
     <value>Series</value>
+  </data>
+  <data name="ShareFriendsOnly" xml:space="preserve">
+    <value>Vous pouvez uniquement partager des listes avec vos amis.</value>
   </data>
   <data name="Synopsis" xml:space="preserve">
     <value>Synopsis</value>

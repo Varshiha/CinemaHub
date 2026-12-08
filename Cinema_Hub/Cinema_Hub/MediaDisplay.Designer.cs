@@ -39,36 +39,36 @@
             // 
             // posterPictureBox
             // 
-            this.posterPictureBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
             resources.ApplyResources(this.posterPictureBox, "posterPictureBox");
+            this.posterPictureBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
             this.posterPictureBox.Name = "posterPictureBox";
             this.posterPictureBox.TabStop = false;
             // 
             // titleLabel
             // 
-            this.titleLabel.BackColor = System.Drawing.Color.Transparent;
             resources.ApplyResources(this.titleLabel, "titleLabel");
+            this.titleLabel.BackColor = System.Drawing.Color.Transparent;
             this.titleLabel.Name = "titleLabel";
             // 
             // genreYearLabel
             // 
-            this.genreYearLabel.BackColor = System.Drawing.Color.Transparent;
             resources.ApplyResources(this.genreYearLabel, "genreYearLabel");
+            this.genreYearLabel.BackColor = System.Drawing.Color.Transparent;
             this.genreYearLabel.Name = "genreYearLabel";
             // 
             // averageRatingLabel
             // 
-            this.averageRatingLabel.BackColor = System.Drawing.Color.Transparent;
             resources.ApplyResources(this.averageRatingLabel, "averageRatingLabel");
+            this.averageRatingLabel.BackColor = System.Drawing.Color.Transparent;
             this.averageRatingLabel.Name = "averageRatingLabel";
             // 
             // viewDetailsButton
             // 
+            resources.ApplyResources(this.viewDetailsButton, "viewDetailsButton");
             this.viewDetailsButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.viewDetailsButton.Cursor = System.Windows.Forms.Cursors.Hand;
             this.viewDetailsButton.FlatAppearance.BorderSize = 0;
             this.viewDetailsButton.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(210)))), ((int)(((byte)(201)))));
-            resources.ApplyResources(this.viewDetailsButton, "viewDetailsButton");
             this.viewDetailsButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.viewDetailsButton.Name = "viewDetailsButton";
             this.viewDetailsButton.UseVisualStyleBackColor = false;

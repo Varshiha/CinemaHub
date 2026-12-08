@@ -119,19 +119,25 @@
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="browseToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>220, 95</value>
+    <value>235, 89</value>
   </data>
   <data name="browseToolStripMenuItem.Text" xml:space="preserve">
-    <value>Explorer</value>
+    <value>Parcourir</value>
   </data>
   <data name="myLibraryToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>365, 95</value>
+    <value>365, 89</value>
   </data>
   <data name="myLibraryToolStripMenuItem.Text" xml:space="preserve">
     <value>Ma bibliothèque</value>
   </data>
+  <data name="socialToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>167, 89</value>
+  </data>
+  <data name="top10ToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>177, 89</value>
+  </data>
   <data name="accountToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>199, 95</value>
+    <value>199, 89</value>
   </data>
   <data name="accountToolStripMenuItem.Text" xml:space="preserve">
     <value>Compte</value>
@@ -155,34 +161,34 @@
     <value>Séries télévisées</value>
   </data>
   <data name="favoritesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>487, 76</value>
+    <value>508, 76</value>
   </data>
   <data name="favoritesToolStripMenuItem.Text" xml:space="preserve">
     <value>Favoris</value>
   </data>
   <data name="watchlistToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>487, 76</value>
+    <value>508, 76</value>
   </data>
   <data name="watchlistToolStripMenuItem.Text" xml:space="preserve">
-    <value>List à regarder</value>
+    <value>Liste à regarder</value>
   </data>
   <data name="friendsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>709, 76</value>
+    <value>731, 76</value>
   </data>
   <data name="friendsToolStripMenuItem.Text" xml:space="preserve">
     <value>Amis</value>
   </data>
   <data name="recommendationListsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>709, 76</value>
+    <value>731, 76</value>
   </data>
   <data name="recommendationListsToolStripMenuItem.Text" xml:space="preserve">
-    <value>Lists de recommendations</value>
+    <value>Listes de recommandations</value>
   </data>
   <data name="receivedRecommendationsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>709, 76</value>
+    <value>731, 76</value>
   </data>
   <data name="receivedRecommendationsToolStripMenuItem.Text" xml:space="preserve">
-    <value>Recommendations reçues</value>
+    <value>Recommandations reçues</value>
   </data>
   <data name="myProfileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>456, 76</value>
@@ -195,14 +201,5 @@
   </data>
   <data name="logoutToolStripMenuItem.Text" xml:space="preserve">
     <value>Déconnexion</value>
-  </data>
-  <data name="titleColumn.Text" xml:space="preserve">
-    <value>Titre</value>
-  </data>
-  <data name="yearColumn.Text" xml:space="preserve">
-    <value>Année</value>
-  </data>
-  <data name="ratingColumn.Text" xml:space="preserve">
-    <value>Note moyenne</value>
   </data>
 </root>

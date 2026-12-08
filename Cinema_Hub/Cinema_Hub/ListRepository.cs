@@ -1,5 +1,5 @@
-﻿
-using Cinema_Hub.Data;
+﻿using Cinema_Hub.Data;
+using Cinema_Hub.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,6 @@ namespace Cinema_Hub
 {
     internal class ListRepository
     {
-        // CREATE A PERSONALIZED LIST
         public void CreateList(int userId, string listName)
         {
             using (var db = new CinemaHubEntities())
@@ -24,7 +23,6 @@ namespace Cinema_Hub
             }
         }
 
-        // RETRIEVE ALL PERSONALIZED LISTS
         public List<RecommendationList> GetLists(int userId)
         {
             using (var db = new CinemaHubEntities())
@@ -78,13 +76,12 @@ namespace Cinema_Hub
 
                 if (list == null || media == null)
                 {
-                    throw new Exception("List or media not found.");
+                    throw new Exception(Messages.ListOrMediaNotFound);
                 }
 
                 if (list.MediaItems.Any(m => m.MediaId == mediaId))
                 {
-                    throw new Exception(
-                        "This media is already in your list.");
+                    throw new Exception(Messages.MediaAlreadyInList);
                 }
 
                 list.MediaItems.Add(media);
@@ -104,7 +101,7 @@ namespace Cinema_Hub
 
                 if (list == null)
                 {
-                    throw new Exception("List not found.");
+                    throw new Exception(Messages.ListNotFound);
                 }
 
                 var media = list.MediaItems.FirstOrDefault(
@@ -112,7 +109,7 @@ namespace Cinema_Hub
 
                 if (media == null)
                 {
-                    throw new Exception("Media not found in this list.");
+                    throw new Exception(Messages.MediaNotFoundInList);
                 }
 
                 list.MediaItems.Remove(media);
@@ -131,15 +128,13 @@ namespace Cinema_Hub
 
                 if (list == null)
                 {
-                    throw new Exception("List not found.");
+                    throw new Exception(Messages.ListNotFound);
                 }
 
                 // Protect recommendations already sent to friends
                 if (db.Recommendations.Any(r => r.ListId == listId))
                 {
-                    throw new Exception(
-                        "This list cannot be deleted because it has " +
-                        "been shared with friends.");
+                    throw new Exception(Messages.CannotDeleteSharedList);
                 }
 
                 // Remove relationships with media
