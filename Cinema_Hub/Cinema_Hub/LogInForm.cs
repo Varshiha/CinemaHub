@@ -1,4 +1,5 @@
 ﻿using Cinema_Hub.Data;
+using Cinema_Hub.Localization;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -21,10 +22,8 @@ namespace Cinema_Hub
 
         private void createAccountButton_Click(object sender, EventArgs e)
         {
-           // SignUpForm signUpForm = new SignUpForm();
-            //signUpForm.Show();
             this.Hide();
-            using(SignUpForm signUpForm = new SignUpForm())
+            using (SignUpForm signUpForm = new SignUpForm())
             {
                 signUpForm.ShowDialog();
             }
@@ -39,11 +38,12 @@ namespace Cinema_Hub
             if (checkExistence(username, password) == false)
             {
                 invalidMessageLabel.Visible = true;
-                invalidMessageLabel.Text = "Invalid username or password.";
+                invalidMessageLabel.Text = Messages.InvalidCredentials;
             }
             else
             {
                 invalidMessageLabel.Visible = false;
+
                 using (var db = new CinemaHubEntities())
                 {
                     var user = db.Users.FirstOrDefault(u => u.Username == username);
@@ -53,10 +53,12 @@ namespace Cinema_Hub
                     }
                     UserSession.Login(user.UserId, user.Username);
                 }
+
                 this.Hide();
-                using(MainBrowseForm mainBrowseForm = new MainBrowseForm())
+
+                using (MainBrowseForm mainBrowseForm = new MainBrowseForm())
                 {
-                   DialogResult result = mainBrowseForm.ShowDialog();
+                    DialogResult result = mainBrowseForm.ShowDialog();
                     UserSession.Logout();
 
                     if (result == DialogResult.OK)
@@ -70,15 +72,15 @@ namespace Cinema_Hub
                         this.Close();
                     }
                 }
-                
             }
         }
 
         public bool checkExistence(String usernameToCheck, String passwordToCheck)
         {
-           var db = new CinemaHubEntities();
+            var db = new CinemaHubEntities();
             var users = db.Users.ToArray();
-            if(users.Any(u => u.Username == usernameToCheck && u.PasswordHash == passwordToCheck))
+
+            if (users.Any(u => u.Username == usernameToCheck && u.PasswordHash == passwordToCheck))
             {
                 return true;
             }

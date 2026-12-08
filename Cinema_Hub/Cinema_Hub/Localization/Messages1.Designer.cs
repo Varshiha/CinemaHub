@@ -61,6 +61,24 @@ namespace Cinema_Hub.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Username or email already exists..
+        /// </summary>
+        public static string AccountAlreadyExists {
+            get {
+                return ResourceManager.GetString("AccountAlreadyExists", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Account created successfully!.
+        /// </summary>
+        public static string AccountCreated {
+            get {
+                return ResourceManager.GetString("AccountCreated", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Action.
         /// </summary>
         public static string Action {
@@ -97,6 +115,24 @@ namespace Cinema_Hub.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Already friends..
+        /// </summary>
+        public static string AlreadyFriends {
+            get {
+                return ResourceManager.GetString("AlreadyFriends", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You cannot add yourself..
+        /// </summary>
+        public static string CannotAddYourself {
+            get {
+                return ResourceManager.GetString("CannotAddYourself", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to This list cannot be deleted because it has been shared with friends..
         /// </summary>
         public static string CannotDeleteSharedList {
@@ -129,6 +165,15 @@ namespace Cinema_Hub.Localization {
         public static string ConfirmDeleteReview {
             get {
                 return ResourceManager.GetString("ConfirmDeleteReview", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Are you sure you want to remove this friend?.
+        /// </summary>
+        public static string ConfirmRemoveFriend {
+            get {
+                return ResourceManager.GetString("ConfirmRemoveFriend", resourceCulture);
             }
         }
         
@@ -174,6 +219,42 @@ namespace Cinema_Hub.Localization {
         public static string EmptyList {
             get {
                 return ResourceManager.GetString("EmptyList", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Enter a username..
+        /// </summary>
+        public static string EnterUsername {
+            get {
+                return ResourceManager.GetString("EnterUsername", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Friend added successfully..
+        /// </summary>
+        public static string FriendAdded {
+            get {
+                return ResourceManager.GetString("FriendAdded", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Invalid username or password..
+        /// </summary>
+        public static string InvalidCredentials {
+            get {
+                return ResourceManager.GetString("InvalidCredentials", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Please enter a valid email address..
+        /// </summary>
+        public static string InvalidEmail {
+            get {
+                return ResourceManager.GetString("InvalidEmail", resourceCulture);
             }
         }
         
@@ -295,6 +376,15 @@ namespace Cinema_Hub.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to My Friends ({0}).
+        /// </summary>
+        public static string MyFriends {
+            get {
+                return ResourceManager.GetString("MyFriends", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to You have no review to delet.
         /// </summary>
         public static string NoReviewToDelete {
@@ -309,6 +399,42 @@ namespace Cinema_Hub.Localization {
         public static string NotRatedYet {
             get {
                 return ResourceManager.GetString("NotRatedYet", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password must be at least 8 characters long..
+        /// </summary>
+        public static string PasswordLength {
+            get {
+                return ResourceManager.GetString("PasswordLength", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Passwords do not match..
+        /// </summary>
+        public static string PasswordMismatch {
+            get {
+                return ResourceManager.GetString("PasswordMismatch", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Password must contain at least 2 digits, 1 uppercase letter, and 1 lowercase letter..
+        /// </summary>
+        public static string PasswordRequirements {
+            get {
+                return ResourceManager.GetString("PasswordRequirements", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No spaces.
+        /// </summary>
+        public static string PasswordSpaces {
+            get {
+                return ResourceManager.GetString("PasswordSpaces", resourceCulture);
             }
         }
         
@@ -336,6 +462,15 @@ namespace Cinema_Hub.Localization {
         public static string RecommendationSent {
             get {
                 return ResourceManager.GetString("RecommendationSent", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Remove Friend.
+        /// </summary>
+        public static string RemoveFriend {
+            get {
+                return ResourceManager.GetString("RemoveFriend", resourceCulture);
             }
         }
         
@@ -399,6 +534,15 @@ namespace Cinema_Hub.Localization {
         public static string ScienceFiction {
             get {
                 return ResourceManager.GetString("ScienceFiction", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Search for a user first..
+        /// </summary>
+        public static string SearchUserFirst {
+            get {
+                return ResourceManager.GetString("SearchUserFirst", resourceCulture);
             }
         }
         
@@ -493,6 +637,42 @@ namespace Cinema_Hub.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Username.
+        /// </summary>
+        public static string Username {
+            get {
+                return ResourceManager.GetString("Username", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Username must not contain white spaces or special characters.
+        /// </summary>
+        public static string UsernameInvalidCharacters {
+            get {
+                return ResourceManager.GetString("UsernameInvalidCharacters", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Username must be between 5 and 15 characters long..
+        /// </summary>
+        public static string UsernameLength {
+            get {
+                return ResourceManager.GetString("UsernameLength", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Username cannot be empty..
+        /// </summary>
+        public static string UsernameRequired {
+            get {
+                return ResourceManager.GetString("UsernameRequired", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to User not found..
         /// </summary>
         public static string UserNotFound {
@@ -507,6 +687,15 @@ namespace Cinema_Hub.Localization {
         public static string UserOrMediaNotFound {
             get {
                 return ResourceManager.GetString("UserOrMediaNotFound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Welcome, {0}!.
+        /// </summary>
+        public static string WelcomeUser {
+            get {
+                return ResourceManager.GetString("WelcomeUser", resourceCulture);
             }
         }
     }

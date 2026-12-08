@@ -221,6 +221,18 @@
     <EmbeddedResource Include="AddMediaForm.resx">
       <DependentUpon>AddMediaForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FriendsControl.aa.resx">
+      <DependentUpon>FriendsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FriendsControl.es-ES.resx">
+      <DependentUpon>FriendsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FriendsControl.fr-CA.resx">
+      <DependentUpon>FriendsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FriendsControl.resx">
+      <DependentUpon>FriendsControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ListControl.es-ES.resx">
       <DependentUpon>ListControl.cs</DependentUpon>
     </EmbeddedResource>
@@ -235,6 +247,12 @@
     <EmbeddedResource Include="Localization\Messages.resx">
       <Generator>PublicResXFileCodeGenerator</Generator>
       <LastGenOutput>Messages1.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInForm.es-ES.resx">
+      <DependentUpon>LogInForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInForm.fr-CA.resx">
+      <DependentUpon>LogInForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="LogInForm.resx">
       <DependentUpon>LogInForm.cs</DependentUpon>
@@ -251,6 +269,21 @@
     <EmbeddedResource Include="MediaDisplay.fr-CA.resx">
       <DependentUpon>MediaDisplay.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="ProfileControl.es-ES.resx">
+      <DependentUpon>ProfileControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProfileControl.fr-CA.resx">
+      <DependentUpon>ProfileControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProfileControl.resx">
+      <DependentUpon>ProfileControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReceivedRecommendationsControl.es-ES.resx">
+      <DependentUpon>ReceivedRecommendationsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReceivedRecommendationsControl.fr-CA.resx">
+      <DependentUpon>ReceivedRecommendationsControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ReceivedRecommendationsControl.resx">
       <DependentUpon>ReceivedRecommendationsControl.cs</DependentUpon>
     </EmbeddedResource>
@@ -265,6 +298,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ShareListForm.resx">
       <DependentUpon>ShareListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignUpForm.es-ES.resx">
+      <DependentUpon>SignUpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignUpForm.fr-CA.resx">
+      <DependentUpon>SignUpForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SignUpForm.resx">
       <DependentUpon>SignUpForm.cs</DependentUpon>
@@ -341,6 +380,21 @@
       <DependentUpon>CinemaHub.mdf</DependentUpon>
     </Content>
     <Content Include="Data\seed.sql" />
+    <Content Include="Posters\10_things_i_hate_about_you.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\abbott_elementary.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\aquamarine.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\back_to_the_future.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\boys_over_flowers.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Posters\brooklyn_nine_nine.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -350,10 +404,70 @@
     <Content Include="Posters\business_proposal.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Posters\dumb_and_dumber.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\fight_club.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\get_out.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\johnny_english.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\la_la_land.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\mean_girls.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\pretty_little_liars.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\scream.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\silence_of_the_lambs.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\spiderman_brand_new_day.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Posters\stranger_things.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Posters\the_batman.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_black_phone.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Posters\the_drama.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_glory.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_hunger_games.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_maze_runner.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_notebook.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_rookie.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\the_vampire_diaries.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\to_all_the_boys.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Posters\vincenzo.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Posters\white_chicks.jpg">

@@ -140,9 +140,9 @@
             // 
             // shareListButton
             // 
-            resources.ApplyResources(this.shareListButton, "shareListButton");
             this.shareListButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
             this.shareListButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            resources.ApplyResources(this.shareListButton, "shareListButton");
             this.shareListButton.FlatAppearance.BorderSize = 0;
             this.shareListButton.ForeColor = System.Drawing.Color.White;
             this.shareListButton.Name = "shareListButton";
@@ -151,9 +151,9 @@
             // 
             // removeMediaButton
             // 
-            resources.ApplyResources(this.removeMediaButton, "removeMediaButton");
             this.removeMediaButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(135)))), ((int)(((byte)(59)))), ((int)(((byte)(72)))));
             this.removeMediaButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            resources.ApplyResources(this.removeMediaButton, "removeMediaButton");
             this.removeMediaButton.FlatAppearance.BorderSize = 0;
             this.removeMediaButton.ForeColor = System.Drawing.Color.White;
             this.removeMediaButton.Name = "removeMediaButton";
@@ -162,9 +162,9 @@
             // 
             // addMediaButton
             // 
-            resources.ApplyResources(this.addMediaButton, "addMediaButton");
             this.addMediaButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
             this.addMediaButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            resources.ApplyResources(this.addMediaButton, "addMediaButton");
             this.addMediaButton.FlatAppearance.BorderSize = 0;
             this.addMediaButton.ForeColor = System.Drawing.Color.White;
             this.addMediaButton.Name = "addMediaButton";

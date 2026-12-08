@@ -22,31 +22,67 @@ namespace Cinema_Hub
         public MainBrowseForm()
         {
             InitializeComponent();
-            LoadMediaDisplays();
-            LoadGenres();
+
             listControl = new ListControl();
 
-            listControl.Dock = DockStyle.Fill;
-            listControl.Visible = false;
+            PrepareControl(listControl);
+            PrepareControl(friendsControl);
+            PrepareControl(userProfileControl);
+            PrepareControl(viewReceivedRecommendationsControl);
 
-            Controls.Add(listControl);
+            LoadGenres();
+            LoadMediaDisplays();
+        }
+
+        private void PrepareControl(UserControl control)
+        {
+            Controls.Add(control);
+
+            control.Dock = DockStyle.Fill;
+            control.Hide();
+        }
+
+        private void HideAllContent()
+        {
+            headerPanel.Hide();
+            mediaFlowLayoutPanel.Hide();
+            libraryListView.Hide();
+
+            listControl?.Hide();
+            friendsControl?.Hide();
+            userProfileControl?.Hide();
+            viewReceivedRecommendationsControl?.Hide();
         }
 
         private void LoadMediaDisplays()
         {
-            libraryListView.Visible = false;
-            mediaFlowLayoutPanel.Visible = true;
+            HideAllContent();
+
+            headerPanel.Show();
+            mediaFlowLayoutPanel.Show();
+
             mediaFlowLayoutPanel.BringToFront();
+            headerPanel.SendToBack();
+            mainMenuStrip.SendToBack();
+
             mediaFlowLayoutPanel.Controls.Clear();
+
             using (var db = new CinemaHubEntities())
             {
                 List<Media> mediaList = db.Media.ToList();
+
                 foreach (var media in mediaList)
                 {
-                    bool mathSearchText = media.Title.ToLower().Contains(searchTextBox.Text.ToLower());
-                    bool matchGenre = genreComboBox.SelectedIndex <= 0 || MediaTranslation.TranslateGenre(media.Genre) == genreComboBox.Text; 
-                    bool matchesType = selectedMediaType == "All" || media.MediaType == selectedMediaType;
-                    if (mathSearchText && matchGenre && matchesType)
+                    bool matchSearchText = media.Title.ToLower()
+                        .Contains(searchTextBox.Text.ToLower());
+
+                    bool matchGenre = genreComboBox.SelectedIndex <= 0 ||
+                        MediaTranslation.TranslateGenre(media.Genre) == genreComboBox.Text;
+
+                    bool matchesType = selectedMediaType == "All" ||
+                        media.MediaType == selectedMediaType;
+
+                    if (matchSearchText && matchGenre && matchesType)
                     {
                         MediaDisplay card = new MediaDisplay(media);
                         card.Margin = new Padding(15, 10, 15, 10);
@@ -64,18 +100,21 @@ namespace Cinema_Hub
         private void LoadGenres()
         {
             genreComboBox.Items.Clear();
-            genreComboBox.Items.Add("All Genres");
+            genreComboBox.Items.Add(Messages.AllGenres);
+
             using (var db = new CinemaHubEntities())
             {
-                foreach(Media media in db.Media)
+                foreach (Media media in db.Media)
                 {
                     string genre = MediaTranslation.TranslateGenre(media.Genre);
+
                     if (!genreComboBox.Items.Contains(genre))
                     {
                         genreComboBox.Items.Add(genre);
                     }
                 }
             }
+
             genreComboBox.SelectedIndex = 0;
         }
 
@@ -105,9 +144,14 @@ namespace Cinema_Hub
         private void LoadLibrary(string libraryType)
         {
             selectedLibraryType = libraryType;
-            mediaFlowLayoutPanel.Visible = false;
-            libraryListView.Visible = true;
+
+            HideAllContent();
+
+            libraryListView.Show();
             libraryListView.BringToFront();
+
+            mainMenuStrip.SendToBack();
+
             libraryListView.Items.Clear();
 
             using (var db = new CinemaHubEntities())
@@ -139,6 +183,7 @@ namespace Cinema_Hub
                 foreach (Media media in mediaList)
                 {
                     ListViewItem item = new ListViewItem(media.Title);
+
                     item.SubItems.Add(MediaTranslation.TranslateGenre(media.Genre));
                     item.SubItems.Add(media.ReleaseYear.ToString());
                     item.SubItems.Add(MediaTranslation.TranslateMediaType(media.MediaType));
@@ -171,39 +216,48 @@ namespace Cinema_Hub
 
         private void libraryListView_DoubleClick(object sender, EventArgs e)
         {
-            if(libraryListView.SelectedItems.Count == 0)
+            if (libraryListView.SelectedItems.Count == 0)
             {
                 return;
             }
+
             int mediaId = (int)libraryListView.SelectedItems[0].Tag;
-            using(var db = new CinemaHubEntities()) 
+
+            using (var db = new CinemaHubEntities())
             {
                 Media media = db.Media.Find(mediaId);
-                if(media != null)
+
+                if (media != null)
                 {
-                    using(MediaDetailsForm detailsForm = new MediaDetailsForm(media))
+                    using (MediaDetailsForm detailsForm = new MediaDetailsForm(media))
                     {
                         detailsForm.ShowDialog();
                     }
                 }
             }
+
             LoadLibrary(selectedLibraryType);
         }
 
         private void LoadTop10()
         {
-            libraryListView.Visible = false;
-            mediaFlowLayoutPanel.Visible = true;
+            HideAllContent();
+
+            mediaFlowLayoutPanel.Show();
             mediaFlowLayoutPanel.BringToFront();
+
+            mainMenuStrip.SendToBack();
+
             mediaFlowLayoutPanel.Controls.Clear();
 
-            using(var db = new CinemaHubEntities())
+            using (var db = new CinemaHubEntities())
             {
                 var top10Media = db.Media
                     .Where(m => m.Ratings.Any())
                     .OrderByDescending(m => m.Ratings.Average(r => r.Score))
                     .Take(10)
                     .ToList();
+
                 foreach (var media in top10Media)
                 {
                     MediaDisplay card = new MediaDisplay(media);
@@ -227,27 +281,45 @@ namespace Cinema_Hub
 
         private void myProfileToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            ProfileControl profileControl = new ProfileControl();
-            profileControl.Location = new Point((mediaFlowLayoutPanel.Width - profileControl.Width) / 2, (mediaFlowLayoutPanel.Height - profileControl.Height) / 2);
-            profileControl.Size = new Size(1183, 718);
-            //profileControl.Dock = DockStyle.Fill;
-           // profileControl.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right | AnchorStyles.Bottom;
-            mediaFlowLayoutPanel.Controls.Clear();
-            mediaFlowLayoutPanel.Controls.Add(profileControl);
-           
+            HideAllContent();
 
+            userProfileControl.Show();
+            userProfileControl.BringToFront();
+
+            mainMenuStrip.SendToBack();
         }
 
         private void recommendationListsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            headerPanel.Hide();
-            mediaFlowLayoutPanel.Hide();
-            libraryListView.Hide();
-            profileControl1.Hide();
+            HideAllContent();
 
             listControl.LoadLists();
             listControl.Show();
             listControl.BringToFront();
+
+            mainMenuStrip.SendToBack();
+        }
+
+        private void friendsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            HideAllContent();
+
+            friendsControl.LoadFriends();
+            friendsControl.Show();
+            friendsControl.BringToFront();
+
+            mainMenuStrip.SendToBack();
+        }
+
+        private void receivedRecommendationsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            HideAllContent();
+
+            viewReceivedRecommendationsControl.LoadReceivedRecommendations();
+            viewReceivedRecommendationsControl.Show();
+            viewReceivedRecommendationsControl.BringToFront();
+
+            mainMenuStrip.SendToBack();
         }
     }
 }

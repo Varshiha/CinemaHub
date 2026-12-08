@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SignUpForm));
             this.createAccountButton = new System.Windows.Forms.Button();
             this.confirmPasswordLabel = new System.Windows.Forms.Label();
             this.usernameLabel = new System.Windows.Forms.Label();
@@ -45,133 +46,86 @@
             // 
             // createAccountButton
             // 
-            this.createAccountButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.createAccountButton.Location = new System.Drawing.Point(398, 751);
+            resources.ApplyResources(this.createAccountButton, "createAccountButton");
+            this.createAccountButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.createAccountButton.Name = "createAccountButton";
-            this.createAccountButton.Size = new System.Drawing.Size(278, 78);
-            this.createAccountButton.TabIndex = 16;
-            this.createAccountButton.Text = "Create Account";
-            this.createAccountButton.UseVisualStyleBackColor = true;
+            this.createAccountButton.UseVisualStyleBackColor = false;
             this.createAccountButton.Click += new System.EventHandler(this.createAccountButton_Click);
             // 
             // confirmPasswordLabel
             // 
-            this.confirmPasswordLabel.AutoSize = true;
-            this.confirmPasswordLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.confirmPasswordLabel.Location = new System.Drawing.Point(439, 604);
+            resources.ApplyResources(this.confirmPasswordLabel, "confirmPasswordLabel");
+            this.confirmPasswordLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.confirmPasswordLabel.Name = "confirmPasswordLabel";
-            this.confirmPasswordLabel.Size = new System.Drawing.Size(306, 37);
-            this.confirmPasswordLabel.TabIndex = 14;
-            this.confirmPasswordLabel.Text = "Confirm Password:";
             // 
             // usernameLabel
             // 
-            this.usernameLabel.AutoSize = true;
-            this.usernameLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.usernameLabel.Location = new System.Drawing.Point(478, 192);
+            resources.ApplyResources(this.usernameLabel, "usernameLabel");
+            this.usernameLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.usernameLabel.Name = "usernameLabel";
-            this.usernameLabel.Size = new System.Drawing.Size(273, 37);
-            this.usernameLabel.TabIndex = 13;
-            this.usernameLabel.Text = "Enter Username:";
             // 
             // confirmPasswordTextBox
             // 
-            this.confirmPasswordTextBox.Location = new System.Drawing.Point(786, 592);
-            this.confirmPasswordTextBox.Multiline = true;
+            resources.ApplyResources(this.confirmPasswordTextBox, "confirmPasswordTextBox");
             this.confirmPasswordTextBox.Name = "confirmPasswordTextBox";
-            this.confirmPasswordTextBox.PasswordChar = '*';
-            this.confirmPasswordTextBox.Size = new System.Drawing.Size(363, 62);
-            this.confirmPasswordTextBox.TabIndex = 12;
             // 
             // welcomeLabel
             // 
-            this.welcomeLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 28.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.welcomeLabel.Location = new System.Drawing.Point(625, 40);
+            resources.ApplyResources(this.welcomeLabel, "welcomeLabel");
+            this.welcomeLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.welcomeLabel.Name = "welcomeLabel";
-            this.welcomeLabel.Size = new System.Drawing.Size(443, 95);
-            this.welcomeLabel.TabIndex = 11;
-            this.welcomeLabel.Text = "REGISTER";
             // 
             // usernameTextBox
             // 
-            this.usernameTextBox.Location = new System.Drawing.Point(786, 181);
-            this.usernameTextBox.Multiline = true;
+            resources.ApplyResources(this.usernameTextBox, "usernameTextBox");
             this.usernameTextBox.Name = "usernameTextBox";
-            this.usernameTextBox.Size = new System.Drawing.Size(363, 63);
-            this.usernameTextBox.TabIndex = 10;
             // 
             // emailLabel
             // 
-            this.emailLabel.AutoSize = true;
-            this.emailLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.emailLabel.Location = new System.Drawing.Point(542, 321);
+            resources.ApplyResources(this.emailLabel, "emailLabel");
+            this.emailLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.emailLabel.Name = "emailLabel";
-            this.emailLabel.Size = new System.Drawing.Size(203, 37);
-            this.emailLabel.TabIndex = 19;
-            this.emailLabel.Text = "Enter Email:";
             // 
             // passwordTextBox
             // 
-            this.passwordTextBox.Location = new System.Drawing.Point(786, 447);
-            this.passwordTextBox.Multiline = true;
+            resources.ApplyResources(this.passwordTextBox, "passwordTextBox");
             this.passwordTextBox.Name = "passwordTextBox";
-            this.passwordTextBox.PasswordChar = '*';
-            this.passwordTextBox.Size = new System.Drawing.Size(363, 62);
-            this.passwordTextBox.TabIndex = 12;
             // 
             // passwordLabel
             // 
-            this.passwordLabel.AutoSize = true;
-            this.passwordLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.passwordLabel.Location = new System.Drawing.Point(478, 460);
+            resources.ApplyResources(this.passwordLabel, "passwordLabel");
+            this.passwordLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.passwordLabel.Name = "passwordLabel";
-            this.passwordLabel.Size = new System.Drawing.Size(267, 37);
-            this.passwordLabel.TabIndex = 14;
-            this.passwordLabel.Text = "Enter Password:";
             // 
             // emailTextBox
             // 
-            this.emailTextBox.Location = new System.Drawing.Point(786, 307);
-            this.emailTextBox.Multiline = true;
+            resources.ApplyResources(this.emailTextBox, "emailTextBox");
             this.emailTextBox.Name = "emailTextBox";
-            this.emailTextBox.Size = new System.Drawing.Size(363, 62);
-            this.emailTextBox.TabIndex = 20;
             // 
             // logInButton
             // 
-            this.logInButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.logInButton.Location = new System.Drawing.Point(996, 751);
+            resources.ApplyResources(this.logInButton, "logInButton");
+            this.logInButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.logInButton.Name = "logInButton";
-            this.logInButton.Size = new System.Drawing.Size(278, 78);
-            this.logInButton.TabIndex = 21;
-            this.logInButton.Text = "Back To Login";
-            this.logInButton.UseVisualStyleBackColor = true;
+            this.logInButton.UseVisualStyleBackColor = false;
             this.logInButton.Click += new System.EventHandler(this.logInButton_Click);
             // 
             // invalidMessageLabel
             // 
-            this.invalidMessageLabel.AutoSize = true;
-            this.invalidMessageLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            resources.ApplyResources(this.invalidMessageLabel, "invalidMessageLabel");
             this.invalidMessageLabel.ForeColor = System.Drawing.Color.Red;
-            this.invalidMessageLabel.Location = new System.Drawing.Point(560, 681);
             this.invalidMessageLabel.Name = "invalidMessageLabel";
-            this.invalidMessageLabel.Size = new System.Drawing.Size(0, 29);
-            this.invalidMessageLabel.TabIndex = 22;
             // 
             // languageSelector1
             // 
-            this.languageSelector1.Font = new System.Drawing.Font("Sitka Banner", 14.1F, System.Drawing.FontStyle.Bold);
-            this.languageSelector1.Location = new System.Drawing.Point(1281, 27);
-            this.languageSelector1.Margin = new System.Windows.Forms.Padding(2);
+            resources.ApplyResources(this.languageSelector1, "languageSelector1");
             this.languageSelector1.Name = "languageSelector1";
-            this.languageSelector1.Size = new System.Drawing.Size(297, 58);
-            this.languageSelector1.TabIndex = 23;
             // 
             // SignUpForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
+            resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1611, 872);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.Controls.Add(this.languageSelector1);
             this.Controls.Add(this.invalidMessageLabel);
             this.Controls.Add(this.logInButton);
@@ -185,9 +139,7 @@
             this.Controls.Add(this.confirmPasswordTextBox);
             this.Controls.Add(this.welcomeLabel);
             this.Controls.Add(this.usernameTextBox);
-            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "SignUpForm";
-            this.Text = "SignUp - CinemaHub";
             this.ResumeLayout(false);
             this.PerformLayout();
 

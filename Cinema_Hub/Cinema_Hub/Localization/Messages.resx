@@ -117,6 +117,12 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AccountAlreadyExists" xml:space="preserve">
+    <value>Username or email already exists.</value>
+  </data>
+  <data name="AccountCreated" xml:space="preserve">
+    <value>Account created successfully!</value>
+  </data>
   <data name="Action" xml:space="preserve">
     <value>Action</value>
   </data>
@@ -129,6 +135,9 @@
   <data name="AllGenres" xml:space="preserve">
     <value>All Genres</value>
   </data>
+  <data name="CannotAddYourself" xml:space="preserve">
+    <value>You cannot add yourself.</value>
+  </data>
   <data name="CannotDeleteSharedList" xml:space="preserve">
     <value>This list cannot be deleted because it has been shared with friends.</value>
   </data>
@@ -140,6 +149,9 @@
   </data>
   <data name="ConfirmDeleteReview" xml:space="preserve">
     <value>Are you sure you want to delete your review?</value>
+  </data>
+  <data name="ConfirmRemoveFriend" xml:space="preserve">
+    <value>Are you sure you want to remove this friend?</value>
   </data>
   <data name="ConfirmRemoveMedia" xml:space="preserve">
     <value>Are you sure you want to remove this media?</value>
@@ -155,6 +167,18 @@
   </data>
   <data name="EmptyList" xml:space="preserve">
     <value>You cannot share an empty list.</value>
+  </data>
+  <data name="EnterUsername" xml:space="preserve">
+    <value>Enter a username.</value>
+  </data>
+  <data name="FriendAdded" xml:space="preserve">
+    <value>Friend added successfully.</value>
+  </data>
+  <data name="InvalidCredentials" xml:space="preserve">
+    <value>Invalid username or password.</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Please enter a valid email address.</value>
   </data>
   <data name="InvalidLibraryType" xml:space="preserve">
     <value>Invalid library type.</value>
@@ -195,11 +219,23 @@
   <data name="Movie" xml:space="preserve">
     <value>Movie</value>
   </data>
+  <data name="MyFriends" xml:space="preserve">
+    <value>My Friends ({0})</value>
+  </data>
   <data name="NoReviewToDelete" xml:space="preserve">
     <value>You have no review to delet</value>
   </data>
   <data name="NotRatedYet" xml:space="preserve">
     <value>Not rated yet</value>
+  </data>
+  <data name="PasswordLength" xml:space="preserve">
+    <value>Password must be at least 8 characters long.</value>
+  </data>
+  <data name="PasswordMismatch" xml:space="preserve">
+    <value>Passwords do not match.</value>
+  </data>
+  <data name="PasswordRequirements" xml:space="preserve">
+    <value>Password must contain at least 2 digits, 1 uppercase letter, and 1 lowercase letter.</value>
   </data>
   <data name="RatingSaved" xml:space="preserve">
     <value>Rating saved successfully.</value>
@@ -209,6 +245,9 @@
   </data>
   <data name="RecommendationSent" xml:space="preserve">
     <value>Recommendation sent successfully!</value>
+  </data>
+  <data name="RemoveFriend" xml:space="preserve">
+    <value>Remove Friend</value>
   </data>
   <data name="RemoveFromFavorites" xml:space="preserve">
     <value>♥ Remove from Favorites</value>
@@ -230,6 +269,9 @@
   </data>
   <data name="ScienceFiction" xml:space="preserve">
     <value>Science-Fiction</value>
+  </data>
+  <data name="SearchUserFirst" xml:space="preserve">
+    <value>Search for a user first.</value>
   </data>
   <data name="SelectedList" xml:space="preserve">
     <value>Selected list:</value>
@@ -261,10 +303,31 @@
   <data name="Thriller" xml:space="preserve">
     <value>Thriller</value>
   </data>
+  <data name="Username" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="UsernameInvalidCharacters" xml:space="preserve">
+    <value>Username must not contain white spaces or special characters</value>
+  </data>
+  <data name="UsernameLength" xml:space="preserve">
+    <value>Username must be between 5 and 15 characters long.</value>
+  </data>
+  <data name="UsernameRequired" xml:space="preserve">
+    <value>Username cannot be empty.</value>
+  </data>
   <data name="UserNotFound" xml:space="preserve">
     <value>User not found.</value>
   </data>
   <data name="UserOrMediaNotFound" xml:space="preserve">
     <value>User or media not found.</value>
+  </data>
+  <data name="WelcomeUser" xml:space="preserve">
+    <value>Welcome, {0}!</value>
+  </data>
+  <data name="PasswordSpaces" xml:space="preserve">
+    <value>No spaces</value>
+  </data>
+  <data name="AlreadyFriends" xml:space="preserve">
+    <value>Already friends.</value>
   </data>
 </root>

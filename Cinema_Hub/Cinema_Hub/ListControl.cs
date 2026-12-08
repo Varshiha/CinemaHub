@@ -17,6 +17,16 @@ namespace Cinema_Hub
         public ListControl()
         {
             InitializeComponent();
+
+            personalListsListBox.IntegralHeight = false;
+            personalListsListBox.Anchor = AnchorStyles.Top | AnchorStyles.Left;
+
+            listMediaListView.SizeChanged += (sender, e) =>
+            {
+                personalListsListBox.Height = listMediaListView.Height;
+            };
+
+            personalListsListBox.Height = listMediaListView.Height;
         }
 
         private void createListButton_Click(object sender, EventArgs e)

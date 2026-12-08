@@ -1,4 +1,5 @@
 ﻿using Cinema_Hub.Data;
+using Cinema_Hub.Localization;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -13,7 +14,6 @@ namespace Cinema_Hub
 {
     public partial class SignUpForm : Form
     {
-        //Update with credentials class asap
         public SignUpForm()
         {
             InitializeComponent();
@@ -29,30 +29,33 @@ namespace Cinema_Hub
 
             if (checkExistence(username, email))
             {
-                invalidMessageLabel.Text = "Username or email already exists.";
+                invalidMessageLabel.Text = Messages.AccountAlreadyExists;
                 invalidMessageLabel.Visible = true;
             }
-            else if(checkUsername(username) == true && checkValidPassword(password) == true && checkValidEmail(email) == true && checkValidConfirmPassword(password, confirmPassword) == true)
+            else if (checkUsername(username) == true &&
+                     checkValidPassword(password) == true &&
+                     checkValidEmail(email) == true &&
+                     checkValidConfirmPassword(password, confirmPassword) == true)
             {
-               var db = new CinemaHubEntities();
+                var db = new CinemaHubEntities();
+
                 var newUser = new Cinema_Hub.Data.User
                 {
                     Username = username,
                     Email = email,
                     PasswordHash = password
                 };
+
                 db.Users.Add(newUser);
                 db.SaveChanges();
-                MessageBox.Show("Account created successfully!");
+
+                MessageBox.Show(Messages.AccountCreated);
                 this.Close();
             }
         }
 
         private void logInButton_Click(object sender, EventArgs e)
         {
-            //LogInForm logIn = new LogInForm();
-            //logIn.Show();
-            //this.Hide();
             this.Close();
         }
 
@@ -60,6 +63,7 @@ namespace Cinema_Hub
         {
             var db = new CinemaHubEntities();
             var users = db.Users.ToArray();
+
             if (users.Any(u => u.Username == usernameToCheck || u.Email == emailToCheck))
             {
                 return true;
@@ -74,14 +78,14 @@ namespace Cinema_Hub
         {
             if (string.IsNullOrWhiteSpace(username))
             {
-                invalidMessageLabel.Text = "Username cannot be empty.";
+                invalidMessageLabel.Text = Messages.UsernameRequired;
                 invalidMessageLabel.Visible = true;
                 return false;
             }
 
             if (username.Length < 5 || username.Length > 15)
             {
-                invalidMessageLabel.Text = "Username must be between 5 and 15 characters long.";
+                invalidMessageLabel.Text = Messages.UsernameLength;
                 invalidMessageLabel.Visible = true;
                 return false;
             }
@@ -90,7 +94,7 @@ namespace Cinema_Hub
             {
                 if (!char.IsLetterOrDigit(c))
                 {
-                    invalidMessageLabel.Text = "Username must not contain white spaces or special characters.";
+                    invalidMessageLabel.Text = Messages.UsernameInvalidCharacters;
                     invalidMessageLabel.Visible = true;
                     return false;
                 }
@@ -103,7 +107,7 @@ namespace Cinema_Hub
         {
             if (string.IsNullOrEmpty(password) || password.Length < 8)
             {
-                invalidMessageLabel.Text = "Password must be at least 8 characters long.";
+                invalidMessageLabel.Text = Messages.PasswordLength;
                 invalidMessageLabel.Visible = true;
                 return false;
             }
@@ -116,10 +120,11 @@ namespace Cinema_Hub
             {
                 if (char.IsWhiteSpace(c))
                 {
-                    invalidMessageLabel.Text = "Password must not contain white spaces.";
+                    invalidMessageLabel.Text = Messages.PasswordSpaces;
                     invalidMessageLabel.Visible = true;
                     return false;
                 }
+
                 if (char.IsDigit(c))
                 {
                     digitCount++;
@@ -136,7 +141,7 @@ namespace Cinema_Hub
 
             if (digitCount < 2 || uppercaseCount < 1 || lowercaseCount < 1)
             {
-                invalidMessageLabel.Text = "Password must contain at least 2 digits, 1 uppercase letter, and 1 lowercase letter.";
+                invalidMessageLabel.Text = Messages.PasswordRequirements;
                 invalidMessageLabel.Visible = true;
                 return false;
             }
@@ -153,8 +158,7 @@ namespace Cinema_Hub
             }
             else
             {
-
-                invalidMessageLabel.Text = "Please enter a valid email address.";
+                invalidMessageLabel.Text = Messages.InvalidEmail;
                 invalidMessageLabel.Visible = true;
                 return false;
             }
@@ -168,12 +172,10 @@ namespace Cinema_Hub
             }
             else
             {
-                invalidMessageLabel.Text = "Passwords do not match.";
+                invalidMessageLabel.Text = Messages.PasswordMismatch;
                 invalidMessageLabel.Visible = true;
                 return false;
             }
         }
-
-        
     }
 }

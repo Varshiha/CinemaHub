@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ProfileControl));
             this.welcomeLabel = new System.Windows.Forms.Label();
             this.usernameTextBox = new System.Windows.Forms.TextBox();
             this.emailTextBox = new System.Windows.Forms.TextBox();
@@ -48,131 +49,91 @@
             // 
             // welcomeLabel
             // 
-            this.welcomeLabel.Font = new System.Drawing.Font("Sitka Banner", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            resources.ApplyResources(this.welcomeLabel, "welcomeLabel");
             this.welcomeLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.welcomeLabel.Location = new System.Drawing.Point(195, 67);
             this.welcomeLabel.Name = "welcomeLabel";
-            this.welcomeLabel.Size = new System.Drawing.Size(500, 98);
-            this.welcomeLabel.TabIndex = 0;
             // 
             // usernameTextBox
             // 
+            resources.ApplyResources(this.usernameTextBox, "usernameTextBox");
             this.usernameTextBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.usernameTextBox.Location = new System.Drawing.Point(88, 350);
-            this.usernameTextBox.Multiline = true;
             this.usernameTextBox.Name = "usernameTextBox";
             this.usernameTextBox.ReadOnly = true;
-            this.usernameTextBox.Size = new System.Drawing.Size(316, 56);
-            this.usernameTextBox.TabIndex = 1;
             // 
             // emailTextBox
             // 
+            resources.ApplyResources(this.emailTextBox, "emailTextBox");
             this.emailTextBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.emailTextBox.Location = new System.Drawing.Point(499, 350);
-            this.emailTextBox.Multiline = true;
             this.emailTextBox.Name = "emailTextBox";
             this.emailTextBox.ReadOnly = true;
             this.emailTextBox.ShortcutsEnabled = false;
-            this.emailTextBox.Size = new System.Drawing.Size(316, 56);
-            this.emailTextBox.TabIndex = 2;
             // 
             // sideInfoPanel
             // 
+            resources.ApplyResources(this.sideInfoPanel, "sideInfoPanel");
             this.sideInfoPanel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.sideInfoPanel.Controls.Add(this.groupBox3);
             this.sideInfoPanel.Controls.Add(this.groupBox2);
             this.sideInfoPanel.Controls.Add(this.groupBox1);
-            this.sideInfoPanel.Location = new System.Drawing.Point(904, 20);
             this.sideInfoPanel.Name = "sideInfoPanel";
-            this.sideInfoPanel.Size = new System.Drawing.Size(315, 639);
-            this.sideInfoPanel.TabIndex = 5;
             // 
             // groupBox3
             // 
+            resources.ApplyResources(this.groupBox3, "groupBox3");
             this.groupBox3.Controls.Add(this.favoritesCountTextBox);
-            this.groupBox3.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
             this.groupBox3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
-            this.groupBox3.Location = new System.Drawing.Point(3, 156);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(312, 98);
-            this.groupBox3.TabIndex = 2;
             this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Favorites List";
             // 
             // favoritesCountTextBox
             // 
-            this.favoritesCountTextBox.Location = new System.Drawing.Point(6, 42);
+            resources.ApplyResources(this.favoritesCountTextBox, "favoritesCountTextBox");
             this.favoritesCountTextBox.Name = "favoritesCountTextBox";
             this.favoritesCountTextBox.ReadOnly = true;
-            this.favoritesCountTextBox.Size = new System.Drawing.Size(299, 43);
-            this.favoritesCountTextBox.TabIndex = 1;
             // 
             // groupBox2
             // 
+            resources.ApplyResources(this.groupBox2, "groupBox2");
             this.groupBox2.Controls.Add(this.watchListCountTextBox);
-            this.groupBox2.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
             this.groupBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
-            this.groupBox2.Location = new System.Drawing.Point(3, 3);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(312, 101);
-            this.groupBox2.TabIndex = 1;
             this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Watch List";
             // 
             // watchListCountTextBox
             // 
-            this.watchListCountTextBox.Location = new System.Drawing.Point(7, 43);
+            resources.ApplyResources(this.watchListCountTextBox, "watchListCountTextBox");
             this.watchListCountTextBox.Name = "watchListCountTextBox";
             this.watchListCountTextBox.ReadOnly = true;
-            this.watchListCountTextBox.Size = new System.Drawing.Size(299, 43);
-            this.watchListCountTextBox.TabIndex = 0;
             // 
             // groupBox1
             // 
+            resources.ApplyResources(this.groupBox1, "groupBox1");
             this.groupBox1.Controls.Add(this.profileFriendsListBox);
-            this.groupBox1.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
             this.groupBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
-            this.groupBox1.Location = new System.Drawing.Point(3, 286);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(312, 350);
-            this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Friends";
             // 
             // profileFriendsListBox
             // 
+            resources.ApplyResources(this.profileFriendsListBox, "profileFriendsListBox");
             this.profileFriendsListBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.profileFriendsListBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.profileFriendsListBox.FormattingEnabled = true;
-            this.profileFriendsListBox.ItemHeight = 36;
-            this.profileFriendsListBox.Location = new System.Drawing.Point(7, 43);
             this.profileFriendsListBox.Name = "profileFriendsListBox";
-            this.profileFriendsListBox.Size = new System.Drawing.Size(299, 292);
-            this.profileFriendsListBox.TabIndex = 0;
             // 
             // usernameLabel
             // 
-            this.usernameLabel.AutoSize = true;
-            this.usernameLabel.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
-            this.usernameLabel.Location = new System.Drawing.Point(90, 309);
+            resources.ApplyResources(this.usernameLabel, "usernameLabel");
             this.usernameLabel.Name = "usernameLabel";
-            this.usernameLabel.Size = new System.Drawing.Size(153, 37);
-            this.usernameLabel.TabIndex = 6;
-            this.usernameLabel.Text = "Username:";
             // 
             // emailLabel
             // 
-            this.emailLabel.AutoSize = true;
-            this.emailLabel.Font = new System.Drawing.Font("Segoe UI", 9.900001F, System.Drawing.FontStyle.Bold);
-            this.emailLabel.Location = new System.Drawing.Point(503, 309);
+            resources.ApplyResources(this.emailLabel, "emailLabel");
             this.emailLabel.Name = "emailLabel";
-            this.emailLabel.Size = new System.Drawing.Size(94, 37);
-            this.emailLabel.TabIndex = 7;
-            this.emailLabel.Text = "Email:";
             // 
             // ProfileControl
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
+            resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.Controls.Add(this.emailLabel);
@@ -183,7 +144,6 @@
             this.Controls.Add(this.welcomeLabel);
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.Name = "ProfileControl";
-            this.Size = new System.Drawing.Size(1238, 678);
             this.sideInfoPanel.ResumeLayout(false);
             this.groupBox3.ResumeLayout(false);
             this.groupBox3.PerformLayout();

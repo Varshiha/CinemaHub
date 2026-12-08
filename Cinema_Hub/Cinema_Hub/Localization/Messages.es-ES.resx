@@ -117,6 +117,12 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AccountAlreadyExists" xml:space="preserve">
+    <value>El nombre de usuario o el correo electrónico ya existe.</value>
+  </data>
+  <data name="AccountCreated" xml:space="preserve">
+    <value>¡Cuenta creada correctamente!</value>
+  </data>
   <data name="Action" xml:space="preserve">
     <value>Acción</value>
   </data>
@@ -129,6 +135,9 @@
   <data name="AllGenres" xml:space="preserve">
     <value>Todos los géneros</value>
   </data>
+  <data name="CannotAddYourself" xml:space="preserve">
+    <value>No puedes añadirte a ti mismo.</value>
+  </data>
   <data name="CannotDeleteSharedList" xml:space="preserve">
     <value>Esta lista no se puede eliminar porque se ha compartido con amigos.</value>
   </data>
@@ -140,6 +149,9 @@
   </data>
   <data name="ConfirmDeleteReview" xml:space="preserve">
     <value>¿Seguro que quieres eliminar tu reseña?</value>
+  </data>
+  <data name="ConfirmRemoveFriend" xml:space="preserve">
+    <value>&#x8; ¿Seguro que quieres eliminar a este amigo?</value>
   </data>
   <data name="ConfirmRemoveMedia" xml:space="preserve">
     <value>¿Está seguro de que desea quitar este contenido?</value>
@@ -155,6 +167,18 @@
   </data>
   <data name="EmptyList" xml:space="preserve">
     <value>No puede compartir una lista vacía.</value>
+  </data>
+  <data name="EnterUsername" xml:space="preserve">
+    <value>Introduzca un nombre de usuario.</value>
+  </data>
+  <data name="FriendAdded" xml:space="preserve">
+    <value>Amigo añadido correctamente.</value>
+  </data>
+  <data name="InvalidCredentials" xml:space="preserve">
+    <value>Usuario o contraseña incorrectos.</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Introduzca una dirección de correo electrónico válida.</value>
   </data>
   <data name="InvalidLibraryType" xml:space="preserve">
     <value>Tipo de biblioteca no válido.</value>
@@ -195,11 +219,23 @@
   <data name="Movie" xml:space="preserve">
     <value>Película</value>
   </data>
+  <data name="MyFriends" xml:space="preserve">
+    <value>Mis amigos ({0})</value>
+  </data>
   <data name="NoReviewToDelete" xml:space="preserve">
     <value>No tienes ninguna reseña que eliminar.</value>
   </data>
   <data name="NotRatedYet" xml:space="preserve">
     <value>Aún sin valoraciones</value>
+  </data>
+  <data name="PasswordLength" xml:space="preserve">
+    <value>La contraseña debe tener al menos 8 caracteres.</value>
+  </data>
+  <data name="PasswordMismatch" xml:space="preserve">
+    <value>Las contraseñas no coinciden.</value>
+  </data>
+  <data name="PasswordRequirements" xml:space="preserve">
+    <value>La contraseña debe contener al menos 2 dígitos, 1 mayúscula y 1 minúscula.</value>
   </data>
   <data name="RatingSaved" xml:space="preserve">
     <value>Valoración guardada correctamente.</value>
@@ -209,6 +245,9 @@
   </data>
   <data name="RecommendationSent" xml:space="preserve">
     <value>¡Recomendación enviada correctamente!</value>
+  </data>
+  <data name="RemoveFriend" xml:space="preserve">
+    <value>	Eliminar amigo</value>
   </data>
   <data name="RemoveFromFavorites" xml:space="preserve">
     <value>♥ Quitar de favoritos</value>
@@ -230,6 +269,9 @@
   </data>
   <data name="ScienceFiction" xml:space="preserve">
     <value>Ciencia ficción</value>
+  </data>
+  <data name="SearchUserFirst" xml:space="preserve">
+    <value>Busca primero un usuario.</value>
   </data>
   <data name="SelectedList" xml:space="preserve">
     <value>Lista seleccionada:</value>
@@ -261,10 +303,31 @@
   <data name="Thriller" xml:space="preserve">
     <value>Suspenso</value>
   </data>
+  <data name="Username" xml:space="preserve">
+    <value>El nombre de usuario no debe contener espacios ni caracteres especiales.</value>
+  </data>
+  <data name="UsernameInvalidCharacters" xml:space="preserve">
+    <value>El nombre de usuario no debe contener espacios ni caracteres especiales.</value>
+  </data>
+  <data name="UsernameLength" xml:space="preserve">
+    <value>El nombre de usuario debe tener entre 5 y 15 caracteres.</value>
+  </data>
+  <data name="UsernameRequired" xml:space="preserve">
+    <value>El nombre de usuario no puede estar vacío.</value>
+  </data>
   <data name="UserNotFound" xml:space="preserve">
     <value>Usuario no encontrado.</value>
   </data>
   <data name="UserOrMediaNotFound" xml:space="preserve">
     <value>Usuario o título no encontrado.</value>
+  </data>
+  <data name="WelcomeUser" xml:space="preserve">
+    <value>¡Bienvenido/a, {0}!</value>
+  </data>
+  <data name="PasswordSpaces" xml:space="preserve">
+    <value>La contraseña no debe contener espacios.</value>
+  </data>
+  <data name="AlreadyFriends" xml:space="preserve">
+    <value>Ya sois amigos.</value>
   </data>
 </root>

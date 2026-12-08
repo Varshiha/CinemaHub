@@ -117,4 +117,211 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;recommendationListView.Name" xml:space="preserve">
+    <value>recommendationListView</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lisNameCol.Width" type="System.Int32, mscorlib">
+    <value>467</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="recommendationListView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>96, 122</value>
+  </data>
+  <data name="receivedLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>99, 22</value>
+  </data>
+  <data name="recommendedMediaListView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>96, 448</value>
+  </data>
+  <data name="genreCol.Width" type="System.Int32, mscorlib">
+    <value>118</value>
+  </data>
+  <data name="&gt;&gt;titleCol.Name" xml:space="preserve">
+    <value>titleCol</value>
+  </data>
+  <data name="receivedLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>881, 78</value>
+  </data>
+  <data name="&gt;&gt;yearCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="recommendedMediaListView.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;yearCol.Name" xml:space="preserve">
+    <value>yearCol</value>
+  </data>
+  <data name="&gt;&gt;recommendedMediaListView.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;mediaLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;sentByCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;genreCol.Name" xml:space="preserve">
+    <value>genreCol</value>
+  </data>
+  <data name="&gt;&gt;dateReceivedCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;titleCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="mediaLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>103, 448</value>
+  </data>
+  <data name="recommendationListView.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="recommendedMediaListView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1457, 285</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="genreCol.Text" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="sentByCol.Text" xml:space="preserve">
+    <value>Sent By</value>
+  </data>
+  <data name="&gt;&gt;recommendationListView.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;receivedLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lisNameCol.Text" xml:space="preserve">
+    <value>List Name</value>
+  </data>
+  <data name="receivedLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;lisNameCol.Name" xml:space="preserve">
+    <value>lisNameCol</value>
+  </data>
+  <data name="&gt;&gt;mediaTypeCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;recommendedMediaListView.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;recommendedMediaListView.Name" xml:space="preserve">
+    <value>recommendedMediaListView</value>
+  </data>
+  <data name="&gt;&gt;genreCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;receivedLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="titleCol.Width" type="System.Int32, mscorlib">
+    <value>174</value>
+  </data>
+  <data name="&gt;&gt;receivedLabel.Name" xml:space="preserve">
+    <value>receivedLabel</value>
+  </data>
+  <data name="&gt;&gt;recommendationListView.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>16, 31</value>
+  </data>
+  <data name="&gt;&gt;mediaLabel.Name" xml:space="preserve">
+    <value>mediaLabel</value>
+  </data>
+  <data name="&gt;&gt;mediaLabel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="yearCol.Width" type="System.Int32, mscorlib">
+    <value>967</value>
+  </data>
+  <data name="&gt;&gt;lisNameCol.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dateReceivedCol.Width" type="System.Int32, mscorlib">
+    <value>986</value>
+  </data>
+  <data name="sentByCol.Width" type="System.Int32, mscorlib">
+    <value>303</value>
+  </data>
+  <data name="&gt;&gt;mediaTypeCol.Name" xml:space="preserve">
+    <value>mediaTypeCol</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ReceivedRecommendationsControl</value>
+  </data>
+  <data name="titleCol.Text" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="&gt;&gt;sentByCol.Name" xml:space="preserve">
+    <value>sentByCol</value>
+  </data>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1651, 841</value>
+  </data>
+  <data name="mediaLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="recommendedMediaListView.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="&gt;&gt;dateReceivedCol.Name" xml:space="preserve">
+    <value>dateReceivedCol</value>
+  </data>
+  <data name="dateReceivedCol.Text" xml:space="preserve">
+    <value>Date Received</value>
+  </data>
+  <data name="&gt;&gt;mediaLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;recommendedMediaListView.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="mediaLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 12pt, style=Bold</value>
+  </data>
+  <data name="mediaLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>555, 66</value>
+  </data>
+  <data name="mediaLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="mediaTypeCol.Text" xml:space="preserve">
+    <value>Media Type</value>
+  </data>
+  <data name="receivedLabel.Text" xml:space="preserve">
+    <value>Received Recommendations</value>
+  </data>
+  <data name="recommendationListView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1457, 274</value>
+  </data>
+  <data name="recommendationListView.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="receivedLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 18pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;receivedLabel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="yearCol.Text" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="&gt;&gt;recommendationListView.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="receivedLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
 </root>
