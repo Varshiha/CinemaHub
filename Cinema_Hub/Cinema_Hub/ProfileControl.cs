@@ -32,6 +32,7 @@ namespace Cinema_Hub
                 showListCount();
                 usernameTextBox.Text = currentUser.Username;
                 emailTextBox.Text = currentUser.Email;
+                LoadProfileFriends();
             }
         }
 

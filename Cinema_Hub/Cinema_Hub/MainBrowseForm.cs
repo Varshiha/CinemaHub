@@ -227,27 +227,62 @@ namespace Cinema_Hub
 
         private void myProfileToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            ProfileControl profileControl = new ProfileControl();
-            profileControl.Location = new Point((mediaFlowLayoutPanel.Width - profileControl.Width) / 2, (mediaFlowLayoutPanel.Height - profileControl.Height) / 2);
-            profileControl.Size = new Size(1183, 718);
-            //profileControl.Dock = DockStyle.Fill;
-           // profileControl.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right | AnchorStyles.Bottom;
-            mediaFlowLayoutPanel.Controls.Clear();
-            mediaFlowLayoutPanel.Controls.Add(profileControl);
-           
+            headerPanel.Hide();
+            mediaFlowLayoutPanel.Hide();
+            listControl.Hide();
+            libraryListView.Hide();
+            viewReceivedRecommendationsControl.Hide();
 
+            userProfileControl.BringToFront();
+            userProfileControl.Dock = DockStyle.Fill; 
+            userProfileControl.Visible = true;
+            userProfileControl.Show();
         }
 
         private void recommendationListsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             headerPanel.Hide();
             mediaFlowLayoutPanel.Hide();
+            listControl.Hide();
             libraryListView.Hide();
-            profileControl1.Hide();
+            userProfileControl.Hide();
+            viewReceivedRecommendationsControl.Hide();
 
             listControl.LoadLists();
-            listControl.Show();
             listControl.BringToFront();
+            listControl.Dock = DockStyle.Fill;
+            listControl.Show();
+        }
+
+
+        private void friendsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            headerPanel.Hide();
+            mediaFlowLayoutPanel.Hide();
+            listControl.Hide();
+            libraryListView.Hide();
+            userProfileControl.Hide();
+            
+            friendsControl.LoadFriends();
+            friendsControl.BringToFront();
+            friendsControl.Dock = DockStyle.Fill;
+            friendsControl.Show();
+        }
+
+        private void receivedRecommendationsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            headerPanel.Hide();
+            mediaFlowLayoutPanel.Hide();
+            listControl.Hide();
+            libraryListView.Hide();
+            userProfileControl.Hide();
+            
+           
+            viewReceivedRecommendationsControl.BringToFront();
+            viewReceivedRecommendationsControl.Dock = DockStyle.Fill;
+            viewReceivedRecommendationsControl.LoadReceivedRecommendations(); 
+            viewReceivedRecommendationsControl.Show();
+          
         }
     }
 }

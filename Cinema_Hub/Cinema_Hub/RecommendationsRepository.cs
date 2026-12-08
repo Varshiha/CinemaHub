@@ -158,7 +158,10 @@ namespace Cinema_Hub
                     .OrderBy(m => m.Title)
                     .ToList();
             }
+
+
         }
+
     }
 
     // MODEL USED TO DISPLAY RECEIVED RECOMMENDATIONS

@@ -29,45 +29,81 @@
         private void InitializeComponent()
         {
             this.recommendationListView = new System.Windows.Forms.ListView();
-            this.recommendedMediaListView = new System.Windows.Forms.ListView();
-            this.mediaLabel = new System.Windows.Forms.Label();
-            this.receivedLabel = new System.Windows.Forms.Label();
             this.sentByCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.lisNameCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.dateReceivedCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.recommendedMediaListView = new System.Windows.Forms.ListView();
             this.titleCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.genreCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.yearCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.mediaLabel = new System.Windows.Forms.Label();
+            this.receivedLabel = new System.Windows.Forms.Label();
+            this.mediaTypeCol = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.SuspendLayout();
             // 
             // recommendationListView
             // 
+            this.recommendationListView.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.recommendationListView.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
             this.sentByCol,
             this.lisNameCol,
             this.dateReceivedCol});
+            this.recommendationListView.FullRowSelect = true;
             this.recommendationListView.HideSelection = false;
             this.recommendationListView.Location = new System.Drawing.Point(72, 98);
             this.recommendationListView.Name = "recommendationListView";
-            this.recommendationListView.Size = new System.Drawing.Size(1094, 241);
+            this.recommendationListView.Size = new System.Drawing.Size(1094, 222);
             this.recommendationListView.TabIndex = 0;
             this.recommendationListView.UseCompatibleStateImageBehavior = false;
             this.recommendationListView.View = System.Windows.Forms.View.Details;
+            this.recommendationListView.SelectedIndexChanged += new System.EventHandler(this.recommendationListView_SelectedIndexChanged);
+            // 
+            // sentByCol
+            // 
+            this.sentByCol.Text = "Sent By";
+            this.sentByCol.Width = 303;
+            // 
+            // lisNameCol
+            // 
+            this.lisNameCol.Text = "List Name";
+            this.lisNameCol.Width = 467;
+            // 
+            // dateReceivedCol
+            // 
+            this.dateReceivedCol.Text = "Date Received";
+            this.dateReceivedCol.Width = 986;
             // 
             // recommendedMediaListView
             // 
-            this.recommendedMediaListView.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(31)))));
+            this.recommendedMediaListView.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.recommendedMediaListView.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
             this.titleCol,
             this.genreCol,
-            this.yearCol});
+            this.yearCol,
+            this.mediaTypeCol});
+            this.recommendedMediaListView.FullRowSelect = true;
             this.recommendedMediaListView.HideSelection = false;
-            this.recommendedMediaListView.Location = new System.Drawing.Point(72, 427);
+            this.recommendedMediaListView.Location = new System.Drawing.Point(72, 361);
             this.recommendedMediaListView.Name = "recommendedMediaListView";
             this.recommendedMediaListView.Size = new System.Drawing.Size(1094, 231);
             this.recommendedMediaListView.TabIndex = 1;
             this.recommendedMediaListView.UseCompatibleStateImageBehavior = false;
             this.recommendedMediaListView.View = System.Windows.Forms.View.Details;
+            // 
+            // titleCol
+            // 
+            this.titleCol.Text = "Title";
+            this.titleCol.Width = 174;
+            // 
+            // genreCol
+            // 
+            this.genreCol.Text = "Genre";
+            this.genreCol.Width = 118;
+            // 
+            // yearCol
+            // 
+            this.yearCol.Text = "Year";
+            this.yearCol.Width = 967;
             // 
             // mediaLabel
             // 
@@ -88,44 +124,18 @@
             this.receivedLabel.TabIndex = 3;
             this.receivedLabel.Text = "Received Recommendations";
             // 
-            // sentByCol
+            // mediaTypeCol
             // 
-            this.sentByCol.Text = "Sent By";
-            this.sentByCol.Width = 303;
-            // 
-            // lisNameCol
-            // 
-            this.lisNameCol.Text = "List Name";
-            this.lisNameCol.Width = 467;
-            // 
-            // dateReceivedCol
-            // 
-            this.dateReceivedCol.Text = "Date Received";
-            this.dateReceivedCol.Width = 986;
-            // 
-            // titleCol
-            // 
-            this.titleCol.Text = "Title";
-            this.titleCol.Width = 603;
-            // 
-            // genreCol
-            // 
-            this.genreCol.Text = "Genre";
-            this.genreCol.Width = 335;
-            // 
-            // yearCol
-            // 
-            this.yearCol.Text = "Year";
-            this.yearCol.Width = 967;
+            this.mediaTypeCol.Text = "Media Type";
             // 
             // ReceivedRecommendationsControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.Controls.Add(this.recommendedMediaListView);
             this.Controls.Add(this.receivedLabel);
             this.Controls.Add(this.mediaLabel);
-            this.Controls.Add(this.recommendedMediaListView);
             this.Controls.Add(this.recommendationListView);
             this.Name = "ReceivedRecommendationsControl";
             this.Size = new System.Drawing.Size(1238, 678);
@@ -145,5 +155,6 @@
         private System.Windows.Forms.ColumnHeader titleCol;
         private System.Windows.Forms.ColumnHeader genreCol;
         private System.Windows.Forms.ColumnHeader yearCol;
+        private System.Windows.Forms.ColumnHeader mediaTypeCol;
     }
 }

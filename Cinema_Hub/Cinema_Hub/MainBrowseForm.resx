@@ -129,91 +129,91 @@
     <value>Sitka Banner, 14.1pt, style=Bold</value>
   </data>
   <data name="allMediaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 76</value>
+    <value>320, 64</value>
   </data>
   <data name="allMediaToolStripMenuItem.Text" xml:space="preserve">
     <value>All Media</value>
   </data>
   <data name="moviesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 76</value>
+    <value>320, 64</value>
   </data>
   <data name="moviesToolStripMenuItem.Text" xml:space="preserve">
     <value>Movies</value>
   </data>
   <data name="tVShowsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 76</value>
+    <value>320, 64</value>
   </data>
   <data name="tVShowsToolStripMenuItem.Text" xml:space="preserve">
     <value>TV Shows</value>
   </data>
   <data name="browseToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>195, 95</value>
+    <value>157, 76</value>
   </data>
   <data name="browseToolStripMenuItem.Text" xml:space="preserve">
     <value>Browse</value>
   </data>
   <data name="favoritesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>386, 76</value>
+    <value>310, 64</value>
   </data>
   <data name="favoritesToolStripMenuItem.Text" xml:space="preserve">
     <value>Favorites</value>
   </data>
   <data name="watchlistToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>386, 76</value>
+    <value>310, 64</value>
   </data>
   <data name="watchlistToolStripMenuItem.Text" xml:space="preserve">
     <value>Watchlist</value>
   </data>
   <data name="myLibraryToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>267, 95</value>
+    <value>216, 76</value>
   </data>
   <data name="myLibraryToolStripMenuItem.Text" xml:space="preserve">
     <value>My Library</value>
   </data>
   <data name="friendsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>742, 76</value>
+    <value>600, 64</value>
   </data>
   <data name="friendsToolStripMenuItem.Text" xml:space="preserve">
     <value>Friends</value>
   </data>
   <data name="recommendationListsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>742, 76</value>
+    <value>600, 64</value>
   </data>
   <data name="recommendationListsToolStripMenuItem.Text" xml:space="preserve">
     <value>Recommendation Lists</value>
   </data>
   <data name="receivedRecommendationsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>742, 76</value>
+    <value>600, 64</value>
   </data>
   <data name="receivedRecommendationsToolStripMenuItem.Text" xml:space="preserve">
     <value>Received Recommendations</value>
   </data>
   <data name="socialToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>167, 95</value>
+    <value>135, 76</value>
   </data>
   <data name="socialToolStripMenuItem.Text" xml:space="preserve">
     <value>Social</value>
   </data>
   <data name="top10ToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>177, 95</value>
+    <value>144, 76</value>
   </data>
   <data name="top10ToolStripMenuItem.Text" xml:space="preserve">
     <value>Top 10</value>
   </data>
   <data name="myProfileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>405, 76</value>
+    <value>325, 64</value>
   </data>
   <data name="myProfileToolStripMenuItem.Text" xml:space="preserve">
     <value>My Profile</value>
   </data>
   <data name="logoutToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>405, 76</value>
+    <value>325, 64</value>
   </data>
   <data name="logoutToolStripMenuItem.Text" xml:space="preserve">
     <value>Logout</value>
   </data>
   <data name="accountToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>207, 95</value>
+    <value>167, 76</value>
   </data>
   <data name="accountToolStripMenuItem.Text" xml:space="preserve">
     <value>Account</value>
@@ -221,8 +221,12 @@
   <data name="mainMenuStrip.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
   </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="mainMenuStrip.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 2, 0, 2</value>
+  </data>
   <data name="mainMenuStrip.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1568, 99</value>
+    <value>1180, 80</value>
   </data>
   <data name="mainMenuStrip.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -240,9 +244,8 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;mainMenuStrip.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>3</value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="searchTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
@@ -250,10 +253,13 @@
     <value>Britannic Bold, 9.900001pt</value>
   </data>
   <data name="searchTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>23, 23</value>
+    <value>17, 19</value>
+  </data>
+  <data name="searchTextBox.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="searchTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>963, 44</value>
+    <value>727, 37</value>
   </data>
   <data name="searchTextBox.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -277,13 +283,13 @@
     <value>Sitka Banner, 14.1pt, style=Bold</value>
   </data>
   <data name="languageSelector.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1316, 22</value>
+    <value>991, 18</value>
   </data>
   <data name="languageSelector.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>5, 7, 5, 7</value>
+    <value>4, 6, 4, 6</value>
   </data>
   <data name="languageSelector.Size" type="System.Drawing.Size, System.Drawing">
-    <value>227, 58</value>
+    <value>170, 47</value>
   </data>
   <data name="languageSelector.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -310,10 +316,13 @@
     <value />
   </data>
   <data name="genreComboBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1003, 22</value>
+    <value>756, 18</value>
+  </data>
+  <data name="genreComboBox.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="genreComboBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>294, 45</value>
+    <value>222, 37</value>
   </data>
   <data name="genreComboBox.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -334,13 +343,16 @@
     <value>Top</value>
   </data>
   <data name="headerPanel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 99</value>
+    <value>0, 80</value>
+  </data>
+  <data name="headerPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="headerPanel.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>20, 15, 20, 15</value>
+    <value>15, 12, 15, 12</value>
   </data>
   <data name="headerPanel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1568, 94</value>
+    <value>1180, 76</value>
   </data>
   <data name="headerPanel.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
@@ -355,22 +367,67 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;headerPanel.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>2</value>
   </data>
   <data name="mediaFlowLayoutPanel.AutoScroll" type="System.Boolean, mscorlib">
     <value>True</value>
+  </data>
+  <data name="friendsControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 11</value>
+  </data>
+  <data name="friendsControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1180, 582</value>
+  </data>
+  <data name="friendsControl.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;friendsControl.Name" xml:space="preserve">
+    <value>friendsControl</value>
+  </data>
+  <data name="&gt;&gt;friendsControl.Type" xml:space="preserve">
+    <value>Cinema_Hub.FriendsControl, Cinema_Hub, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;friendsControl.Parent" xml:space="preserve">
+    <value>mediaFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;friendsControl.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="viewReceivedRecommendationsControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 599</value>
+  </data>
+  <data name="viewReceivedRecommendationsControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1169, 678</value>
+  </data>
+  <data name="viewReceivedRecommendationsControl.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;viewReceivedRecommendationsControl.Name" xml:space="preserve">
+    <value>viewReceivedRecommendationsControl</value>
+  </data>
+  <data name="&gt;&gt;viewReceivedRecommendationsControl.Type" xml:space="preserve">
+    <value>Cinema_Hub.ReceivedRecommendationsControl, Cinema_Hub, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;viewReceivedRecommendationsControl.Parent" xml:space="preserve">
+    <value>mediaFlowLayoutPanel</value>
+  </data>
+  <data name="&gt;&gt;viewReceivedRecommendationsControl.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="mediaFlowLayoutPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
   <data name="mediaFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 193</value>
+    <value>0, 156</value>
+  </data>
+  <data name="mediaFlowLayoutPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="mediaFlowLayoutPanel.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>10, 10, 10, 10</value>
+    <value>8, 8, 8, 8</value>
   </data>
   <data name="mediaFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1568, 719</value>
+    <value>1180, 593</value>
   </data>
   <data name="mediaFlowLayoutPanel.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -385,7 +442,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;mediaFlowLayoutPanel.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>1</value>
   </data>
   <data name="titleColumn.Text" xml:space="preserve">
     <value>Title</value>
@@ -424,10 +481,13 @@
     <value>Segoe UI, 9.900001pt, style=Bold</value>
   </data>
   <data name="libraryListView.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 193</value>
+    <value>0, 156</value>
+  </data>
+  <data name="libraryListView.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="libraryListView.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1568, 719</value>
+    <value>1180, 593</value>
   </data>
   <data name="libraryListView.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -445,61 +505,43 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;libraryListView.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="friendsControl1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
-  </data>
-  <data name="friendsControl1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
-  </data>
-  <data name="friendsControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1651, 841</value>
-  </data>
-  <data name="friendsControl1.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;friendsControl1.Name" xml:space="preserve">
-    <value>friendsControl1</value>
-  </data>
-  <data name="&gt;&gt;friendsControl1.Type" xml:space="preserve">
-    <value>Cinema_Hub.FriendsControl, Cinema_Hub, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;friendsControl1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;friendsControl1.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="profileControl1.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="userProfileControl.Location" type="System.Drawing.Point, System.Drawing">
     <value>11, 11</value>
   </data>
-  <data name="profileControl1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="userProfileControl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
-  <data name="profileControl1.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="userProfileControl.Size" type="System.Drawing.Size, System.Drawing">
     <value>1183, 718</value>
   </data>
-  <data name="profileControl1.TabIndex" type="System.Int32, mscorlib">
+  <data name="userProfileControl.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
-  <data name="&gt;&gt;profileControl1.Name" xml:space="preserve">
-    <value>profileControl1</value>
+  <data name="&gt;&gt;userProfileControl.Name" xml:space="preserve">
+    <value>userProfileControl</value>
   </data>
-  <data name="&gt;&gt;profileControl1.Type" xml:space="preserve">
+  <data name="&gt;&gt;userProfileControl.Type" xml:space="preserve">
     <value>Cinema_Hub.ProfileControl, Cinema_Hub, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
-    <value>16, 31</value>
+    <value>12, 25</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>1568, 912</value>
+    <value>1180, 749</value>
+  </data>
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
-    <value>1600, 1000</value>
+    <value>1206, 820</value>
   </data>
   <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
     <value>CenterScreen</value>
