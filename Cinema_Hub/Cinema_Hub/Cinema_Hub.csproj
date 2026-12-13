@@ -393,6 +393,7 @@
       <DependentUpon>CinemaHub.mdf</DependentUpon>
     </Content>
     <Content Include="Data\seed.sql" />
+    <Content Include="Data\tableCreation.sql" />
     <Content Include="Posters\10_things_i_hate_about_you.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

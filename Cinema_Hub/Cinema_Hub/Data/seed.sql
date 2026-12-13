@@ -155,5 +155,3 @@ CROSS JOIN Users receiver
 WHERE sender.Username = 'CinemaFan'
 AND l.ListName = 'Best Thrillers'
 AND receiver.Username = 'FilmCritic';
-
-select * from Reviews;
