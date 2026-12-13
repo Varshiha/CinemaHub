@@ -31,29 +31,23 @@ namespace Cinema_Hub
 
         private static void InitializeDatabase()
         {
-            string appFolder = Path.Combine(
-                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "CinemaHub");
+            string appFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"CinemaHub");
 
             string dataFolder = Path.Combine(appFolder, "Data");
 
             Directory.CreateDirectory(dataFolder);
 
-            string sourceDatabase = Path.Combine(
-                Application.StartupPath, "Data", "CinemaHub.mdf");
+            string sourceDatabase = Path.Combine(Application.StartupPath, "Data", "CinemaHub.mdf");
 
-            string destinationDatabase = Path.Combine(
-                dataFolder, "CinemaHub.mdf");
+            string destinationDatabase = Path.Combine(dataFolder, "CinemaHub.mdf");
 
             if (!File.Exists(destinationDatabase))
             {
                 File.Copy(sourceDatabase, destinationDatabase);
 
-                string sourceLog = Path.Combine(
-                    Application.StartupPath, "Data", "CinemaHub_log.ldf");
+                string sourceLog = Path.Combine(Application.StartupPath, "Data", "CinemaHub_log.ldf");
 
-                string destinationLog = Path.Combine(
-                    dataFolder, "CinemaHub_log.ldf");
+                string destinationLog = Path.Combine(dataFolder, "CinemaHub_log.ldf");
 
                 if (File.Exists(sourceLog))
                 {

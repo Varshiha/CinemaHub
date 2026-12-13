@@ -261,8 +261,7 @@ namespace Cinema_Hub
         {
             using (var db = new CinemaHubEntities())
             {
-                Review review = db.Reviews.FirstOrDefault(
-                    r => r.UserId == userId && r.MediaId == media.MediaId);
+                Review review = db.Reviews.FirstOrDefault(r => r.UserId == userId && r.MediaId == media.MediaId);
 
                 if (review != null)
                 {
@@ -279,8 +278,7 @@ namespace Cinema_Hub
         {
             using (var db = new CinemaHubEntities())
             {
-                Review review = db.Reviews.FirstOrDefault(
-                    r => r.UserId == userId && r.MediaId == media.MediaId);
+                Review review = db.Reviews.FirstOrDefault(r => r.UserId == userId && r.MediaId == media.MediaId);
 
                 if (review == null)
                 {
@@ -299,11 +297,17 @@ namespace Cinema_Hub
                     return;
                 }
             }
-
             LoadReviews();
             LoadUserReview();
-
             MessageBox.Show(Messages.ReviewDeleted);
+        }
+
+        
+
+        private void MediaDetailsForm_Shown(object sender, EventArgs e)
+        {
+            this.Size = new Size(560, 570);
+            this.CenterToScreen();
         }
     }
 }

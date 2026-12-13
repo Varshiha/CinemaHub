@@ -24,13 +24,6 @@ namespace Cinema_Hub
             users.Remove(user);
         }
 
-        /*Don't think we really need an update method for this project but it could be useful in the future
-        public void updateUser(User user, String newUsername, String newEmail, String newPasswordHash)
-        {
-            user.Username = newUsername;
-            user.Email = newEmail;
-            user.PasswordHash = newPasswordHash;
-        }*/
         public List<User> GetAllUsers()
         {
             return users;

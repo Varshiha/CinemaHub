@@ -119,48 +119,89 @@
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="averageRatingLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>776, 103</value>
+    <value>951, 120</value>
   </data>
   <data name="averageRatingLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>380, 60</value>
+    <value>427, 60</value>
   </data>
   <data name="averageRatingLabel.Text" xml:space="preserve">
-    <value>★Aún sin valoraciones</value>
+    <value>★ Sin calificación</value>
+  </data>
+  <data name="synopsisTextLabel.Text" xml:space="preserve">
+    <value>Sinopsis</value>
   </data>
   <data name="favoriteButton.Text" xml:space="preserve">
     <value>♡ Añadir a favoritos</value>
   </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ratingLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
   <data name="ratingLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>495, 535</value>
+    <value>553, 520</value>
   </data>
   <data name="ratingLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>208, 38</value>
+    <value>280, 50</value>
   </data>
   <data name="ratingLabel.Text" xml:space="preserve">
-    <value>Tu valoración:</value>
+    <value>Tu calificación:</value>
   </data>
   <data name="yourReviewLabel.Text" xml:space="preserve">
     <value>Tu reseña</value>
   </data>
   <data name="watchlistButton.Text" xml:space="preserve">
-    <value>+ Añadir a la lista</value>
+    <value>+ Añadir a la lista de seguimiento</value>
+  </data>
+  <data name="saveRatingButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>309, 51</value>
   </data>
   <data name="saveRatingButton.Text" xml:space="preserve">
-    <value>Guardar valoración</value>
+    <value>Guardar calificación</value>
+  </data>
+  <data name="saveReviewButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>600, 792</value>
+  </data>
+  <data name="saveReviewButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>396, 60</value>
   </data>
   <data name="saveReviewButton.Text" xml:space="preserve">
-    <value>	Guardar reseña</value>
+    <value>Guardar reseña</value>
   </data>
   <data name="deleteReviewButton.Text" xml:space="preserve">
     <value>Eliminar reseña</value>
   </data>
+  <data name="reviewsFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>49, 933</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1323, 312</value>
+  </data>
+  <data name="communityReviewsLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="communityReviewsLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>47, 869</value>
+  </data>
   <data name="communityReviewsLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>455, 66</value>
+    <value>459, 50</value>
   </data>
   <data name="communityReviewsLabel.Text" xml:space="preserve">
-    <value>	Reseñas de la comunidad</value>
+    <value>Reseñas de la comunidad</value>
+  </data>
+  <data name="$this.AutoScroll" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1412, 1312</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="$this.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>1444, 1558</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Detalles del título</value>
+    <value>Detalles del contenido</value>
   </data>
 </root>

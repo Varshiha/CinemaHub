@@ -127,14 +127,20 @@
   <data name="createListButton.Text" xml:space="preserve">
     <value>Créer une liste</value>
   </data>
+  <data name="listsHeadingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt, style=Bold</value>
+  </data>
   <data name="listsHeadingLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>182, 50</value>
+    <value>191, 50</value>
   </data>
   <data name="listsHeadingLabel.Text" xml:space="preserve">
     <value>Mes listes</value>
   </data>
+  <data name="mediaHeadingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt, style=Bold</value>
+  </data>
   <data name="mediaHeadingLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>250, 50</value>
+    <value>265, 50</value>
   </data>
   <data name="mediaHeadingLabel.Text" xml:space="preserve">
     <value>Films et séries</value>
@@ -146,7 +152,7 @@
     <value>Année</value>
   </data>
   <data name="deleteListButton.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 8pt</value>
+    <value>Segoe UI, 9pt, style=Bold</value>
   </data>
   <data name="deleteListButton.Text" xml:space="preserve">
     <value>Supprimer la liste</value>
@@ -156,9 +162,6 @@
   </data>
   <data name="removeMediaButton.Text" xml:space="preserve">
     <value>Retirer un média</value>
-  </data>
-  <data name="addMediaButton.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 8pt</value>
   </data>
   <data name="addMediaButton.Text" xml:space="preserve">
     <value>Ajouter un média</value>

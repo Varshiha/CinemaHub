@@ -30,17 +30,15 @@ namespace Cinema_Hub
 
             if (currentUser != null)
             {
-                welcomeLabel.Text = string.Format(
-                    Messages.WelcomeUser, currentUser.Username);
-
+                welcomeLabel.Text = string.Format(Messages.WelcomeUser, currentUser.Username);
                 showListCount();
                 usernameTextBox.Text = currentUser.Username;
                 emailTextBox.Text = currentUser.Email;
                 LoadProfileFriends();
             }
 
-            AdjustLayout();
-            Resize += (s, e) => AdjustLayout();
+           // AdjustLayout();
+            //Resize += (s, e) => AdjustLayout();
         }
 
         public void LoadProfileFriends()
@@ -59,20 +57,18 @@ namespace Cinema_Hub
         {
             using (var db = new CinemaHubEntities())
             {
-                int watchlistCount = db.Users
-                    .First(u => u.UserId == currentUser.UserId)
-                    .Watchlist.Count();
+                var user = db.Users.Find(currentUser.UserId);
+                if (user == null) { return; }
 
-                int favoritesCount = db.Users
-                    .First(u => u.UserId == currentUser.UserId)
-                    .Favorites.Count();
+                int watchlistCount = user.Watchlist.Count();
+                int favoritesCount = user.Favorites.Count();
 
                 watchListCountTextBox.Text = watchlistCount.ToString();
                 favoritesCountTextBox.Text = favoritesCount.ToString();
             }
         }
 
-        private void AdjustLayout()
+       /* private void AdjustLayout()
         {
             int w = ClientSize.Width;
             int h = ClientSize.Height;
@@ -111,6 +107,6 @@ namespace Cinema_Hub
 
             profileFriendsListBox.BackColor = Color.FromArgb(20, 37, 54);
             profileFriendsListBox.ForeColor = Color.White;
-        }
+        }*/
     }
 }

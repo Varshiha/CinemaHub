@@ -58,7 +58,7 @@
       <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.SqlServer.dll</HintPath>
     </Reference>
     <Reference Include="System">
-      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+      <HintPath>..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
     </Reference>
     <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Configuration" />
@@ -158,6 +158,7 @@
     <Compile Include="ProfileControl.Designer.cs">
       <DependentUpon>ProfileControl.cs</DependentUpon>
     </Compile>
+    <Compile Include="ReceivedRecommendation.cs" />
     <Compile Include="RecommendationsRepository.cs" />
     <Compile Include="ReceivedRecommendationsControl.cs">
       <SubType>UserControl</SubType>
@@ -263,6 +264,15 @@
     <EmbeddedResource Include="MainBrowseForm.fr-CA.resx">
       <DependentUpon>MainBrowseForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="MediaDetailsForm.es-ES.resx">
+      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MediaDetailsForm.fr-CA.resx">
+      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MediaDetailsForm.ssy.resx">
+      <DependentUpon>MediaDetailsForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MediaDisplay.es-ES.resx">
       <DependentUpon>MediaDisplay.cs</DependentUpon>
     </EmbeddedResource>
@@ -303,6 +313,9 @@
       <DependentUpon>SignUpForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SignUpForm.fr-CA.resx">
+      <DependentUpon>SignUpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignUpForm.fr.resx">
       <DependentUpon>SignUpForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SignUpForm.resx">

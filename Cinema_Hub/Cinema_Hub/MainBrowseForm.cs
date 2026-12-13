@@ -37,7 +37,6 @@ namespace Cinema_Hub
         private void PrepareControl(UserControl control)
         {
             Controls.Add(control);
-
             control.Dock = DockStyle.Fill;
             control.Hide();
         }
@@ -47,7 +46,6 @@ namespace Cinema_Hub
             headerPanel.Hide();
             mediaFlowLayoutPanel.Hide();
             libraryListView.Hide();
-
             listControl?.Hide();
             friendsControl?.Hide();
             userProfileControl?.Hide();
@@ -57,10 +55,8 @@ namespace Cinema_Hub
         private void LoadMediaDisplays()
         {
             HideAllContent();
-
             headerPanel.Show();
             mediaFlowLayoutPanel.Show();
-
             mediaFlowLayoutPanel.BringToFront();
             headerPanel.SendToBack();
             mainMenuStrip.SendToBack();
@@ -73,14 +69,9 @@ namespace Cinema_Hub
 
                 foreach (var media in mediaList)
                 {
-                    bool matchSearchText = media.Title.ToLower()
-                        .Contains(searchTextBox.Text.ToLower());
-
-                    bool matchGenre = genreComboBox.SelectedIndex <= 0 ||
-                        MediaTranslation.TranslateGenre(media.Genre) == genreComboBox.Text;
-
-                    bool matchesType = selectedMediaType == "All" ||
-                        media.MediaType == selectedMediaType;
+                    bool matchSearchText = media.Title.ToLower().Contains(searchTextBox.Text.ToLower());
+                    bool matchGenre = genreComboBox.SelectedIndex <= 0 || MediaTranslation.TranslateGenre(media.Genre) == genreComboBox.Text;
+                    bool matchesType = selectedMediaType == "All" || media.MediaType == selectedMediaType;
 
                     if (matchSearchText && matchGenre && matchesType)
                     {
@@ -114,7 +105,6 @@ namespace Cinema_Hub
                     }
                 }
             }
-
             genreComboBox.SelectedIndex = 0;
         }
 
@@ -125,18 +115,24 @@ namespace Cinema_Hub
 
         private void allMediaToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            allMediaToolStripMenuItem.Checked = true;
             selectedMediaType = "All";
             LoadMediaDisplays();
         }
 
         private void moviesToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            moviesToolStripMenuItem.Checked = true;
             selectedMediaType = "Movie";
             LoadMediaDisplays();
         }
 
         private void tVShowsToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            tVShowsToolStripMenuItem.Checked = true;
             selectedMediaType = "Series";
             LoadMediaDisplays();
         }
@@ -206,11 +202,15 @@ namespace Cinema_Hub
 
         private void favoritesToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            favoritesToolStripMenuItem.Checked = true;
             LoadLibrary("Favorites");
         }
 
         private void watchlistToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            watchlistToolStripMenuItem.Checked = true;
             LoadLibrary("Watchlist");
         }
 
@@ -235,19 +235,18 @@ namespace Cinema_Hub
                     }
                 }
             }
-
             LoadLibrary(selectedLibraryType);
         }
 
-        private void LoadTop10()
+        private void top10ToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            HideAllContent();
+            CheckedMenuItems();
+            top10ToolStripMenuItem.Checked = true;
 
+            HideAllContent();
             mediaFlowLayoutPanel.Show();
             mediaFlowLayoutPanel.BringToFront();
-
             mainMenuStrip.SendToBack();
-
             mediaFlowLayoutPanel.Controls.Clear();
 
             using (var db = new CinemaHubEntities())
@@ -266,14 +265,9 @@ namespace Cinema_Hub
                 }
             }
         }
-
-        private void top10ToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            LoadTop10();
-        }
-
         private void logoutToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
             UserSession.Logout();
             this.DialogResult = DialogResult.OK;
             this.Close();
@@ -281,45 +275,60 @@ namespace Cinema_Hub
 
         private void myProfileToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            myProfileToolStripMenuItem.Checked = true;
             HideAllContent();
-
             userProfileControl.Show();
             userProfileControl.BringToFront();
-
             mainMenuStrip.SendToBack();
         }
 
         private void recommendationListsToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            recommendationListsToolStripMenuItem.Checked = true;
             HideAllContent();
-
             listControl.LoadLists();
             listControl.Show();
             listControl.BringToFront();
-
             mainMenuStrip.SendToBack();
         }
 
         private void friendsToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            friendsToolStripMenuItem.Checked = true;
             HideAllContent();
-
             friendsControl.LoadFriends();
             friendsControl.Show();
             friendsControl.BringToFront();
-
             mainMenuStrip.SendToBack();
         }
 
         private void receivedRecommendationsToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            CheckedMenuItems();
+            receivedRecommendationsToolStripMenuItem.Checked = true;
             HideAllContent();
-
             viewReceivedRecommendationsControl.LoadReceivedRecommendations();
             viewReceivedRecommendationsControl.Show();
             viewReceivedRecommendationsControl.BringToFront();
-
             mainMenuStrip.SendToBack();
+        }
+
+        public void CheckedMenuItems()
+        {
+            allMediaToolStripMenuItem.Checked = false;
+            moviesToolStripMenuItem.Checked = false;
+            tVShowsToolStripMenuItem.Checked = false;
+            watchlistToolStripMenuItem.Checked = false;
+            favoritesToolStripMenuItem.Checked = false;
+            recommendationListsToolStripMenuItem.Checked = false;
+            friendsToolStripMenuItem.Checked = false;
+            receivedRecommendationsToolStripMenuItem.Checked = false;
+            top10ToolStripMenuItem.Checked = false;
+            myProfileToolStripMenuItem.Checked = false;
+            logoutToolStripMenuItem.Checked = false;
         }
     }
 }

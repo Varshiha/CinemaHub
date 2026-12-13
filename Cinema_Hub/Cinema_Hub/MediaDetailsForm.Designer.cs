@@ -53,7 +53,7 @@
             // posterPictureBox
             // 
             resources.ApplyResources(this.posterPictureBox, "posterPictureBox");
-            this.posterPictureBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
+            this.posterPictureBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.posterPictureBox.Name = "posterPictureBox";
             this.posterPictureBox.TabStop = false;
             // 
@@ -108,6 +108,11 @@
             this.ratingNumericUpDown.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
             this.ratingNumericUpDown.Maximum = new decimal(new int[] {
             10,
+            0,
+            0,
+            0});
+            this.ratingNumericUpDown.Minimum = new decimal(new int[] {
+            1,
             0,
             0,
             0});
@@ -219,6 +224,7 @@
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "MediaDetailsForm";
+            this.Shown += new System.EventHandler(this.MediaDetailsForm_Shown);
             ((System.ComponentModel.ISupportInitialize)(this.posterPictureBox)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.ratingNumericUpDown)).EndInit();
             this.ResumeLayout(false);

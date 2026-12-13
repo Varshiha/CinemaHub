@@ -118,8 +118,11 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="headingLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 17pt, style=Bold</value>
+  </data>
   <data name="headingLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>911, 81</value>
+    <value>865, 76</value>
   </data>
   <data name="headingLabel.Text" xml:space="preserve">
     <value>Seleccionar una película o serie</value>
@@ -128,7 +131,7 @@
     <value>Segoe UI, 8pt</value>
   </data>
   <data name="addButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>420, 67</value>
+    <value>450, 67</value>
   </data>
   <data name="addButton.Text" xml:space="preserve">
     <value>Añadir contenido seleccionado</value>

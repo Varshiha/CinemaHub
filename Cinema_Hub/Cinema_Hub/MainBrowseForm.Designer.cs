@@ -47,17 +47,17 @@
             this.logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.searchTextBox = new System.Windows.Forms.TextBox();
             this.headerPanel = new System.Windows.Forms.Panel();
+            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.genreComboBox = new System.Windows.Forms.ComboBox();
             this.mediaFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
+            this.friendsControl = new Cinema_Hub.FriendsControl();
+            this.viewReceivedRecommendationsControl = new Cinema_Hub.ReceivedRecommendationsControl();
             this.libraryListView = new System.Windows.Forms.ListView();
             this.titleColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.genreColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.yearColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.typeColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.ratingColumn = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.friendsControl = new Cinema_Hub.FriendsControl();
-            this.viewReceivedRecommendationsControl = new Cinema_Hub.ReceivedRecommendationsControl();
-            this.languageSelector = new Cinema_Hub.Localization.LanguageSelector();
             this.userProfileControl = new Cinema_Hub.ProfileControl();
             this.mainMenuStrip.SuspendLayout();
             this.headerPanel.SuspendLayout();
@@ -222,6 +222,11 @@
             resources.ApplyResources(this.headerPanel, "headerPanel");
             this.headerPanel.Name = "headerPanel";
             // 
+            // languageSelector
+            // 
+            resources.ApplyResources(this.languageSelector, "languageSelector");
+            this.languageSelector.Name = "languageSelector";
+            // 
             // genreComboBox
             // 
             resources.ApplyResources(this.genreComboBox, "genreComboBox");
@@ -239,6 +244,19 @@
             this.mediaFlowLayoutPanel.Controls.Add(this.friendsControl);
             this.mediaFlowLayoutPanel.Controls.Add(this.viewReceivedRecommendationsControl);
             this.mediaFlowLayoutPanel.Name = "mediaFlowLayoutPanel";
+            // 
+            // friendsControl
+            // 
+            this.friendsControl.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.friendsControl.ForeColor = System.Drawing.Color.DeepPink;
+            resources.ApplyResources(this.friendsControl, "friendsControl");
+            this.friendsControl.Name = "friendsControl";
+            // 
+            // viewReceivedRecommendationsControl
+            // 
+            this.viewReceivedRecommendationsControl.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            resources.ApplyResources(this.viewReceivedRecommendationsControl, "viewReceivedRecommendationsControl");
+            this.viewReceivedRecommendationsControl.Name = "viewReceivedRecommendationsControl";
             // 
             // libraryListView
             // 
@@ -279,24 +297,6 @@
             // 
             resources.ApplyResources(this.ratingColumn, "ratingColumn");
             // 
-            // friendsControl
-            // 
-            this.friendsControl.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
-            this.friendsControl.ForeColor = System.Drawing.Color.DeepPink;
-            resources.ApplyResources(this.friendsControl, "friendsControl");
-            this.friendsControl.Name = "friendsControl";
-            // 
-            // viewReceivedRecommendationsControl
-            // 
-            this.viewReceivedRecommendationsControl.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
-            resources.ApplyResources(this.viewReceivedRecommendationsControl, "viewReceivedRecommendationsControl");
-            this.viewReceivedRecommendationsControl.Name = "viewReceivedRecommendationsControl";
-            // 
-            // languageSelector
-            // 
-            resources.ApplyResources(this.languageSelector, "languageSelector");
-            this.languageSelector.Name = "languageSelector";
-            // 
             // userProfileControl
             // 
             this.userProfileControl.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
@@ -316,6 +316,7 @@
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.MainMenuStrip = this.mainMenuStrip;
             this.Name = "MainBrowseForm";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.mainMenuStrip.ResumeLayout(false);
             this.mainMenuStrip.PerformLayout();
             this.headerPanel.ResumeLayout(false);

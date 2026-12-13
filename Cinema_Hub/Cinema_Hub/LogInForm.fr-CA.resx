@@ -118,8 +118,11 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="welcomeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 39</value>
+  </data>
   <data name="welcomeLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>627, 138</value>
+    <value>572, 125</value>
   </data>
   <data name="welcomeLabel.Text" xml:space="preserve">
     <value>BIENVENUE</value>
@@ -149,13 +152,17 @@
     <value>	Se connecter</value>
   </data>
   <data name="invalidMessageLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>80, 455</value>
+    <value>149, 449</value>
   </data>
   <data name="invalidMessageLabel.Size" type="System.Drawing.Size, System.Drawing">
     <value>755, 36</value>
   </data>
   <data name="invalidMessageLabel.Text" xml:space="preserve">
     <value>Nom d'utilisateur ou mot de passe incorrect. Réessayez.</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Connexion - CinemaHub</value>

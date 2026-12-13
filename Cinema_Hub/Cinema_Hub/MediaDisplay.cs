@@ -20,8 +20,6 @@ namespace Cinema_Hub
         {
             InitializeComponent();
         }
-        //call the first constructor and then this constructor
-
         public MediaDisplay(Media media) : this()
         {
             this.media = media;

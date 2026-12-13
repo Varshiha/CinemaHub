@@ -119,13 +119,13 @@
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="averageRatingLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>820, 103</value>
+    <value>978, 107</value>
   </data>
   <data name="averageRatingLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>336, 60</value>
+    <value>385, 60</value>
   </data>
   <data name="averageRatingLabel.Text" xml:space="preserve">
-    <value>★ Pas encore noté</value>
+    <value>★ Pas encore évalué</value>
   </data>
   <data name="favoriteButton.Text" xml:space="preserve">
     <value>♡ Ajouter aux favoris</value>
@@ -133,49 +133,69 @@
   <data name="ratingLabel.Text" xml:space="preserve">
     <value>Votre note:</value>
   </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="yourReviewLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="yourReviewLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>33, 592</value>
+  </data>
+  <data name="yourReviewLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>261, 50</value>
+  </data>
   <data name="yourReviewLabel.Text" xml:space="preserve">
-    <value>Votre critique</value>
+    <value>	Votre critique</value>
   </data>
   <data name="watchlistButton.Text" xml:space="preserve">
-    <value>+ Ajouter à la liste</value>
+    <value>+ Ajouter à la liste de visionnement</value>
   </data>
   <data name="saveRatingButton.Text" xml:space="preserve">
     <value>Enregistrer la note</value>
   </data>
   <data name="saveReviewButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>332, 792</value>
+    <value>539, 792</value>
   </data>
   <data name="saveReviewButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>404, 60</value>
+    <value>383, 60</value>
   </data>
   <data name="saveReviewButton.Text" xml:space="preserve">
-    <value>	Enregistrer la critique</value>
+    <value>Enregistrer la critique</value>
   </data>
   <data name="deleteReviewButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>742, 792</value>
+    <value>951, 792</value>
   </data>
   <data name="deleteReviewButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>399, 60</value>
+    <value>412, 60</value>
   </data>
   <data name="deleteReviewButton.Text" xml:space="preserve">
     <value>Supprimer la critique</value>
   </data>
   <data name="reviewsFlowLayoutPanel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>40, 975</value>
+    <value>49, 945</value>
+  </data>
+  <data name="reviewsFlowLayoutPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1323, 309</value>
+  </data>
+  <data name="communityReviewsLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="communityReviewsLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>33, 897</value>
+    <value>33, 877</value>
   </data>
   <data name="communityReviewsLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>503, 66</value>
+    <value>510, 50</value>
   </data>
   <data name="communityReviewsLabel.Text" xml:space="preserve">
-    <value>Critiques de la communauté:</value>
+    <value>Critiques de la communauté</value>
+  </data>
+  <data name="$this.AutoScroll" type="System.Boolean, mscorlib">
+    <value>False</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>1168, 1519</value>
+    <value>1456, 1390</value>
   </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>Détails du titre</value>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
 </root>

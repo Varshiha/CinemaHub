@@ -128,17 +128,65 @@
   <data name="mainMenuStrip.Font" type="System.Drawing.Font, System.Drawing">
     <value>Sitka Banner, 14.1pt, style=Bold</value>
   </data>
+  <data name="allMediaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>397, 76</value>
+  </data>
+  <data name="allMediaToolStripMenuItem.Text" xml:space="preserve">
+    <value>All Media</value>
+  </data>
+  <data name="moviesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>397, 76</value>
+  </data>
+  <data name="moviesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Movies</value>
+  </data>
+  <data name="tVShowsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>397, 76</value>
+  </data>
+  <data name="tVShowsToolStripMenuItem.Text" xml:space="preserve">
+    <value>TV Shows</value>
+  </data>
   <data name="browseToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>195, 95</value>
   </data>
   <data name="browseToolStripMenuItem.Text" xml:space="preserve">
     <value>Browse</value>
   </data>
+  <data name="favoritesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>386, 76</value>
+  </data>
+  <data name="favoritesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Favorites</value>
+  </data>
+  <data name="watchlistToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>386, 76</value>
+  </data>
+  <data name="watchlistToolStripMenuItem.Text" xml:space="preserve">
+    <value>Watchlist</value>
+  </data>
   <data name="myLibraryToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>267, 95</value>
   </data>
   <data name="myLibraryToolStripMenuItem.Text" xml:space="preserve">
     <value>My Library</value>
+  </data>
+  <data name="friendsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>742, 76</value>
+  </data>
+  <data name="friendsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Friends</value>
+  </data>
+  <data name="recommendationListsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>742, 76</value>
+  </data>
+  <data name="recommendationListsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Recommendation Lists</value>
+  </data>
+  <data name="receivedRecommendationsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>742, 76</value>
+  </data>
+  <data name="receivedRecommendationsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Received Recommendations</value>
   </data>
   <data name="socialToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>167, 95</value>
@@ -151,6 +199,18 @@
   </data>
   <data name="top10ToolStripMenuItem.Text" xml:space="preserve">
     <value>Top 10</value>
+  </data>
+  <data name="myProfileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>405, 76</value>
+  </data>
+  <data name="myProfileToolStripMenuItem.Text" xml:space="preserve">
+    <value>My Profile</value>
+  </data>
+  <data name="logoutToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>405, 76</value>
+  </data>
+  <data name="logoutToolStripMenuItem.Text" xml:space="preserve">
+    <value>Logout</value>
   </data>
   <data name="accountToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>207, 95</value>
@@ -185,66 +245,6 @@
   </data>
   <data name="&gt;&gt;mainMenuStrip.ZOrder" xml:space="preserve">
     <value>3</value>
-  </data>
-  <data name="allMediaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 76</value>
-  </data>
-  <data name="allMediaToolStripMenuItem.Text" xml:space="preserve">
-    <value>All Media</value>
-  </data>
-  <data name="moviesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 76</value>
-  </data>
-  <data name="moviesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Movies</value>
-  </data>
-  <data name="tVShowsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 76</value>
-  </data>
-  <data name="tVShowsToolStripMenuItem.Text" xml:space="preserve">
-    <value>TV Shows</value>
-  </data>
-  <data name="favoritesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>386, 76</value>
-  </data>
-  <data name="favoritesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Favorites</value>
-  </data>
-  <data name="watchlistToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>386, 76</value>
-  </data>
-  <data name="watchlistToolStripMenuItem.Text" xml:space="preserve">
-    <value>Watchlist</value>
-  </data>
-  <data name="friendsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>742, 76</value>
-  </data>
-  <data name="friendsToolStripMenuItem.Text" xml:space="preserve">
-    <value>Friends</value>
-  </data>
-  <data name="recommendationListsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>742, 76</value>
-  </data>
-  <data name="recommendationListsToolStripMenuItem.Text" xml:space="preserve">
-    <value>Recommendation Lists</value>
-  </data>
-  <data name="receivedRecommendationsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>742, 76</value>
-  </data>
-  <data name="receivedRecommendationsToolStripMenuItem.Text" xml:space="preserve">
-    <value>Received Recommendations</value>
-  </data>
-  <data name="myProfileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>405, 76</value>
-  </data>
-  <data name="myProfileToolStripMenuItem.Text" xml:space="preserve">
-    <value>My Profile</value>
-  </data>
-  <data name="logoutToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>405, 76</value>
-  </data>
-  <data name="logoutToolStripMenuItem.Text" xml:space="preserve">
-    <value>Logout</value>
   </data>
   <data name="searchTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
@@ -396,6 +396,9 @@
   <data name="&gt;&gt;friendsControl.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="viewReceivedRecommendationsControl.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
   <data name="viewReceivedRecommendationsControl.Location" type="System.Drawing.Point, System.Drawing">
     <value>16, 747</value>
   </data>
@@ -403,7 +406,7 @@
     <value>5, 5, 5, 5</value>
   </data>
   <data name="viewReceivedRecommendationsControl.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1559, 841</value>
+    <value>1559, 0</value>
   </data>
   <data name="viewReceivedRecommendationsControl.TabIndex" type="System.Int32, mscorlib">
     <value>7</value>

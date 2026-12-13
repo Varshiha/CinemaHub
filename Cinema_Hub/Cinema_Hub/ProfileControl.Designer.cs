@@ -41,10 +41,12 @@
             this.profileFriendsListBox = new System.Windows.Forms.ListBox();
             this.usernameLabel = new System.Windows.Forms.Label();
             this.emailLabel = new System.Windows.Forms.Label();
+            this.profilePanel = new System.Windows.Forms.Panel();
             this.sideInfoPanel.SuspendLayout();
             this.groupBox3.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox1.SuspendLayout();
+            this.profilePanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // welcomeLabel
@@ -55,26 +57,25 @@
             // 
             // usernameTextBox
             // 
-            resources.ApplyResources(this.usernameTextBox, "usernameTextBox");
             this.usernameTextBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            resources.ApplyResources(this.usernameTextBox, "usernameTextBox");
             this.usernameTextBox.Name = "usernameTextBox";
             this.usernameTextBox.ReadOnly = true;
             // 
             // emailTextBox
             // 
-            resources.ApplyResources(this.emailTextBox, "emailTextBox");
             this.emailTextBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            resources.ApplyResources(this.emailTextBox, "emailTextBox");
             this.emailTextBox.Name = "emailTextBox";
             this.emailTextBox.ReadOnly = true;
             this.emailTextBox.ShortcutsEnabled = false;
             // 
             // sideInfoPanel
             // 
-            resources.ApplyResources(this.sideInfoPanel, "sideInfoPanel");
-            this.sideInfoPanel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.sideInfoPanel.Controls.Add(this.groupBox3);
             this.sideInfoPanel.Controls.Add(this.groupBox2);
             this.sideInfoPanel.Controls.Add(this.groupBox1);
+            resources.ApplyResources(this.sideInfoPanel, "sideInfoPanel");
             this.sideInfoPanel.Name = "sideInfoPanel";
             // 
             // groupBox3
@@ -116,8 +117,8 @@
             // profileFriendsListBox
             // 
             resources.ApplyResources(this.profileFriendsListBox, "profileFriendsListBox");
-            this.profileFriendsListBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.profileFriendsListBox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.profileFriendsListBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(37)))), ((int)(((byte)(54)))));
+            this.profileFriendsListBox.ForeColor = System.Drawing.Color.White;
             this.profileFriendsListBox.FormattingEnabled = true;
             this.profileFriendsListBox.Name = "profileFriendsListBox";
             // 
@@ -131,17 +132,23 @@
             resources.ApplyResources(this.emailLabel, "emailLabel");
             this.emailLabel.Name = "emailLabel";
             // 
+            // profilePanel
+            // 
+            resources.ApplyResources(this.profilePanel, "profilePanel");
+            this.profilePanel.Controls.Add(this.usernameLabel);
+            this.profilePanel.Controls.Add(this.emailLabel);
+            this.profilePanel.Controls.Add(this.emailTextBox);
+            this.profilePanel.Controls.Add(this.usernameTextBox);
+            this.profilePanel.Controls.Add(this.sideInfoPanel);
+            this.profilePanel.Controls.Add(this.welcomeLabel);
+            this.profilePanel.Name = "profilePanel";
+            // 
             // ProfileControl
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
-            this.Controls.Add(this.emailLabel);
-            this.Controls.Add(this.usernameLabel);
-            this.Controls.Add(this.sideInfoPanel);
-            this.Controls.Add(this.emailTextBox);
-            this.Controls.Add(this.usernameTextBox);
-            this.Controls.Add(this.welcomeLabel);
+            this.Controls.Add(this.profilePanel);
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.Name = "ProfileControl";
             this.sideInfoPanel.ResumeLayout(false);
@@ -150,8 +157,9 @@
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.groupBox1.ResumeLayout(false);
+            this.profilePanel.ResumeLayout(false);
+            this.profilePanel.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -169,5 +177,6 @@
         private System.Windows.Forms.Label emailLabel;
         private System.Windows.Forms.TextBox favoritesCountTextBox;
         private System.Windows.Forms.TextBox watchListCountTextBox;
+        private System.Windows.Forms.Panel profilePanel;
     }
 }

@@ -8,13 +8,9 @@ namespace Cinema_Hub
     {
         private int listId;
 
-        private RecommendationsRepository repository =
-            new RecommendationsRepository();
+        private RecommendationsRepository repository = new RecommendationsRepository();
 
-        private int userId
-        {
-            get { return UserSession.UserId; }
-        }
+        private int userId = UserSession.UserId; 
 
         public ShareListForm()
         {
@@ -24,26 +20,21 @@ namespace Cinema_Hub
         public ShareListForm(int listId, string listName) : this()
         {
             this.listId = listId;
-
             listNameLabel.Text = Messages.SelectedList + " " + listName;
-
             LoadFriends();
         }
 
         private void LoadFriends()
         {
             friendsComboBox.DataSource = null;
-
             friendsComboBox.DisplayMember = "Username";
             friendsComboBox.ValueMember = "UserId";
 
-            friendsComboBox.DataSource =
-                repository.GetFriends(userId);
+            friendsComboBox.DataSource =repository.GetFriends(userId);
 
             friendsComboBox.SelectedIndex = -1;
 
-            sendButton.Enabled =
-                friendsComboBox.Items.Count > 0;
+            sendButton.Enabled = friendsComboBox.Items.Count > 0;
         }
 
         private void sendButton_Click(object sender, EventArgs e)
@@ -58,8 +49,7 @@ namespace Cinema_Hub
 
             try
             {
-                repository.SendRecommendation(
-                    userId, listId, receiverId);
+                repository.SendRecommendation(userId, listId, receiverId);
 
                 MessageBox.Show(Messages.RecommendationSent);
 
@@ -71,11 +61,6 @@ namespace Cinema_Hub
             {
                 MessageBox.Show(ex.Message);
             }
-        }
-
-        private void cancelButton_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }

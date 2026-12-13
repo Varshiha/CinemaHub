@@ -27,38 +27,11 @@ namespace Cinema_Hub
             {
                 return;
             }
-
-            headerPanel.Dock = DockStyle.Top;
-            friendsPanel.Dock = DockStyle.Fill;
-
             friendsPanel.BringToFront();
             headerPanel.SendToBack();
             currentUser = UserSession.getCurrentUser();
-
-            friendsListView.View = View.Details;
             friendsListView.Columns.Clear();
             friendsListView.Columns.Add(Messages.Username, 400);
-            friendsListView.FullRowSelect = true;
-            friendsListView.MultiSelect = false;
-            friendsListView.HideSelection = false;
-
-            searchResultLabel.ForeColor = Color.FromArgb(200, 240, 240);
-            searchResultLabel.Visible = true;
-
-            searchButton.FlatStyle = FlatStyle.Flat;
-            searchButton.ForeColor = Color.White;
-            searchButton.FlatAppearance.BorderSize = 0;
-
-            addFriendButton.FlatStyle = FlatStyle.Flat;
-            addFriendButton.ForeColor = Color.White;
-            addFriendButton.FlatAppearance.BorderSize = 0;
-
-            removeFriendButton.FlatStyle = FlatStyle.Flat;
-            removeFriendButton.ForeColor = Color.White;
-            removeFriendButton.FlatAppearance.BorderSize = 0;
-
-            friendsPanel.Resize += (sender, e) => AdjustLayout();
-
             AdjustLayout();
         }
 
@@ -147,11 +120,7 @@ namespace Cinema_Hub
 
             int friendId = (int)friendsListView.SelectedItems[0].Tag;
 
-            DialogResult result = MessageBox.Show(
-                Messages.ConfirmRemoveFriend,
-                Messages.RemoveFriend,
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question);
+            DialogResult result = MessageBox.Show(Messages.ConfirmRemoveFriend, Messages.RemoveFriend,MessageBoxButtons.YesNo,MessageBoxIcon.Question);
 
             if (result == DialogResult.Yes)
             {
@@ -162,30 +131,6 @@ namespace Cinema_Hub
 
         private void AdjustLayout()
         {
-            int margin = 25;
-            int buttonWidth = 180;
-
-            searchButton.Size = new Size(buttonWidth, 40);
-            addFriendButton.Size = new Size(buttonWidth, 40);
-            removeFriendButton.Size = new Size(buttonWidth, 40);
-
-            int buttonX = friendsPanel.ClientSize.Width
-                - buttonWidth - margin;
-
-            searchButton.Location = new Point(buttonX, 20);
-            searchResultLabel.Location = new Point(margin, 30);
-
-            friendCountLabel.Location = new Point(margin, 100);
-
-            friendsListView.Location = new Point(margin, 145);
-
-            friendsListView.Size = new Size(
-                Math.Max(0, buttonX - margin - 20),
-                Math.Max(0, friendsPanel.ClientSize.Height - 170));
-
-            addFriendButton.Location = new Point(buttonX, 80);
-            removeFriendButton.Location = new Point(buttonX, 145);
-
             if (friendsListView.Columns.Count > 0)
             {
                 friendsListView.Columns[0].Width =

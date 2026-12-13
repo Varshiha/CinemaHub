@@ -39,22 +39,21 @@
             // 
             // cancelButton
             // 
-            resources.ApplyResources(this.cancelButton, "cancelButton");
             this.cancelButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(69)))), ((int)(((byte)(85)))));
             this.cancelButton.Cursor = System.Windows.Forms.Cursors.Hand;
             this.cancelButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.cancelButton.FlatAppearance.BorderSize = 0;
+            resources.ApplyResources(this.cancelButton, "cancelButton");
             this.cancelButton.ForeColor = System.Drawing.Color.White;
             this.cancelButton.Name = "cancelButton";
             this.cancelButton.UseVisualStyleBackColor = false;
-            this.cancelButton.Click += new System.EventHandler(this.cancelButton_Click);
             // 
             // sendButton
             // 
-            resources.ApplyResources(this.sendButton, "sendButton");
             this.sendButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
             this.sendButton.Cursor = System.Windows.Forms.Cursors.Hand;
             this.sendButton.FlatAppearance.BorderSize = 0;
+            resources.ApplyResources(this.sendButton, "sendButton");
             this.sendButton.ForeColor = System.Drawing.Color.White;
             this.sendButton.Name = "sendButton";
             this.sendButton.UseVisualStyleBackColor = false;
@@ -80,9 +79,9 @@
             // 
             // friendsComboBox
             // 
-            resources.ApplyResources(this.friendsComboBox, "friendsComboBox");
             this.friendsComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.friendsComboBox.FormattingEnabled = true;
+            resources.ApplyResources(this.friendsComboBox, "friendsComboBox");
             this.friendsComboBox.Name = "friendsComboBox";
             // 
             // ShareListForm

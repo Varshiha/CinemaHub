@@ -85,10 +85,10 @@
             // 
             // personalListsListBox
             // 
-            resources.ApplyResources(this.personalListsListBox, "personalListsListBox");
             this.personalListsListBox.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(37)))), ((int)(((byte)(54)))));
             this.personalListsListBox.ForeColor = System.Drawing.Color.White;
             this.personalListsListBox.FormattingEnabled = true;
+            resources.ApplyResources(this.personalListsListBox, "personalListsListBox");
             this.personalListsListBox.Name = "personalListsListBox";
             this.personalListsListBox.SelectedIndexChanged += new System.EventHandler(this.personalListsListBox_SelectedIndexChanged);
             // 
@@ -106,6 +106,7 @@
             this.listMediaListView.Name = "listMediaListView";
             this.listMediaListView.UseCompatibleStateImageBehavior = false;
             this.listMediaListView.View = System.Windows.Forms.View.Details;
+            this.listMediaListView.SizeChanged += new System.EventHandler(this.listMediaListView_SizeChanged);
             // 
             // titleColumnHeader
             // 

@@ -121,15 +121,12 @@
   <data name="removeFriendButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
-  <data name="friendsPanel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Bottom, Left, Right</value>
-  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="addFriendButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1233, 304</value>
+  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Sitka Banner, 10.875pt, style=Bold</value>
   </data>
-  <data name="&gt;&gt;addFriendButton.ZOrder" xml:space="preserve">
-    <value>3</value>
+  <data name="addFriendButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1146, 237</value>
   </data>
   <data name="&gt;&gt;friendsListView.ZOrder" xml:space="preserve">
     <value>4</value>
@@ -153,11 +150,11 @@
   <data name="&gt;&gt;headerPanel.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
+  <data name="&gt;&gt;friendsListView.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="&gt;&gt;removeFriendButton.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="addFriendButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>343, 66</value>
   </data>
   <data name="&gt;&gt;friendsListView.Parent" xml:space="preserve">
     <value>friendsPanel</value>
@@ -174,9 +171,6 @@
   <data name="searchResultLabel.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI, 13.875pt, style=Bold</value>
   </data>
-  <data name="&gt;&gt;searchResultLabel.Name" xml:space="preserve">
-    <value>searchResultLabel</value>
-  </data>
   <data name="&gt;&gt;friendsPanel.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
@@ -189,8 +183,8 @@
   <data name="&gt;&gt;searchResultLabel.Type" xml:space="preserve">
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;cinemaHubDataSet.Name" xml:space="preserve">
-    <value>cinemaHubDataSet</value>
+  <data name="addFriendButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
   </data>
   <data name="headerPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Top</value>
@@ -201,8 +195,14 @@
   <data name="object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.TabIndex" type="System.Int32, mscorlib">
     <value>11</value>
   </data>
-  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Location" type="System.Drawing.Point, System.Drawing">
-    <value>935, 327</value>
+  <data name="&gt;&gt;friendCountLabel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.Name" xml:space="preserve">
+    <value>object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2</value>
+  </data>
+  <data name="friendCountLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 13.875pt, style=Bold</value>
   </data>
   <data name="&gt;&gt;searchButton.ZOrder" xml:space="preserve">
     <value>0</value>
@@ -214,13 +214,22 @@
     <value>1342, 44</value>
   </data>
   <data name="searchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>225, 66</value>
+    <value>343, 66</value>
   </data>
   <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
+  <data name="addFriendButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.Font" type="System.Drawing.Font, System.Drawing">
     <value>Sitka Banner, 10.875pt, style=Bold</value>
+  </data>
+  <data name="friendsPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;object_724bd55e_66e6_4b62_92bd_76d61e29924d.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;usernameTextBox.Parent" xml:space="preserve">
     <value>headerPanel</value>
@@ -252,20 +261,17 @@
   <data name="friendsListView.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
   </data>
-  <data name="friendsListView.Location" type="System.Drawing.Point, System.Drawing">
-    <value>36, 405</value>
+  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Location" type="System.Drawing.Point, System.Drawing">
+    <value>935, 327</value>
   </data>
-  <data name="&gt;&gt;addFriendButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="searchButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="&gt;&gt;usersTableAdapter.Name" xml:space="preserve">
     <value>usersTableAdapter</value>
   </data>
-  <data name="searchButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1399, 140</value>
-  </data>
-  <data name="friendsPanel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1647, 737</value>
+  <data name="&gt;&gt;cinemaHubDataSet.Name" xml:space="preserve">
+    <value>cinemaHubDataSet</value>
   </data>
   <data name="searchButton.Text" xml:space="preserve">
     <value>Search</value>
@@ -282,11 +288,14 @@
   <data name="removeFriendButton.Size" type="System.Drawing.Size, System.Drawing">
     <value>343, 66</value>
   </data>
+  <data name="friendsListView.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
   <data name="addFriendButton.TabIndex" type="System.Int32, mscorlib">
     <value>8</value>
   </data>
-  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Sitka Banner, 10.875pt, style=Bold</value>
+  <data name="&gt;&gt;friendsPanel.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
   <data name="&gt;&gt;removeFriendButton.ZOrder" xml:space="preserve">
     <value>1</value>
@@ -300,17 +309,14 @@
   <data name="&gt;&gt;friendCountLabel.Parent" xml:space="preserve">
     <value>friendsPanel</value>
   </data>
-  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Text" xml:space="preserve">
-    <value>Remove Friend</value>
-  </data>
-  <data name="usernameTextBox.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Britannic Bold, 9.900001pt</value>
-  </data>
   <data name="removeFriendButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1233, 405</value>
+    <value>1146, 331</value>
   </data>
   <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.TabIndex" type="System.Int32, mscorlib">
     <value>11</value>
+  </data>
+  <data name="&gt;&gt;friendsPanel.Name" xml:space="preserve">
+    <value>friendsPanel</value>
   </data>
   <data name="searchButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
@@ -321,8 +327,11 @@
   <data name="friendsListView.TabIndex" type="System.Int32, mscorlib">
     <value>9</value>
   </data>
-  <data name="friendsPanel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 100</value>
+  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Size" type="System.Drawing.Size, System.Drawing">
+    <value>176, 53</value>
+  </data>
+  <data name="searchButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
   </data>
   <data name="usernameTextBox.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -333,11 +342,20 @@
   <data name="searchButton.Font" type="System.Drawing.Font, System.Drawing">
     <value>Sitka Banner, 10.875pt, style=Bold</value>
   </data>
+  <data name="removeFriendButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="usernameTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>FriendsControl</value>
+  </data>
+  <data name="removeFriendButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="friendsPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1651, 841</value>
   </data>
   <data name="friendsPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 4, 4, 4</value>
@@ -348,8 +366,8 @@
   <data name="removeFriendButton.TabIndex" type="System.Int32, mscorlib">
     <value>11</value>
   </data>
-  <data name="&gt;&gt;friendCountLabel.Name" xml:space="preserve">
-    <value>friendCountLabel</value>
+  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Text" xml:space="preserve">
+    <value>Remove Friend</value>
   </data>
   <data name="&gt;&gt;searchButton.Name" xml:space="preserve">
     <value>searchButton</value>
@@ -369,8 +387,8 @@
   <data name="&gt;&gt;usersTableAdapter.Type" xml:space="preserve">
     <value>Cinema_Hub.CinemaHubDataSetTableAdapters.UsersTableAdapter, CinemaHubDataSet.Designer.cs.dll, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;friendsListView.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;friendCountLabel.Name" xml:space="preserve">
+    <value>friendCountLabel</value>
   </data>
   <data name="languageSelector.Size" type="System.Drawing.Size, System.Drawing">
     <value>227, 58</value>
@@ -384,8 +402,8 @@
   <data name="&gt;&gt;removeFriendButton.Name" xml:space="preserve">
     <value>removeFriendButton</value>
   </data>
-  <data name="&gt;&gt;object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.Name" xml:space="preserve">
-    <value>object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2</value>
+  <data name="&gt;&gt;addFriendButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;searchResultLabel.ZOrder" xml:space="preserve">
     <value>5</value>
@@ -396,11 +414,8 @@
   <data name="searchResultLabel.Location" type="System.Drawing.Point, System.Drawing">
     <value>29, 140</value>
   </data>
-  <data name="object_724bd55e_66e6_4b62_92bd_76d61e29924d.Size" type="System.Drawing.Size, System.Drawing">
-    <value>176, 53</value>
-  </data>
-  <data name="headerPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+  <data name="&gt;&gt;usernameTextBox.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="headerPanel.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>20, 15, 20, 15</value>
@@ -423,17 +438,20 @@
   <data name="object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.Size" type="System.Drawing.Size, System.Drawing">
     <value>176, 53</value>
   </data>
-  <data name="&gt;&gt;object_724bd55e_66e6_4b62_92bd_76d61e29924d.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="friendsPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
   </data>
-  <data name="&gt;&gt;friendsPanel.Parent" xml:space="preserve">
-    <value>$this</value>
+  <data name="searchButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1146, 142</value>
   </data>
-  <data name="&gt;&gt;friendsPanel.Name" xml:space="preserve">
-    <value>friendsPanel</value>
+  <data name="usernameTextBox.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Britannic Bold, 9.900001pt</value>
   </data>
-  <data name="&gt;&gt;usernameTextBox.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="&gt;&gt;searchResultLabel.Name" xml:space="preserve">
+    <value>searchResultLabel</value>
+  </data>
+  <data name="headerPanel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 2, 3, 2</value>
   </data>
   <data name="&gt;&gt;object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -462,8 +480,11 @@
   <data name="&gt;&gt;usersBindingSource.Name" xml:space="preserve">
     <value>usersBindingSource</value>
   </data>
-  <data name="friendsPanel.TabIndex" type="System.Int32, mscorlib">
-    <value>12</value>
+  <data name="addFriendButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>343, 66</value>
+  </data>
+  <data name="friendsListView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 405</value>
   </data>
   <data name="&gt;&gt;friendCountLabel.Type" xml:space="preserve">
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -477,8 +498,8 @@
   <data name="object_1f77f2e8_055d_4fc5_bb12_7a584d226ea2.Text" xml:space="preserve">
     <value>Remove Friend</value>
   </data>
-  <data name="&gt;&gt;friendCountLabel.ZOrder" xml:space="preserve">
-    <value>2</value>
+  <data name="&gt;&gt;addFriendButton.ZOrder" xml:space="preserve">
+    <value>3</value>
   </data>
   <data name="&gt;&gt;languageSelector.Name" xml:space="preserve">
     <value>languageSelector</value>
@@ -486,8 +507,8 @@
   <data name="searchResultLabel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>4, 0, 4, 0</value>
   </data>
-  <data name="friendCountLabel.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 13.875pt, style=Bold</value>
+  <data name="friendsPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
   </data>
   <metadata name="usersBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>360, 17</value>

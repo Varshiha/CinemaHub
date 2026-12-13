@@ -36,8 +36,7 @@ namespace Cinema_Hub
                     throw new Exception(Messages.CannotAddYourself);
                 }
 
-                if (user.FriendsWithLowerId.Contains(friend) ||
-                    user.FriendsWithHigherId.Contains(friend))
+                if (user.FriendsWithLowerId.Contains(friend) || user.FriendsWithHigherId.Contains(friend))
                 {
                     throw new Exception(Messages.AlreadyFriends);
                 }

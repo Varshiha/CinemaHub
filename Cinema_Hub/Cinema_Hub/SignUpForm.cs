@@ -17,7 +17,6 @@ namespace Cinema_Hub
         public SignUpForm()
         {
             InitializeComponent();
-            invalidMessageLabel.Visible = false;
         }
 
         private void createAccountButton_Click(object sender, EventArgs e)

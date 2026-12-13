@@ -117,45 +117,86 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="createAccountButton.Text" xml:space="preserve">
-    <value>Créer un compte</value>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="languageSelector.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 2, 3, 2</value>
   </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="languageSelector.Size" type="System.Drawing.Size, System.Drawing">
+    <value>410, 50</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="invalidMessageLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="invalidMessageLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 625</value>
+  </data>
+  <data name="invalidMessageLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1786, 78</value>
+  </data>
+  <data name="logInButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>527, 97</value>
+  </data>
+  <data name="logInButton.Text" xml:space="preserve">
+    <value>Retour à la connexion</value>
+  </data>
+  <data name="emailLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>442, 356</value>
+  </data>
+  <data name="emailLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>414, 54</value>
+  </data>
+  <data name="emailLabel.Text" xml:space="preserve">
+    <value>Entrer votre courriel:</value>
+  </data>
+  <data name="createAccountButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>268, 729</value>
+  </data>
+  <data name="createAccountButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>588, 97</value>
+  </data>
+  <data name="createAccountButton.Text" xml:space="preserve">
+    <value>Créer votre compte</value>
+  </data>
+  <data name="passwordLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>334, 442</value>
+  </data>
+  <data name="passwordLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>522, 54</value>
+  </data>
+  <data name="passwordLabel.Text" xml:space="preserve">
+    <value>Entrer votre mot de passe:</value>
+  </data>
+  <data name="confirmPasswordLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>259, 529</value>
+  </data>
   <data name="confirmPasswordLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>536, 46</value>
+    <value>597, 54</value>
   </data>
   <data name="confirmPasswordLabel.Text" xml:space="preserve">
-    <value>Confirmer le mot de passe :</value>
+    <value>Confirmer votre mot de passe:</value>
+  </data>
+  <data name="usernameLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>488, 270</value>
   </data>
   <data name="usernameLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>358, 46</value>
+    <value>368, 54</value>
   </data>
   <data name="usernameLabel.Text" xml:space="preserve">
-    <value>Nom d'utilisateur :</value>
+    <value>Nom d'utilisateur:</value>
+  </data>
+  <data name="welcomeLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="welcomeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>618, 55</value>
+  </data>
+  <data name="welcomeLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>648, 125</value>
   </data>
   <data name="welcomeLabel.Text" xml:space="preserve">
     <value>INSCRIPTION</value>
-  </data>
-  <data name="emailLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>192, 46</value>
-  </data>
-  <data name="emailLabel.Text" xml:space="preserve">
-    <value>Courriel :</value>
-  </data>
-  <data name="passwordLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>295, 46</value>
-  </data>
-  <data name="passwordLabel.Text" xml:space="preserve">
-    <value>Mot de passe :</value>
-  </data>
-  <data name="logInButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>528, 665</value>
-  </data>
-  <data name="logInButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 97</value>
-  </data>
-  <data name="logInButton.Text" xml:space="preserve">
-    <value>Retour </value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Inscription - CinemaHub</value>

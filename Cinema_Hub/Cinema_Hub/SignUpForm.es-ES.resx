@@ -117,42 +117,108 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="createAccountButton.Text" xml:space="preserve">
-    <value>Crear cuenta</value>
-  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="confirmPasswordLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>424, 46</value>
+  <data name="languageSelector.Location" type="System.Drawing.Point, System.Drawing">
+    <value>727, 152</value>
   </data>
-  <data name="confirmPasswordLabel.Text" xml:space="preserve">
-    <value>	Confirmar contraseña</value>
+  <data name="invalidMessageLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 568</value>
   </data>
-  <data name="usernameLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>388, 46</value>
+  <data name="invalidMessageLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1628, 86</value>
   </data>
-  <data name="usernameLabel.Text" xml:space="preserve">
-    <value>	Nombre de usuario:</value>
+  <data name="logInButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>854, 658</value>
   </data>
-  <data name="welcomeLabel.Text" xml:space="preserve">
-    <value>	REGISTRO</value>
+  <data name="logInButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>651, 97</value>
+  </data>
+  <data name="logInButton.Text" xml:space="preserve">
+    <value>Volver al inicio de sesión</value>
+  </data>
+  <data name="emailTextBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>865, 311</value>
   </data>
   <data name="emailLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>118, 303</value>
+    <value>402, 311</value>
   </data>
   <data name="emailLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>380, 46</value>
+    <value>380, 54</value>
   </data>
   <data name="emailLabel.Text" xml:space="preserve">
     <value>Correo electrónico:</value>
   </data>
+  <data name="emailLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="createAccountButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>286, 658</value>
+  </data>
+  <data name="createAccountButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>496, 97</value>
+  </data>
+  <data name="createAccountButton.Text" xml:space="preserve">
+    <value>Crear cuenta</value>
+  </data>
+  <data name="passwordLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>535, 396</value>
+  </data>
   <data name="passwordLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>248, 46</value>
+    <value>247, 54</value>
   </data>
   <data name="passwordLabel.Text" xml:space="preserve">
-    <value>	Contraseña:</value>
+    <value>Contraseña:</value>
   </data>
-  <data name="logInButton.Text" xml:space="preserve">
-    <value>Volver al inicio de sesión</value>
+  <data name="passwordLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="confirmPasswordLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>340, 478</value>
+  </data>
+  <data name="confirmPasswordLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>442, 54</value>
+  </data>
+  <data name="confirmPasswordLabel.Text" xml:space="preserve">
+    <value>Confirmar contraseña:</value>
+  </data>
+  <data name="confirmPasswordLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="usernameLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>384, 243</value>
+  </data>
+  <data name="usernameLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>398, 54</value>
+  </data>
+  <data name="usernameLabel.Text" xml:space="preserve">
+    <value>Nombre de usuario:</value>
+  </data>
+  <data name="usernameLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="passwordTextBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>865, 396</value>
+  </data>
+  <data name="confirmPasswordTextBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>865, 478</value>
+  </data>
+  <data name="welcomeLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 27</value>
+  </data>
+  <data name="welcomeLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1697, 118</value>
+  </data>
+  <data name="welcomeLabel.Text" xml:space="preserve">
+    <value>REGISTRO</value>
+  </data>
+  <data name="usernameTextBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>865, 233</value>
+  </data>
+  <data name="registerPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>55, 27</value>
+  </data>
+  <data name="registerPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1705, 801</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Registro - CinemaHub</value>

@@ -322,7 +322,7 @@
     <value>Usuario o título no encontrado.</value>
   </data>
   <data name="WelcomeUser" xml:space="preserve">
-    <value>¡Bienvenido/a, {0}!</value>
+    <value>¡Bienvenido, {0}!</value>
   </data>
   <data name="PasswordSpaces" xml:space="preserve">
     <value>La contraseña no debe contener espacios.</value>

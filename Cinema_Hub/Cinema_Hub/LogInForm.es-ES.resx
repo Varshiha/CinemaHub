@@ -119,10 +119,10 @@
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="welcomeLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>89, 73</value>
+    <value>194, 39</value>
   </data>
   <data name="welcomeLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>681, 138</value>
+    <value>624, 125</value>
   </data>
   <data name="welcomeLabel.Text" xml:space="preserve">
     <value>BIENVENIDO</value>
@@ -146,16 +146,23 @@
     <value>33, 529</value>
   </data>
   <data name="signInButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>325, 81</value>
+    <value>427, 81</value>
   </data>
   <data name="signInButton.Text" xml:space="preserve">
     <value>Iniciar sesión</value>
+  </data>
+  <data name="invalidMessageLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 452</value>
   </data>
   <data name="invalidMessageLabel.Size" type="System.Drawing.Size, System.Drawing">
     <value>723, 36</value>
   </data>
   <data name="invalidMessageLabel.Text" xml:space="preserve">
     <value>Usuario o contraseña incorrectos. Inténtalo de nuevo.</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Inicio de sesión - CinemaHub</value>

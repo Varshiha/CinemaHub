@@ -1,11 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
-using System.Drawing;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 using Cinema_Hub.Data;
 using Cinema_Hub.Localization;
@@ -14,36 +9,10 @@ namespace Cinema_Hub
 {
     public partial class ReceivedRecommendationsControl : UserControl
     {
-        private int userId;
-
+        private int userId = UserSession.UserId;
         public ReceivedRecommendationsControl()
         {
             InitializeComponent();
-
-            if (LicenseManager.UsageMode == LicenseUsageMode.Designtime)
-            {
-                return;
-            }
-
-            userId = UserSession.UserId;
-
-            receivedLabel.ForeColor = Color.FromArgb(200, 240, 240);
-            mediaLabel.ForeColor = Color.FromArgb(200, 240, 240);
-
-            receivedLabel.AutoSize = true;
-            mediaLabel.AutoSize = true;
-
-            recommendationListView.BackColor = Color.FromArgb(20, 37, 54);
-            recommendedMediaListView.BackColor = Color.FromArgb(20, 37, 54);
-
-            recommendationListView.ForeColor = Color.White;
-            recommendedMediaListView.ForeColor = Color.White;
-
-            recommendationListView.Anchor = AnchorStyles.Top | AnchorStyles.Left;
-            recommendedMediaListView.Anchor = AnchorStyles.Top | AnchorStyles.Left;
-
-            Resize += (sender, e) => AdjustLayout();
-
             AdjustLayout();
         }
 
@@ -119,37 +88,14 @@ namespace Cinema_Hub
 
         private void AdjustLayout()
         {
-            int margin = 25;
-            int width = Math.Max(0, ClientSize.Width - 50);
-            int height = Math.Max(0, ClientSize.Height - 160);
+            recommendationListView.Width = Math.Max(0, ClientSize.Width - 80);
+            recommendedMediaListView.Width = Math.Max(0, ClientSize.Width - 80);
+            recommendedMediaListView.Height = Math.Max(0, ClientSize.Height - recommendedMediaListView.Top - 40);
+        }
 
-            receivedLabel.Location = new Point(margin, 20);
-
-            recommendationListView.Location = new Point(margin, 65);
-            recommendationListView.Size = new Size(width, height / 3);
-
-            mediaLabel.Location = new Point(
-                margin, recommendationListView.Bottom + 15);
-
-            recommendedMediaListView.Location = new Point(
-                margin, mediaLabel.Bottom + 10);
-
-            recommendedMediaListView.Size = new Size(
-                width,
-                Math.Max(0, ClientSize.Height - recommendedMediaListView.Top - margin));
-
-            int topWidth = Math.Max(0, recommendationListView.ClientSize.Width - 25);
-
-            sentByCol.Width = topWidth * 30 / 100;
-            lisNameCol.Width = topWidth * 40 / 100;
-            dateReceivedCol.Width = topWidth * 30 / 100;
-
-            int bottomWidth = Math.Max(0, recommendedMediaListView.ClientSize.Width - 25);
-
-            titleCol.Width = bottomWidth * 40 / 100;
-            genreCol.Width = bottomWidth * 25 / 100;
-            yearCol.Width = bottomWidth * 15 / 100;
-            mediaTypeCol.Width = bottomWidth * 20 / 100;
+        private void ReceivedRecommendationsControl_Resize(object sender, EventArgs e)
+        {
+            AdjustLayout();
         }
     }
 }

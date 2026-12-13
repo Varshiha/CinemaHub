@@ -37,7 +37,9 @@
             this.createAccountButton = new System.Windows.Forms.Button();
             this.signInButton = new System.Windows.Forms.Button();
             this.invalidMessageLabel = new System.Windows.Forms.Label();
+            this.loginPanel = new System.Windows.Forms.Panel();
             this.welcomeLanguageSelector = new Cinema_Hub.Localization.LanguageSelector();
+            this.loginPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // usernameTextBox
@@ -72,6 +74,7 @@
             // 
             resources.ApplyResources(this.createAccountButton, "createAccountButton");
             this.createAccountButton.BackColor = System.Drawing.Color.Teal;
+            this.createAccountButton.ForeColor = System.Drawing.Color.White;
             this.createAccountButton.Name = "createAccountButton";
             this.createAccountButton.UseVisualStyleBackColor = false;
             this.createAccountButton.Click += new System.EventHandler(this.createAccountButton_Click);
@@ -80,6 +83,7 @@
             // 
             resources.ApplyResources(this.signInButton, "signInButton");
             this.signInButton.BackColor = System.Drawing.Color.Teal;
+            this.signInButton.ForeColor = System.Drawing.Color.White;
             this.signInButton.Name = "signInButton";
             this.signInButton.UseVisualStyleBackColor = false;
             this.signInButton.Click += new System.EventHandler(this.signInButton_Click);
@@ -89,6 +93,20 @@
             resources.ApplyResources(this.invalidMessageLabel, "invalidMessageLabel");
             this.invalidMessageLabel.ForeColor = System.Drawing.Color.Red;
             this.invalidMessageLabel.Name = "invalidMessageLabel";
+            // 
+            // loginPanel
+            // 
+            resources.ApplyResources(this.loginPanel, "loginPanel");
+            this.loginPanel.Controls.Add(this.invalidMessageLabel);
+            this.loginPanel.Controls.Add(this.signInButton);
+            this.loginPanel.Controls.Add(this.createAccountButton);
+            this.loginPanel.Controls.Add(this.passwordLabel);
+            this.loginPanel.Controls.Add(this.usernameLabel);
+            this.loginPanel.Controls.Add(this.passwordTextBox);
+            this.loginPanel.Controls.Add(this.usernameTextBox);
+            this.loginPanel.Controls.Add(this.welcomeLabel);
+            this.loginPanel.Controls.Add(this.welcomeLanguageSelector);
+            this.loginPanel.Name = "loginPanel";
             // 
             // welcomeLanguageSelector
             // 
@@ -100,18 +118,12 @@
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
-            this.Controls.Add(this.invalidMessageLabel);
-            this.Controls.Add(this.signInButton);
-            this.Controls.Add(this.createAccountButton);
-            this.Controls.Add(this.passwordLabel);
-            this.Controls.Add(this.usernameLabel);
-            this.Controls.Add(this.passwordTextBox);
-            this.Controls.Add(this.welcomeLabel);
-            this.Controls.Add(this.usernameTextBox);
-            this.Controls.Add(this.welcomeLanguageSelector);
+            this.Controls.Add(this.loginPanel);
             this.Name = "LogInForm";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.loginPanel.ResumeLayout(false);
+            this.loginPanel.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -126,5 +138,6 @@
         private System.Windows.Forms.Button createAccountButton;
         private System.Windows.Forms.Button signInButton;
         private System.Windows.Forms.Label invalidMessageLabel;
+        private System.Windows.Forms.Panel loginPanel;
     }
 }

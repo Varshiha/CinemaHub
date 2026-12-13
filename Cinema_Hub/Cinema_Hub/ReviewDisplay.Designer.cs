@@ -50,15 +50,15 @@
             // 
             // reviewDateLabel
             // 
-            this.reviewDateLabel.BackColor = System.Drawing.Color.Transparent;
             resources.ApplyResources(this.reviewDateLabel, "reviewDateLabel");
+            this.reviewDateLabel.BackColor = System.Drawing.Color.Transparent;
             this.reviewDateLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(207)))), ((int)(((byte)(247)))), ((int)(((byte)(242)))));
             this.reviewDateLabel.Name = "reviewDateLabel";
             // 
             // reviewCommentLabel
             // 
-            this.reviewCommentLabel.BackColor = System.Drawing.Color.Transparent;
             resources.ApplyResources(this.reviewCommentLabel, "reviewCommentLabel");
+            this.reviewCommentLabel.BackColor = System.Drawing.Color.Transparent;
             this.reviewCommentLabel.ForeColor = System.Drawing.Color.White;
             this.reviewCommentLabel.Name = "reviewCommentLabel";
             // 

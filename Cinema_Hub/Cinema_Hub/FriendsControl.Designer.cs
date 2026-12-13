@@ -76,7 +76,7 @@
             resources.ApplyResources(this.searchButton, "searchButton");
             this.searchButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(114)))), ((int)(((byte)(133)))));
             this.searchButton.FlatAppearance.BorderSize = 0;
-            this.searchButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.searchButton.ForeColor = System.Drawing.Color.White;
             this.searchButton.Name = "searchButton";
             this.searchButton.UseVisualStyleBackColor = false;
             this.searchButton.Click += new System.EventHandler(this.searchButton_Click);
@@ -107,7 +107,7 @@
             resources.ApplyResources(this.addFriendButton, "addFriendButton");
             this.addFriendButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(166)))), ((int)(((byte)(183)))));
             this.addFriendButton.FlatAppearance.BorderSize = 0;
-            this.addFriendButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.addFriendButton.ForeColor = System.Drawing.Color.White;
             this.addFriendButton.Name = "addFriendButton";
             this.addFriendButton.UseVisualStyleBackColor = false;
             this.addFriendButton.Click += new System.EventHandler(this.addFriendButton_Click);
@@ -123,6 +123,7 @@
             this.friendsListView.MultiSelect = false;
             this.friendsListView.Name = "friendsListView";
             this.friendsListView.UseCompatibleStateImageBehavior = false;
+            this.friendsListView.View = System.Windows.Forms.View.Details;
             // 
             // friendCountLabel
             // 
@@ -136,7 +137,7 @@
             resources.ApplyResources(this.removeFriendButton, "removeFriendButton");
             this.removeFriendButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(135)))), ((int)(((byte)(59)))), ((int)(((byte)(72)))));
             this.removeFriendButton.FlatAppearance.BorderSize = 0;
-            this.removeFriendButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(19)))), ((int)(((byte)(32)))));
+            this.removeFriendButton.ForeColor = System.Drawing.Color.White;
             this.removeFriendButton.Name = "removeFriendButton";
             this.removeFriendButton.UseVisualStyleBackColor = false;
             this.removeFriendButton.Click += new System.EventHandler(this.removeFriendButton_Click);
